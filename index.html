@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mi Feed</title>
+<meta name="theme-color" content="#111111">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mi Feed">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=IBM+Plex+Mono:wght@400;600&family=JetBrains+Mono:wght@400;700&family=Kalam:wght@400;700&family=IM+Fell+English&family=Cormorant+Garamond:wght@500;700&family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Cada categoría tiene su propio mundo:
+   Finanzas = papel salmón de diario económico + cotizaciones
+   IA = terminal con fósforo verde y circuitos
+   Educación = pizarra verde con tiza y marco de madera
+   Historia = pergamino y tinta sepia
+   Actualidad = portada de periódico con banda de última hora
+   En profundidad = biblioteca: cuero burdeos y oro */
+*{box-sizing:border-box;min-width:0;margin:0}
+html,body{height:100%;background:#111;color:#f2f2f2;font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* barra superior */
+.top{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;align-items:center;gap:10px;padding:calc(8px + env(safe-area-inset-top)) 14px 8px;background:linear-gradient(#000c,#0000)}
+.top h1{font:700 18px "Oswald",sans-serif;letter-spacing:.02em}
+.top .d{flex:1;font-size:13px;opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top button{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid #fff5;background:#0006;backdrop-filter:blur(6px);font-size:14px;font-weight:600}
+.dots{position:fixed;right:6px;top:50%;transform:translateY(-50%);z-index:10;display:flex;flex-direction:column;gap:5px}
+.dots i{width:5px;height:5px;border-radius:50%;background:#fff5}.dots i.on{background:#fff;height:14px;border-radius:3px}
+
+/* feed */
+.feed{position:fixed;inset:0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain}
+.card{height:100%;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:calc(58px + env(safe-area-inset-top)) 18px calc(16px + env(safe-area-inset-bottom));overflow:hidden}
+.in{width:100%;max-width:560px;display:flex;flex-direction:column;gap:10px;flex:1;min-height:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;font-weight:600}
+.meta span{padding:3px 9px;border-radius:999px;border:1px solid currentColor;white-space:nowrap;opacity:.9}
+.vid{position:relative;flex:1;min-height:0;display:flex;justify-content:center}
+.frame{position:relative;height:100%;max-width:100%;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 10px 30px #0006}
+.wide .frame{aspect-ratio:16/9;height:auto;width:100%;align-self:center}
+.frame img,.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.frame button.play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(#0000 55%,#000a);border:0}
+.frame button.play span{width:72px;height:72px;border-radius:50%;background:#fffe;display:grid;place-items:center;box-shadow:0 4px 18px #0007}
+.frame button.play svg{width:30px;height:30px;margin-left:4px;fill:#111}
+.frame .dur{position:absolute;right:8px;bottom:8px;font:600 12px "IBM Plex Mono",monospace;background:#000b;color:#fff;padding:2px 6px;border-radius:5px}
+.txt h2{font-size:clamp(20px,5.4vw,26px);line-height:1.12;text-wrap:balance}
+.txt .ch{font-size:13px;opacity:.75;margin-top:2px}
+.txt p{font-size:15px;margin-top:6px;line-height:1.4}
+.act{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.act button{min-height:44px;border-radius:12px;border:1.5px solid currentColor;background:transparent;font-size:14px;font-weight:600;opacity:.85}
+.act button[aria-pressed=true]{opacity:1;background:var(--acc);color:var(--accInk);border-color:var(--acc)}
+button:focus-visible{outline:3px solid #4da3ff;outline-offset:2px}
+
+/* ===== TEMAS ===== */
+.t-fin{background:#fff1e5;color:#33302e;--acc:#0d7680;--accInk:#fff}
+.t-fin::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#0000 0 31px,#e9d8c8 31px 32px);opacity:.6}
+.t-fin .tick{position:absolute;left:0;right:0;top:calc(52px + env(safe-area-inset-top));height:22px;overflow:hidden;font:600 11px "IBM Plex Mono",monospace;color:#33302e;border-block:1px solid #33302e33;display:flex;align-items:center}
+.t-fin .tick div{white-space:nowrap;animation:tk 30s linear infinite;padding-left:100%}
+.t-fin .tick b{color:#0a7d4a;margin:0 4px}.t-fin .tick em{color:#c0392b;font-style:normal;margin:0 4px}
+@keyframes tk{to{transform:translateX(-100%)}}
+.t-fin .in{margin-top:26px}
+.t-fin .txt h2{font-family:"Newsreader",serif;font-weight:700}
+.t-fin .meta span{color:#990f3d}
+
+.t-ia{background:#07110c;color:#c8f7d8;--acc:#39e07a;--accInk:#04130a}
+.t-ia::before{content:"";position:absolute;inset:0;background:
+ linear-gradient(90deg,#39e07a14 1px,#0000 1px) 0 0/28px 28px,
+ linear-gradient(#39e07a14 1px,#0000 1px) 0 0/28px 28px;}
+.t-ia::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(#0000 0 2px,#0003 2px 3px);pointer-events:none}
+.t-ia .txt h2{font-family:"JetBrains Mono",monospace;font-size:clamp(18px,4.8vw,23px);color:#7dffab}
+.t-ia .txt h2::before{content:"> ";color:#39e07a}
+.t-ia .txt p,.t-ia .ch{font-family:"JetBrains Mono",monospace;font-size:13px}
+.t-ia .frame{box-shadow:0 0 0 1px #39e07a66,0 0 24px #39e07a33}
+
+.t-edu{background:#2e4a3a;color:#f4f1e6;--acc:#f4f1e6;--accInk:#2e4a3a;border:10px solid #8a5a33;box-shadow:inset 0 0 0 3px #6b4224,inset 0 0 80px #0006}
+.t-edu::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 20%,#ffffff10,#0000 60%),radial-gradient(ellipse at 80% 90%,#ffffff0c,#0000 50%)}
+.t-edu .txt h2{font-family:"Kalam",cursive;font-weight:700;font-size:clamp(22px,6vw,28px);text-shadow:0 0 1px #fff8}
+.t-edu .txt p{font-family:"Kalam",cursive;font-size:16px}
+.t-edu .meta span{border-style:dashed}
+
+.t-his{background:#efe0bd;color:#3b2a1a;--acc:#7a2e12;--accInk:#f6ead0}
+.t-his::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,#0000 50%,#8a5a2a55 100%),repeating-radial-gradient(circle at 70% 30%,#0000 0 40px,#7a5a3010 40px 41px)}
+.t-his .txt h2{font-family:"IM Fell English",serif;font-weight:400;font-size:clamp(23px,6vw,29px)}
+.t-his .txt p{font-family:"Cormorant Garamond",serif;font-size:18px;font-weight:500}
+.t-his .frame{border:6px solid #f6ead0;box-shadow:0 0 0 1px #7a5a30,0 8px 20px #3b2a1a55;border-radius:4px}
+
+.t-act{background:#fbfaf7;color:#111;--acc:#c8102e;--accInk:#fff}
+.t-act::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#0000 0 calc(25% - 1px),#00000012 calc(25% - 1px) 25%)}
+.t-act .band{position:absolute;left:0;right:0;top:calc(52px + env(safe-area-inset-top));background:#c8102e;color:#fff;font:700 13px "Oswald",sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:3px 14px}
+.t-act .in{margin-top:24px}
+.t-act .txt h2{font-family:"Oswald",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.01em}
+.t-act .txt p{font-family:"Newsreader",serif;font-size:16px}
+
+.t-deep{background:#3a1d22;color:#f3e6cf;--acc:#d4b06a;--accInk:#2a1418;height:auto;min-height:100dvh;justify-content:flex-start;overflow:visible}
+.t-deep::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0,#d4b06a22,#0000 60%)}
+.t-deep .in{flex:none}
+.t-deep .kick{font:700 12px "Oswald",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#d4b06a}
+.t-deep .txt h2{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,7vw,34px);font-weight:700}
+.t-deep ul{padding-left:18px;font-size:15px}.t-deep li{margin:3px 0}
+.t-deep h3{font:700 22px "Cormorant Garamond",serif;color:#d4b06a;margin-top:10px;border-top:1px solid #d4b06a55;padding-top:12px}
+.rd{display:block;padding:12px 14px;border:1px solid #d4b06a44;border-radius:10px;text-decoration:none;background:#ffffff08}
+.rd b{display:block;font:700 18px "Cormorant Garamond",serif}
+.rd small{display:block;font-size:12px;opacity:.75;margin-top:2px}
+.rd small span{border:1px solid #d4b06a77;border-radius:999px;padding:0 7px;margin-right:5px}
+.rd p{font-size:14px;margin-top:4px}
+.end{text-align:center;font:500 18px "Cormorant Garamond",serif;color:#d4b06a;padding:14px 0 6px}
+.card>*{position:relative}
+
+/* vacío y guardados */
+.msg{background:#111;color:#eee}.msg h2{font:700 24px "Oswald",sans-serif;text-align:center}.msg p{text-align:center;opacity:.8;max-width:40ch}
+.sv{position:fixed;inset:0;z-index:9;background:#3a1d22;color:#f3e6cf;overflow-y:auto;padding:calc(64px + env(safe-area-inset-top)) 18px 40px;display:none}
+.sv.on{display:block}.sv h2{font:700 30px "Cormorant Garamond",serif;margin-bottom:12px}
+.sv .list{display:grid;gap:10px;max-width:560px;margin:0 auto}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Mi Feed</h1>
+  <span class="d" id="date">Cargando…</span>
+  <button id="savedBtn" type="button" aria-pressed="false">Guardados</button>
+</header>
+<nav class="dots" id="dots" aria-hidden="true"></nav>
+<main class="feed" id="feed">
+  <section class="card msg"><h2 id="mT">Preparando tu edición…</h2><p id="mP">20 vídeos cortos con la actualidad primero, y al final un vídeo largo con lecturas.</p></section>
+</main>
+<section class="sv" id="saved" aria-label="Guardados"><div class="list"><h2>Guardados</h2><div id="savedList" class="list"></div></div></section>
+
+<script>
+{
+const TH={"Finanzas":"t-fin","IA":"t-ia","Educación":"t-edu","Historia":"t-his","Actualidad":"t-act"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okId=id=>/^[A-Za-z0-9_-]{6,20}$/.test(String(id||""));
+const safeUrl=u=>/^https:\/\//.test(String(u||""))?u:null;
+const PLAY='<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>';
+const feedEl=document.getElementById("feed"),dotsEl=document.getElementById("dots");
+const LS="mifeed.fb.v1";
+let fb={};try{fb=JSON.parse(localStorage.getItem(LS)||"{}")}catch(e){fb={}}
+const saveFb=()=>{try{localStorage.setItem(LS,JSON.stringify(fb))}catch(e){}};
+let feed=null;
+
+const fmtDate=s=>{const [y,m,d]=String(s).split("-").map(Number);return y?new Date(y,m-1,d).toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long"}):s};
+const acts=id=>{const v=fb[id]?.v;return `<div class="act" data-id="${esc(id)}"><button type="button" data-v="up" aria-pressed="${v==="up"}">Me aporta</button><button type="button" data-v="down" aria-pressed="${v==="down"}">No me interesa</button><button type="button" data-v="save" aria-pressed="${v==="save"}">Guardar</button></div>`};
+const frame=(id,dur,wide)=>`<div class="vid${wide?" wide":""}"><div class="frame" data-id="${esc(id)}"><img loading="lazy" alt="" onerror="this.style.visibility='hidden'" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg"><button class="play" type="button" aria-label="Reproducir"><span>${PLAY}</span></button><span class="dur">${esc(dur)}</span></div></div>`;
+const TICK='<div class="tick" aria-hidden="true"><div>MERCADOS · AHORRO · INVERSIÓN · INTERÉS COMPUESTO · BOLSA · DIVERSIFICACIÓN · LARGO PLAZO · MERCADOS · AHORRO · INVERSIÓN</div></div>';
+
+function render(){
+  document.getElementById("date").textContent=fmtDate(feed.date);
+  const items=(feed.items||[]).filter(x=>okId(x.id)).slice(0,20);
+  let h=items.map((x,i)=>{const th=TH[x.cat]||"t-act";
+    return `<section class="card ${th}" data-i="${i}">${th==="t-fin"?TICK:""}${th==="t-act"?'<div class="band">Última hora</div>':""}
+<div class="in"><div class="meta"><span>${i+1}/${items.length}</span><span>${esc(x.cat)}</span><span>${esc(x.lang)}</span>${x.news&&th!=="t-act"?"<span>Actualidad</span>":""}</div>
+${frame(x.id,x.dur,false)}
+<div class="txt"><h2>${esc(x.t)}</h2><div class="ch">${esc(x.ch)}</div><p>${esc(x.why)}</p></div>
+${acts(x.id)}</div></section>`}).join("");
+  const d=feed.deep;
+  if(d&&okId(d.id)){
+    const reads=(feed.reads||[]).map(r=>{const u=safeUrl(r.url),inner=`<b>${esc(r.t)}</b><small><span>${esc(r.type)}</span><span>${esc(r.lang)}</span>${esc(r.a)}</small><p>${esc(r.why)}</p>`;return u?`<a class="rd" href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="rd">${inner}</div>`}).join("");
+    h+=`<section class="card t-deep" data-i="${items.length}"><div class="in">
+<div class="kick">En profundidad · ${esc(d.dur)} · ${esc(d.lang||"ES")}</div>
+${frame(d.id,d.dur,true)}
+<div class="txt"><h2>${esc(d.t)}</h2><div class="ch">${esc(d.ch)}</div><p>${esc(d.why)}</p></div>
+${(d.points||[]).length?`<ul>${d.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:""}
+${acts(d.id)}
+<h3>Para seguir leyendo</h3>${reads||"<p>Hoy no hay lecturas.</p>"}
+<div class="end">Edición terminada. Mañana, más.</div></div></section>`}
+  feedEl.innerHTML=h;feedEl.scrollTop=0;
+  dotsEl.innerHTML=[...feedEl.children].map(()=>"<i></i>").join("");
+  observe();renderSaved();
+}
+
+// reproducir dentro de la app
+function stopAll(except){feedEl.querySelectorAll(".frame iframe").forEach(f=>{if(f.parentElement!==except){const fr=f.parentElement;f.remove();fr.querySelector("img").hidden=false;fr.querySelector(".play").hidden=false}})}
+feedEl.addEventListener("click",e=>{
+  const p=e.target.closest(".play");
+  if(p){const fr=p.parentElement,id=fr.dataset.id;if(!okId(id))return;stopAll(fr);
+    const f=document.createElement("iframe");
+    f.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0&modestbranding=1`;
+    f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title="Vídeo";
+    fr.querySelector("img").hidden=true;p.hidden=true;fr.appendChild(f);return}
+  const b=e.target.closest(".act button");if(!b)return;
+  const id=b.parentElement.dataset.id,v=b.dataset.v,all=[...(feed.items||[]),feed.deep].filter(Boolean),x=all.find(i=>i.id===id)||{};
+  const nv=fb[id]?.v===v?null:v;
+  if(nv)fb[id]={v:nv,t:x.t||"",ch:x.ch||"",cat:x.cat||"En profundidad",date:feed.date,at:Date.now()};else delete fb[id];
+  saveFb();[...b.parentElement.children].forEach(o=>o.setAttribute("aria-pressed",String(o.dataset.v===nv)));renderSaved();
+});
+
+let io;
+function observe(){io&&io.disconnect();const cards=[...feedEl.children],dots=[...dotsEl.children];
+  io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){const i=cards.indexOf(e.target);dots.forEach((d,j)=>d.classList.toggle("on",j===i))}else{const f=e.target.querySelector(".frame iframe");if(f)stopAll(null)}}},{root:feedEl,threshold:.55});
+  cards.forEach(c=>io.observe(c))}
+
+function renderSaved(){const l=Object.entries(fb).filter(([id,r])=>r.v==="save"&&okId(id)).sort((a,b)=>b[1].at-a[1].at);
+  document.getElementById("savedList").innerHTML=l.length?l.map(([id,r])=>`<a class="rd" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener"><b>${esc(r.t)}</b><small><span>${esc(r.cat)}</span>${esc(r.ch)} · ${esc(r.date)}</small></a>`).join(""):"<p>Aún no has guardado nada.</p>"}
+const sb=document.getElementById("savedBtn"),sv=document.getElementById("saved");
+sb.addEventListener("click",()=>{const on=!sv.classList.contains("on");sv.classList.toggle("on",on);sb.setAttribute("aria-pressed",String(on));sb.textContent=on?"Volver":"Guardados";if(on)stopAll(null)});
+
+fetch("feed.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{feed=j;render()}).catch(()=>{document.getElementById("mT").textContent="No se pudo cargar la edición";document.getElementById("mP").textContent="Comprueba la conexión y vuelve a abrir la app."});
+}
+</script>
+</body>
+</html>
