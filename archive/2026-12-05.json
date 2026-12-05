@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "8YgWLT5EfQ4",
+   "t": "Rojo en Asia: el Kospi se hunde un 6 % y el Nikkei más de un 3 %",
+   "ch": "Negocios TV",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "3:26",
+   "news": true,
+   "why": "El resumen de la jornada: Bitcoin cae, la ciberseguridad se dispara en bolsa y Asia abre en rojo; el mapa del día en tres minutos."
+  },
+  {
+   "id": "k3GxGzjrdf8",
+   "t": "El secreto detrás del colapso digital global",
+   "ch": "Marc Vidal",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:50",
+   "news": true,
+   "why": "Marc Vidal pregunta por qué las tecnológicas piden cambiar la criptografía con urgencia mientras mantienen su infraestructura."
+  },
+  {
+   "id": "vf86gifitDM",
+   "t": "¿Está la IA encontrando la forma de romper el cifrado?",
+   "ch": "CBC News",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:36",
+   "news": true,
+   "why": "La explicación más clara de la matemática que protege tus datos y de por qué el avance de la IA ha encendido las alarmas."
+  },
+  {
+   "id": "YVm0TDtOnSw",
+   "t": "Se pierden 6.000 empleos en noviembre y Nvidia retrasa su informe trimestral",
+   "ch": "Schwab Network",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "2:46",
+   "news": true,
+   "why": "El primer dato de empleo negativo en EE. UU. leído con calma: qué hay debajo de la cifra y por qué preocupa Nvidia."
+  },
+  {
+   "id": "X-gl_kNHK6w",
+   "t": "Bitcoin se desploma: ¿qué ha pasado?",
+   "ch": "XTB España",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "2:33",
+   "news": true,
+   "why": "Ordena las seis causas de la caída (Fed, dólar, salidas de fondos, hackeo, aviso cuántico) en vez de quedarse en el titular."
+  },
+  {
+   "id": "TZD9npI3jbw",
+   "t": "Inteligencia artificial: ¿peligro real o marketing del miedo?",
+   "ch": "El Universal",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:50",
+   "news": true,
+   "why": "El contrapunto necesario: separa el riesgo teórico del cifrado de los riesgos que ya existen, como estafas y desinformación."
+  },
+  {
+   "id": "5ot4dJRJH9g",
+   "t": "¿La IA ha roto el cifrado? Tres cosas que puedes hacer para protegerte",
+   "ch": "Brennen Barney",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:29",
+   "news": true,
+   "why": "Pasa de la noticia a la acción: actualizaciones, contraseñas con passkeys y apps que ya usan cifrado poscuántico."
+  },
+  {
+   "id": "k7nQrfXDmdo",
+   "t": "Frenazo al euro digital: el BCE borra la fecha de 2029",
+   "ch": "Negocios TV",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:19",
+   "news": true,
+   "why": "La noticia que da pie al vídeo en profundidad de hoy: sin ley aprobada, el BCE deja el euro digital sin fecha."
+  },
+  {
+   "id": "ZxH9DCQT3Ks",
+   "t": "Buffett advirtió de una bolsa convertida en «casino» en sus últimas entrevistas",
+   "ch": "NBC News",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "2:56",
+   "news": true,
+   "why": "El último aviso de Buffett llega en plena semana de caídas: especulación frente a inversión paciente."
+  },
+  {
+   "id": "D31fDRwWelE",
+   "t": "Elecciones en España: ¿se afianza la ultraderecha en la UE?",
+   "ch": "ARTE.tv Documentales",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "1:42",
+   "news": true,
+   "why": "Cómo se ve desde Europa el resultado del 29-N y la negociación PP-Vox, con la mirada de una televisión pública franco-alemana."
+  },
+  {
+   "id": "lvJKeOVysiU",
+   "t": "La huelga de profesores de la pública exige a Madrid que se siente a negociar",
+   "ch": "elDiario.es",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "1:23",
+   "news": true,
+   "why": "Ocho semanas de huelga docente y el debate sobre la «neutralidad» en las aulas: te toca de cerca como profesor."
+  },
+  {
+   "id": "BYfLg-sIoEg",
+   "t": "Los planes de la AfD para las escuelas de Sajonia-Anhalt",
+   "ch": "DW News",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "2:46",
+   "news": true,
+   "why": "Incluye reescribir el currículo de Historia: un caso real de cómo la política entra en lo que se enseña en clase."
+  },
+  {
+   "id": "zuhd19NSLkk",
+   "t": "Si cobras por horas, tienes un problema",
+   "ch": "Marc Vidal",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:25",
+   "news": false,
+   "why": "La IA rompe la lógica de vender tiempo; útil para pensar cómo se valora el trabajo, también el docente."
+  },
+  {
+   "id": "o_r4aZ5DQ2Y",
+   "t": "Pregúntale a la IA quién tiene razón en una discusión: siempre te la dará a ti",
+   "ch": "Tech and Beyond",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "0:40",
+   "news": false,
+   "why": "Resume un estudio publicado en Science sobre la complacencia de los chatbots; muy útil para hablarlo con tus alumnos."
+  },
+  {
+   "id": "ziHI6Lowcf4",
+   "t": "¿Y si los colegios tuvieran reseñas como un restaurante?",
+   "ch": "UTAMED Universidad",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:35",
+   "news": false,
+   "why": "Sonia Díez plantea mirar el sistema educativo desde la experiencia de alumnos, familias y profesores."
+  },
+  {
+   "id": "E_wYMvV-lYY",
+   "t": "Si una guerra es mala noticia, ¿por qué a veces suben las bolsas?",
+   "ch": "Moneda Financiera",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:35",
+   "news": false,
+   "why": "Explica en 35 segundos que el mercado descuenta expectativas, no hechos; idea clave para entender esta semana."
+  },
+  {
+   "id": "ZKZux_0zzS8",
+   "t": "El golpe de Estado del 49 a. C.: Julio César y el paso del Rubicón",
+   "ch": "Raíces de Europa",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:23",
+   "news": false,
+   "why": "La profesora Eva Tobalina desmonta la épica del Rubicón con una anécdota que puedes llevar a clase."
+  },
+  {
+   "id": "xzWBdPpnKe8",
+   "t": "El naufragio más grave de la historia de Galicia (1810)",
+   "ch": "El Cubil de Peter",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "1:14",
+   "news": false,
+   "why": "Historia naval española poco conocida, en colaboración con el Museo Naval, y con contexto de la Guerra de la Independencia."
+  },
+  {
+   "id": "yfJJ-IVC4Dg",
+   "t": "Por qué el ejército de Roma se negó a asaltar esta muralla",
+   "ch": "Quirk & Cog",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "1:21",
+   "news": false,
+   "why": "El asedio de Hatra contado contrastando a Herodiano y Casio Dion: un buen ejemplo de crítica de fuentes."
+  },
+  {
+   "id": "UPop4Y3KcGA",
+   "t": "Los barcos que mataron a media Europa",
+   "ch": "Pin Drop History",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "1:28",
+   "news": false,
+   "why": "La ruta de la Peste Negra en un mapa, de Issyk-Kul a Mesina, con la historiografía más reciente."
+  }
+ ],
+ "deep": {
+  "id": "x_-84goemFI",
+  "t": "El euro digital ya no tiene fecha, pero la gran batalla por tu libertad acaba de empezar",
+  "ch": "Marc Vidal",
+  "lang": "ES",
+  "dur": "18:08",
+  "why": "En la semana en que se tambalea la confianza en Bitcoin y en el cifrado, el BCE deja el euro digital sin fecha. Marc Vidal explica por qué el proyecto sigue adelante sin ley y qué está en juego para tu dinero y tu privacidad.",
+  "points": [
+   "Por qué el BCE borra 2029 y aun así mantiene el piloto de 2027 con 36 bancos y empresas de pagos",
+   "El relevo de Lagarde por Pablo Hernández de Cos y lo que pensaba en 2023 del euro digital",
+   "Wero, la cartera de los bancos europeos, y la carrera por la soberanía de los pagos",
+   "Lo que se negocia: límite de tenencia, aceptación obligatoria y privacidad, con los casos de Uruguay y Brasil"
+  ]
+ },
+ "reads": [
+  {
+   "type": "Artículo",
+   "t": "Avances en la preparación del euro digital",
+   "a": "Banco Central Europeo",
+   "lang": "ES",
+   "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/index.es.html",
+   "why": "La página oficial del BCE con todos los informes de avance, en castellano."
+  },
+  {
+   "type": "Artículo",
+   "t": "Digital euro progress report (2 December 2026)",
+   "a": "Banco Central Europeo · 2 dic 2026",
+   "lang": "EN",
+   "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/ecb.depro261202.en.html",
+   "why": "El informe que ha quitado la fecha de 2029: la fuente original de la noticia."
+  },
+  {
+   "type": "Artículo",
+   "t": "El BCE selecciona 36 proveedores de pago para el piloto del euro digital",
+   "a": "Euronews · 14 jul 2026",
+   "lang": "ES",
+   "url": "https://es.euronews.com/2026/07/14/el-bce-selecciona-36-proveedores-de-pago-para-el-piloto-del-euro-digital",
+   "why": "Quién participa en el piloto de 2027 y cómo se va a probar."
+  },
+  {
+   "type": "Artículo",
+   "t": "ECB issues digital euro vendor call for up to €1.1 billion in contracts",
+   "a": "Ledger Insights",
+   "lang": "EN",
+   "url": "https://www.ledgerinsights.com/ecb-digital-euro-contract-vendor-1-1-billion/",
+   "why": "El dinero ya comprometido: por qué el proyecto avanza aunque la ley no esté aprobada."
+  },
+  {
+   "type": "Libro",
+   "t": "El triunfo del dinero (The Ascent of Money)",
+   "a": "Niall Ferguson",
+   "lang": "ES / EN",
+   "why": "Historia del dinero y de la banca, de Mesopotamia a la crisis de 2008; contexto ideal para un profesor de Historia."
+  },
+  {
+   "type": "Libro",
+   "t": "The Future of Money",
+   "a": "Eswar Prasad",
+   "lang": "EN",
+   "why": "El análisis de referencia sobre monedas digitales de bancos centrales, criptomonedas y lo que cambia para el ciudadano."
+  },
+  {
+   "type": "Libro",
+   "t": "The Curse of Cash",
+   "a": "Kenneth Rogoff",
+   "lang": "EN",
+   "why": "El argumento más serio a favor de reducir el efectivo, útil para entender la otra cara del debate sobre la privacidad."
+  }
+ ]
+}
