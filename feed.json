@@ -2,265 +2,281 @@
  "date": "2026-12-06",
  "items": [
   {
-   "id": "LAYHomVxhtA",
-   "t": "PP y Vox empiezan a negociar el Gobierno: qué se sabe y qué falta por decidir",
-   "ch": "Pasado a limpio",
+   "id": "isikUC_xrBw",
+   "t": "¿Libras mañana? Solo es festivo en 9 comunidades",
+   "ch": "Al Día en 1 Minuto",
    "cat": "Actualidad",
    "lang": "ES",
-   "dur": "1:06",
+   "dur": "0:54",
    "news": true,
-   "why": "Resume con fuentes oficiales (Interior, BOE) el calendario hasta la investidura y lo que aún está en el aire."
+   "why": "Confirma que en Murcia el lunes 7 es festivo y resume los actos del Día de la Constitución con fuentes (EFE, Congreso)."
   },
   {
-   "id": "QUfEpMfP4j8",
-   "t": "El consumo y el empleo sostienen el crecimiento en España según la OCDE",
-   "ch": "RTVE Noticias",
+   "id": "SBD_Xnicsm8",
+   "t": "Feijóo y Abascal: lo que se sabe",
+   "ch": "José Manuel López García",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "2:59",
+   "news": true,
+   "why": "Separa lo confirmado de lo filtrado en la negociación PP-Vox: equipo negociador, presupuestos y ministerios."
+  },
+  {
+   "id": "DCP7oZ_Wfdo",
+   "t": "Feijóo: ¿qué cambiaría en tu bolsillo si gobierna?",
+   "ch": "Sin opinar",
    "cat": "Finanzas",
    "lang": "ES",
-   "dur": "1:51",
+   "dur": "2:10",
    "news": true,
-   "why": "Las previsiones de la OCDE para España: crecimiento, inflación alta hasta 2028 y las reformas que pide."
+   "why": "Repasa las medidas del programa del PP (IVA de vivienda, IRPF joven) aclarando que son propuestas, no leyes."
   },
   {
-   "id": "yhAky45GCrg",
-   "t": "¿Está estallando la burbuja de la IA? OpenAI incumple su objetivo y el KOSPI cae un 5 %",
-   "ch": "bitter-broccoli",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "1:31",
-   "news": true,
-   "why": "Una economista compara las valoraciones actuales con las de 2000 (CAPE, q de Tobin) sin alarmismo."
-  },
-  {
-   "id": "RTyrlq8vUpo",
-   "t": "EE. UU. pierde 6.000 empleos mientras la Fed prepara una subida de tipos",
-   "ch": "American Realist",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "0:34",
-   "news": true,
-   "why": "El dato de empleo de noviembre en 30 segundos y por qué importa para la reunión de la Fed del 9 de diciembre."
-  },
-  {
-   "id": "05sM59UnZa0",
-   "t": "¿Ha roto la IA el cifrado? Qué significa el aviso de la NSA para ti",
-   "ch": "Nate B Jones",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "2:58",
-   "news": true,
-   "why": "Explica con claridad RSA, curvas elípticas y la migración poscuántica, y qué puede hacer un usuario normal."
-  },
-  {
-   "id": "L4N-_KwSffE",
-   "t": "Trump presume de empleos ligados a la IA tras una semana de titulares duros para Nvidia",
-   "ch": "WKYC (AP)",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "2:08",
-   "news": true,
-   "why": "La apuesta política de EE. UU. por los chips (TSMC en Arizona) en plena tormenta de Nvidia en el Senado."
-  },
-  {
-   "id": "srTvhNQs1CQ",
-   "t": "El Banco de España no ve riesgo de crisis financiera en la vivienda",
-   "ch": "RTVE Noticias",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "1:31",
-   "news": true,
-   "why": "Por qué los precios suben como nunca pero el supervisor descarta una burbuja como la de 2008."
-  },
-  {
-   "id": "v2v8hVmxcYg",
-   "t": "35.400 euros de deuda por cabeza",
-   "ch": "La Cifra",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "0:59",
-   "news": true,
-   "why": "La deuda pública explicada con un solo número, con datos del Banco de España y el INE: ideal para clase."
-  },
-  {
-   "id": "xJ4q0EegdxM",
-   "t": "Noticias de IA de la semana: ¿una IA puede abrir el candado de tu banco?",
-   "ch": "CafeterIA",
-   "cat": "IA",
-   "lang": "ES",
-   "dur": "1:17",
-   "news": true,
-   "why": "Las cinco noticias de IA de la semana ordenadas por importancia y con enlaces a las fuentes."
-  },
-  {
-   "id": "vozQsZytKI8",
-   "t": "Mil millones de personas usan ChatGPT cada semana, pero los ingresos de OpenAI apenas se mueven",
-   "ch": "AI Inquirer",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "2:39",
-   "news": true,
-   "why": "Ayuda a entender el desfase entre uso masivo e ingresos que hoy preocupa a los mercados."
-  },
-  {
-   "id": "8tFJF9PYFaI",
-   "t": "La IA pone a prueba la seguridad de internet: criptografía poscuántica",
-   "ch": "Inconciencia",
-   "cat": "IA",
-   "lang": "ES",
-   "dur": "2:08",
-   "news": true,
-   "why": "Divulgación en castellano sobre números primos, RSA y por qué cambiar los candados de internet lleva años."
-  },
-  {
-   "id": "QLRK9IheIm0",
-   "t": "Por qué Anthropic ha retrasado su próximo modelo de IA",
-   "ch": "Explore AI",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "0:37",
-   "news": true,
-   "why": "Repaso exprés de la semana en IA: pausa de entrenamiento, robotaxis, Neuralink y cifrado."
-  },
-  {
-   "id": "gKYT8UyYva0",
-   "t": "¿La gran lección para España? Por qué bajar el precio de la vivienda no siempre es una bendición",
-   "ch": "elEconomista",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "1:21",
-   "news": false,
-   "why": "El caso de Australia muestra el efecto riqueza de una caída brusca de precios en un país de propietarios."
-  },
-  {
-   "id": "1katqTEpmdc",
-   "t": "¿Prohibir ChatGPT en las escuelas? No sirve, y te explico por qué",
-   "ch": "Docente Pro",
-   "cat": "Educación",
-   "lang": "ES",
-   "dur": "0:26",
-   "news": false,
-   "why": "Una idea directa para tu aula: si la IA puede hacer la tarea, hay que rediseñar la tarea."
-  },
-  {
-   "id": "sxTSKMStKik",
-   "t": "El futuro de la IA en los colegios públicos de Nueva York",
-   "ch": "FOX 5 New York",
-   "cat": "Educación",
-   "lang": "EN",
-   "dur": "2:37",
-   "news": false,
-   "why": "Cómo regula la IA el mayor distrito escolar de EE. UU.: referencia útil para el debate en España."
-  },
-  {
-   "id": "18roC-SG7vQ",
-   "t": "Lo que los alumnos no cuentan a sus profesores sobre la IA",
-   "ch": "Smart Social",
-   "cat": "Educación",
-   "lang": "EN",
-   "dur": "1:07",
-   "news": false,
-   "why": "Por qué el miedo a ser pillados impide que los alumnos pregunten cómo usar bien la IA."
-  },
-  {
-   "id": "FA0cBIqiJ5s",
-   "t": "Una flecha de 15 cm en la cara… y un médico inventó esto",
-   "ch": "Oko, viajero de la historia",
+   "id": "ksWyR9f15rI",
+   "t": "Día de la Constitución: ¿por qué se celebra el 6 de diciembre?",
+   "ch": "La Gran Historia De España",
    "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:31",
+   "news": true,
+   "why": "Explica con documentos del BOE la diferencia entre ratificación, sanción y entrada en vigor: material directo para tus clases."
+  },
+  {
+   "id": "WXTIptERSVY",
+   "t": "Noticias financieras del 5 de diciembre: Nvidia se hunde, cae el empleo y se desploma el bitcoin",
+   "ch": "Finance Explained",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "2:43",
+   "news": true,
+   "why": "Resumen de la semana en Wall Street con cifras y fuentes (CNBC, BLS, Morningstar) y lo que hay que vigilar la próxima."
+  },
+  {
+   "id": "gwg_h_lTcCw",
+   "t": "La bolsa de EE. UU. abrirá 23 horas al día: lo bueno y lo malo",
+   "ch": "Alejandría Tv",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:31",
+   "news": true,
+   "why": "Desde hoy Wall Street opera casi sin cierre; explica qué cambia en horario español y por qué no conviene operar de madrugada."
+  },
+  {
+   "id": "bjPIHvmvHx8",
+   "t": "Reunión de la Fed del 9 de diciembre: subida esperada, qué mirar en el gráfico de puntos y por qué el IPC llega un día después",
+   "ch": "Edge Logic News US",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "3:57",
+   "news": true,
+   "why": "Te prepara para la decisión de tipos del miércoles, la que más moverá hipotecas y mercados esta semana."
+  },
+  {
+   "id": "6HJqNs26zWc",
+   "t": "Bolsa en caída: ¿burbuja o susto?",
+   "ch": "Vera Tech",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "2:43",
+   "news": true,
+   "why": "Explica desde cero qué es un índice, por qué la IA ahora tira de la bolsa hacia abajo y el papel de los tipos de interés."
+  },
+  {
+   "id": "ubT1EkECxUk",
+   "t": "Anthropic y OpenAI: su IA aún no publicada encontró fallos en el cifrado de internet",
+   "ch": "Dig Deep Tech",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "0:49",
+   "news": true,
+   "why": "La confirmación oficial del 5 de diciembre: qué se ha roto, qué no y qué sigue sin confirmarse, con fuentes enlazadas."
+  },
+  {
+   "id": "d6zAHHgNDnw",
+   "t": "Nvidia retrasa su informe e investiga a su jefe",
+   "ch": "Noticias de IA",
+   "cat": "IA",
    "lang": "ES",
    "dur": "1:08",
-   "news": false,
-   "why": "La cirugía de John Bradmore a Enrique V (1403), con fuentes primarias y matices bien señalados."
+   "news": true,
+   "why": "Clave para entender la caída de las tecnológicas: solo había pasado una vez, en 2006, y Huang comparece el 10 de diciembre."
   },
   {
-   "id": "frsANIO6Cl8",
-   "t": "Por qué bajaban un canario a la mina… y el invento para salvarlo",
-   "ch": "Oko, viajero de la historia",
-   "cat": "Historia",
+   "id": "eeNwXbEUC8Q",
+   "t": "La cifra de 3.000 millones en anuncios de OpenAI no es lo que parece",
+   "ch": "Nic Puckrin",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "1:42",
+   "news": true,
+   "why": "Enseña a leer con espíritu crítico una cifra anualizada a partir de un solo día de ventas (Cyber Monday)."
+  },
+  {
+   "id": "5h7wQHIMq-E",
+   "t": "3 noticias de IA hoy: fallos en el cifrado, Amazon Chronos-3 y YouTube frente a la música hecha con IA",
+   "ch": "Escuela para el Éxito",
+   "cat": "IA",
    "lang": "ES",
-   "dur": "1:07",
-   "news": false,
-   "why": "Historia industrial con fuentes (Haldane, Science Museum) que desmonta un tópico: buen gancho para ESO."
+   "dur": "1:37",
+   "news": true,
+   "why": "Lo más reciente del día en IA en minuto y medio, incluida la decisión de YouTube de no pagar por música 100 % artificial."
   },
   {
-   "id": "0jItQILK6bQ",
-   "t": "Lo que seguramente no sabías de los soldados romanos",
-   "ch": "betyoudidnt",
-   "cat": "Historia",
+   "id": "g9_rPBGkXdk",
+   "t": "Lo que pasó esta semana en la inteligencia artificial: caída en bolsa, un ataque de IA y más",
+   "ch": "Yakutia 71",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "2:02",
+   "news": true,
+   "why": "Resumen de la semana (29 nov-5 dic) para no perderte nada: OpenAI, Nvidia, DeepMind, TSMC y Claude en empresas."
+  },
+  {
+   "id": "fBB5bcUjJnI",
+   "t": "La jefa del espionaje británico: el mundo vive ahora en la «no paz»",
+   "ch": "Night Cable",
+   "cat": "Actualidad",
    "lang": "EN",
    "dur": "0:51",
-   "news": false,
-   "why": "Mulas de Mario, campamentos diarios, diezmado y las tablillas de Vindolanda en menos de un minuto."
+   "news": true,
+   "why": "El discurso del MI6 en el Foro de Doha sobre Rusia, IA y seguridad europea, contado con fuentes y sin dramatismo."
   },
   {
-   "id": "F55NzDpTDf8",
-   "t": "¿De verdad la gente moría a los 30 en la Edad Media?",
-   "ch": "Illustrated Facts",
+   "id": "OV5WCS_zYpQ",
+   "t": "Los profesores de Madrid han votado en plena huelga, y el resultado no deja dudas",
+   "ch": "Noticias Explicadas",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "1:12",
+   "news": true,
+   "why": "Resultado de las elecciones sindicales docentes en plena huelga indefinida y qué cambia para la negociación."
+  },
+  {
+   "id": "mF8JyJDlOGY",
+   "t": "¿Quién controla la IA en el aula? La nueva guía de Microsoft",
+   "ch": "Inboxsmith",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "0:50",
+   "news": true,
+   "why": "Analiza la guía de Microsoft para colegios y distingue lo que son compromisos de la empresa de lo que está regulado."
+  },
+  {
+   "id": "spRfNI_VREw",
+   "t": "Warren Buffett: el legado y las lecciones del Oráculo de Omaha",
+   "ch": "Deranged History",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "2:53",
+   "news": false,
+   "why": "Tras su muerte a los 96 años, repasa a Graham, Munger, el interés compuesto y la apuesta contra los fondos de cobertura."
+  },
+  {
+   "id": "N_i13bISfbc",
+   "t": "¿El edificio del colegio hace que tus alumnos aprendan menos?",
+   "ch": "Mindset Mastery",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "3:55",
+   "news": false,
+   "why": "Resume estudios serios (Salford, Lancet, NBER) sobre aire, calor, ruido y luz en el aula, con ideas aplicables en tu instituto."
+  },
+  {
+   "id": "gyRokFRUv0c",
+   "t": "La epidemia de baile de 1518",
+   "ch": "Crónica Breve",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "1:18",
+   "news": false,
+   "why": "Un caso de histeria colectiva bien documentado que distingue lo que dicen las crónicas de 1518 de lo añadido después."
+  },
+  {
+   "id": "xpa-V1dnGBU",
+   "t": "¿Existió la doncella de hierro? Su primera mención es de 1793",
+   "ch": "Why Storian - The World Explained",
    "cat": "Historia",
    "lang": "EN",
-   "dur": "0:41",
+   "dur": "1:08",
    "news": false,
-   "why": "Desmonta el mito de la esperanza de vida medieval explicando el peso de la mortalidad infantil."
+   "why": "Desmonta un mito «medieval» con fuentes primarias: un ejemplo excelente de crítica de fuentes para llevar a clase."
   }
  ],
  "deep": {
-  "id": "ghTvBQsRMbM",
-  "t": "Algo grave está pasando con tu sueldo y la inteligencia artificial: el fin del cobro por horas",
+  "id": "Jgfxf7MDkGU",
+  "t": "Sánchez dimite: la cuenta que nadie quiere pagar (y vas a pagar tú desde el 1 de enero)",
   "ch": "Marc Vidal",
   "lang": "ES",
-  "dur": "20:08",
-  "why": "La edición gira en torno a la economía de la IA: ingresos de OpenAI, valoraciones y empleo. Marc Vidal baja el debate al bolsillo: qué pasa con los sueldos cuando la IA hace en minutos lo que antes costaba días.",
+  "dur": "17:25",
+  "why": "Marc Vidal mira más allá de quién gobierna y analiza la herencia económica que recibirá el próximo Gobierno. Es el contexto de fondo de casi todas las noticias de hoy: la negociación PP-Vox, el programa económico de Feijóo y la incertidumbre de los mercados.",
   "points": [
-   "Origen de la hora facturable (1958) y por qué la IA la deja sin sentido: quien trabaja más rápido cobra menos.",
-   "El aviso de Mustafa Suleyman (Microsoft) sobre el «umbral» que está cruzando la IA.",
-   "Riesgo frente a incertidumbre según Frank Knight: por qué nadie sabe cuántos traductores, radiólogos o programadores harán falta en 2035.",
-   "Alternativas a cobrar por horas: por resultado, por decisión, por garantía o por acceso."
+   "Por qué España llega al cambio de Gobierno con los Presupuestos de 2023 prorrogados y una deuda pública que sigue creciendo.",
+   "Qué pasa cuando el 31 de diciembre llega el último pago de los fondos Next Generation y desaparece ese colchón desde el 1 de enero.",
+   "La lección de Ecuador en 2019, cuando se acabó el dinero extraordinario, y lo que propone el PP sobre auditoría del gasto y vivienda.",
+   "La pregunta que ningún programa se hace: el empleo joven ante la inteligencia artificial."
   ]
  },
  "reads": [
   {
-   "type": "Libro",
-   "t": "Risk, Uncertainty and Profit",
-   "a": "Frank H. Knight (1921)",
-   "lang": "EN",
-   "why": "El clásico que cita el vídeo para distinguir riesgo medible de incertidumbre radical."
-  },
-  {
-   "type": "Libro",
-   "t": "Poder y progreso",
-   "a": "Daron Acemoglu y Simon Johnson (2023)",
+   "type": "Artículo",
+   "t": "Culmina el Plan de Recuperación",
+   "a": "La Moncloa, 30-09-2026",
    "lang": "ES",
-   "why": "Mil años de tecnología y salarios: quién se queda con las ganancias de productividad."
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/economia-comercio-empresa/paginas/2026/300926-culmina-plan-recuperacion.aspx",
+   "why": "La fuente oficial sobre el final de los fondos europeos que Marc Vidal señala como el gran cambio del 1 de enero."
+  },
+  {
+   "type": "Artículo",
+   "t": "La deuda pública se dispara 77.000 millones, el octavo mayor incremento de la historia",
+   "a": "El Independiente, 01-04-2026",
+   "lang": "ES",
+   "url": "https://www.elindependiente.com/economia/2026/04/01/deuda-publica-dispara-77000-millones-octavo-mayor-incremento-historia/amp/",
+   "why": "Los datos de deuda que el vídeo usa para dimensionar la herencia fiscal."
+  },
+  {
+   "type": "Artículo",
+   "t": "Sánchez quiere presupuestos para 2026 pero defiende los prorrogados",
+   "a": "Forbes España",
+   "lang": "ES",
+   "url": "https://forbes.es/economia/830463/sanchez-quiere-presupuestos-para-2026-pero-defiende-los-prorrogados-le-sientan-bien-a-la-economia/",
+   "why": "Explica por qué el país sigue funcionando con las cuentas de 2023 y el argumento a favor de la prórroga."
+  },
+  {
+   "type": "Artículo",
+   "t": "PP y Vox apenas abordan la IA en sus programas del 29N",
+   "a": "Público (columna de opinión)",
+   "lang": "ES",
+   "url": "https://www.publico.es/opinion/columnas/pp-vox-apenas-abordan-ia-programas-29n.html",
+   "why": "Desarrolla el último punto del vídeo: la ausencia de la IA y el empleo joven en los programas electorales."
+  },
+  {
+   "type": "Artículo",
+   "t": "IMF Executive Board Approves EFF for Ecuador",
+   "a": "Fondo Monetario Internacional, 11-03-2019",
+   "lang": "EN",
+   "url": "https://www.imf.org/en/news/articles/2019/03/11/ecuador-pr1972-imf-executive-board-approves-eff-for-ecuador",
+   "why": "El documento original del caso de Ecuador que el vídeo usa como comparación histórica."
   },
   {
    "type": "Libro",
-   "t": "Co-Intelligence: Living and Working with AI",
-   "a": "Ethan Mollick (2024)",
-   "lang": "EN",
-   "why": "Guía práctica de un profesor de Wharton para trabajar y enseñar con IA."
+   "t": "Por qué fracasan los países",
+   "a": "Daron Acemoglu y James A. Robinson",
+   "lang": "ES / EN",
+   "why": "Un clásico para entender por qué las instituciones, y no solo los presupuestos, deciden la prosperidad de un país."
   },
   {
-   "type": "Artículo",
-   "t": "The $2,000 hour problem: When AI efficiency collides with billable time",
-   "a": "Thomson Reuters Institute",
+   "type": "Libro",
+   "t": "This Time Is Different: Eight Centuries of Financial Folly",
+   "a": "Carmen M. Reinhart y Kenneth S. Rogoff",
    "lang": "EN",
-   "url": "https://legal.thomsonreuters.com/blog/the-2000-hour-problem-when-ai-efficiency-collides-with-billable-time-tri/",
-   "why": "Cómo choca la eficiencia de la IA con la hora facturable en los despachos."
+   "why": "Ocho siglos de crisis de deuda soberana: el marco histórico perfecto para valorar el endeudamiento actual."
   },
   {
-   "type": "Artículo",
-   "t": "The billable hour is not dead, but AI is chipping away at its prevalence",
-   "a": "Virginia Lawyers Weekly, 10-08-2026",
-   "lang": "EN",
-   "url": "https://valawyersweekly.com/2026/08/10/the-billable-hour-is-not-dead-but-ai-is-chipping-away-at-its-prevalence/",
-   "why": "Visión matizada: la hora facturable resiste, pero pierde terreno."
-  },
-  {
-   "type": "Artículo",
-   "t": "A decade after Hinton said AI would make radiologists obsolete, demand keeps growing",
-   "a": "Fortune",
-   "lang": "EN",
-   "url": "https://fortune.com/article/ai-godfather-radiologists-obsolete-salaries-up-to-571k-demand-growing/",
-   "why": "Contraejemplo útil: una profesión «condenada» por la IA que hoy tiene más demanda."
+   "type": "Libro",
+   "t": "La era de la humanidad",
+   "a": "Marc Vidal",
+   "lang": "ES",
+   "why": "El libro del propio Marc Vidal sobre trabajo, tecnología y la cuarta revolución industrial, en la línea de su análisis sobre IA y empleo."
   }
  ]
 }
