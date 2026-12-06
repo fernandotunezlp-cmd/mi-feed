@@ -1,273 +1,266 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "items": [
   {
-   "id": "cmNAgb8vgiI",
-   "t": "OpenAI cambia de estrategia: ya no quiere usuarios, quiere dinero",
-   "ch": "IA EXPLICADA",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "0:55",
-   "news": true,
-   "why": "Resume con fuentes la noticia del día: los ingresos de OpenAI se estancan y arrastran a toda la bolsa tecnológica."
-  },
-  {
-   "id": "w1ic4CsjGyE",
-   "t": "Por qué Nvidia no entregó a tiempo su informe a la SEC",
-   "ch": "Nic Puckrin",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "2:35",
-   "news": true,
-   "why": "Explica, citando el documento de la SEC y AP, el segundo golpe a Nvidia: fallos en sus controles financieros."
-  },
-  {
-   "id": "4XEhCYM2o6I",
-   "t": "El oro y la plata se disparan tras la sorprendente destrucción de empleo en EE. UU.",
-   "ch": "Negocios TV",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "3:39",
-   "news": true,
-   "why": "Cómo reaccionaron bonos, oro y Nasdaq al dato de empleo de noviembre, a días de la decisión de la Fed."
-  },
-  {
-   "id": "ej1B-5UkbY0",
-   "t": "Crece la inquietud por los ciberataques: HSBC pide reforzar sus defensas digitales",
-   "ch": "Negocios TV",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "1:36",
-   "news": true,
-   "why": "Muestra cómo el miedo al cifrado ya ha llegado a la gran banca y no solo a Bitcoin."
-  },
-  {
-   "id": "15XV55WVMq4",
-   "t": "¿Pucherazo con el voto de fuera? Cambia un escaño, por ahora",
-   "ch": "A Todo Esto",
+   "id": "LAYHomVxhtA",
+   "t": "PP y Vox empiezan a negociar el Gobierno: qué se sabe y qué falta por decidir",
+   "ch": "Pasado a limpio",
    "cat": "Actualidad",
    "lang": "ES",
-   "dur": "1:10",
+   "dur": "1:06",
    "news": true,
-   "why": "Verifica con datos los bulos sobre el voto exterior del 29-N: qué cambia en el escrutinio y qué no."
+   "why": "Resume con fuentes oficiales (Interior, BOE) el calendario hasta la investidura y lo que aún está en el aire."
   },
   {
-   "id": "SKsbpzTyLTo",
-   "t": "Canadá, dispuesta a contraatacar tras un hackeo masivo hecho con IA",
-   "ch": "Global News",
-   "cat": "Actualidad",
+   "id": "QUfEpMfP4j8",
+   "t": "El consumo y el empleo sostienen el crecimiento en España según la OCDE",
+   "ch": "RTVE Noticias",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:51",
+   "news": true,
+   "why": "Las previsiones de la OCDE para España: crecimiento, inflación alta hasta 2028 y las reformas que pide."
+  },
+  {
+   "id": "yhAky45GCrg",
+   "t": "¿Está estallando la burbuja de la IA? OpenAI incumple su objetivo y el KOSPI cae un 5 %",
+   "ch": "bitter-broccoli",
+   "cat": "Finanzas",
    "lang": "EN",
-   "dur": "2:03",
+   "dur": "1:31",
    "news": true,
-   "why": "Un caso real de cómo la IA acelera los ciberataques contra gobiernos y empresas."
+   "why": "Una economista compara las valoraciones actuales con las de 2000 (CAPE, q de Tobin) sin alarmismo."
   },
   {
-   "id": "n0gaAYep1mU",
-   "t": "NBC habla con «AI Emma», el chatbot viral por sus fallos",
-   "ch": "NBC News",
+   "id": "RTyrlq8vUpo",
+   "t": "EE. UU. pierde 6.000 empleos mientras la Fed prepara una subida de tipos",
+   "ch": "American Realist",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "0:34",
+   "news": true,
+   "why": "El dato de empleo de noviembre en 30 segundos y por qué importa para la reunión de la Fed del 9 de diciembre."
+  },
+  {
+   "id": "05sM59UnZa0",
+   "t": "¿Ha roto la IA el cifrado? Qué significa el aviso de la NSA para ti",
+   "ch": "Nate B Jones",
    "cat": "IA",
    "lang": "EN",
-   "dur": "2:34",
+   "dur": "2:58",
    "news": true,
-   "why": "Ilustra lo realistas que son ya los avatares de IA y el debate sobre quien presta su cara y su voz."
+   "why": "Explica con claridad RSA, curvas elípticas y la migración poscuántica, y qué puede hacer un usuario normal."
   },
   {
-   "id": "Ev2_el-mLno",
-   "t": "Se estrena en un cine de Los Ángeles un largometraje hecho con IA",
-   "ch": "CBS Evening News",
+   "id": "L4N-_KwSffE",
+   "t": "Trump presume de empleos ligados a la IA tras una semana de titulares duros para Nvidia",
+   "ch": "WKYC (AP)",
    "cat": "IA",
    "lang": "EN",
-   "dur": "2:03",
+   "dur": "2:08",
    "news": true,
-   "why": "Primera película generada con IA en salas: buen ejemplo para debatir con alumnos sobre autoría y creatividad."
+   "why": "La apuesta política de EE. UU. por los chips (TSMC en Arizona) en plena tormenta de Nvidia en el Senado."
   },
   {
-   "id": "jaSAiyH4pxQ",
-   "t": "El rey Carlos III presenta diez «reglas de seguridad» para la IA",
-   "ch": "9 News Australia",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "1:58",
+   "id": "srTvhNQs1CQ",
+   "t": "El Banco de España no ve riesgo de crisis financiera en la vivienda",
+   "ch": "RTVE Noticias",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:31",
    "news": true,
-   "why": "Los principios voluntarios firmados con OpenAI, Google y Nvidia: qué piden y por qué no obligan a nadie."
+   "why": "Por qué los precios suben como nunca pero el supervisor descarta una burbuja como la de 2008."
   },
   {
-   "id": "Cpc9e6wevf8",
-   "t": "Mantener la IA bajo control humano o arriesgarse a la extinción, avisa un inversor de Anthropic",
-   "ch": "BBC News",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "0:52",
+   "id": "v2v8hVmxcYg",
+   "t": "35.400 euros de deuda por cabeza",
+   "ch": "La Cifra",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:59",
    "news": true,
-   "why": "En menos de un minuto, el argumento de fondo del debate sobre seguridad de la IA."
+   "why": "La deuda pública explicada con un solo número, con datos del Banco de España y el INE: ideal para clase."
   },
   {
-   "id": "opS6fhzEuBw",
-   "t": "¿Qué es Artex? La herramienta contra ciberataques que ahora se usa para hackear",
-   "ch": "Noticias Telemundo",
+   "id": "xJ4q0EegdxM",
+   "t": "Noticias de IA de la semana: ¿una IA puede abrir el candado de tu banco?",
+   "ch": "CafeterIA",
    "cat": "IA",
    "lang": "ES",
-   "dur": "1:02",
+   "dur": "1:17",
    "news": true,
-   "why": "Explica sin tecnicismos cómo una IA defensiva acabó en manos de atacantes sin conocimientos técnicos."
+   "why": "Las cinco noticias de IA de la semana ordenadas por importancia y con enlaces a las fuentes."
   },
   {
-   "id": "g-esJq7LZ7w",
-   "t": "Claude y GPT ya se pueden instalar dentro de tu empresa",
-   "ch": "Fazt",
+   "id": "vozQsZytKI8",
+   "t": "Mil millones de personas usan ChatGPT cada semana, pero los ingresos de OpenAI apenas se mueven",
+   "ch": "AI Inquirer",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:39",
+   "news": true,
+   "why": "Ayuda a entender el desfase entre uso masivo e ingresos que hoy preocupa a los mercados."
+  },
+  {
+   "id": "8tFJF9PYFaI",
+   "t": "La IA pone a prueba la seguridad de internet: criptografía poscuántica",
+   "ch": "Inconciencia",
    "cat": "IA",
    "lang": "ES",
-   "dur": "1:30",
+   "dur": "2:08",
    "news": true,
-   "why": "Por qué bancos, hospitales y gobiernos querían esto y qué significa para la privacidad de los datos."
+   "why": "Divulgación en castellano sobre números primos, RSA y por qué cambiar los candados de internet lleva años."
   },
   {
-   "id": "tAtzoHXdQFo",
-   "t": "Demandas contra Google por funciones de IA que los colegios no pueden desactivar",
-   "ch": "TRT World",
+   "id": "QLRK9IheIm0",
+   "t": "Por qué Anthropic ha retrasado su próximo modelo de IA",
+   "ch": "Explore AI",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "0:37",
+   "news": true,
+   "why": "Repaso exprés de la semana en IA: pausa de entrenamiento, robotaxis, Neuralink y cifrado."
+  },
+  {
+   "id": "gKYT8UyYva0",
+   "t": "¿La gran lección para España? Por qué bajar el precio de la vivienda no siempre es una bendición",
+   "ch": "elEconomista",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:21",
+   "news": false,
+   "why": "El caso de Australia muestra el efecto riqueza de una caída brusca de precios en un país de propietarios."
+  },
+  {
+   "id": "1katqTEpmdc",
+   "t": "¿Prohibir ChatGPT en las escuelas? No sirve, y te explico por qué",
+   "ch": "Docente Pro",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:26",
+   "news": false,
+   "why": "Una idea directa para tu aula: si la IA puede hacer la tarea, hay que rediseñar la tarea."
+  },
+  {
+   "id": "sxTSKMStKik",
+   "t": "El futuro de la IA en los colegios públicos de Nueva York",
+   "ch": "FOX 5 New York",
    "cat": "Educación",
    "lang": "EN",
-   "dur": "1:18",
-   "news": true,
-   "why": "Te afecta como docente: el debate sobre quién decide qué IA entra en el aula."
+   "dur": "2:37",
+   "news": false,
+   "why": "Cómo regula la IA el mayor distrito escolar de EE. UU.: referencia útil para el debate en España."
   },
   {
-   "id": "D61nVVMA0ys",
-   "t": "Guardería gratis para todos: la promesa del PP",
-   "ch": "FOCO NACIONAL 365",
+   "id": "18roC-SG7vQ",
+   "t": "Lo que los alumnos no cuentan a sus profesores sobre la IA",
+   "ch": "Smart Social",
    "cat": "Educación",
+   "lang": "EN",
+   "dur": "1:07",
+   "news": false,
+   "why": "Por qué el miedo a ser pillados impide que los alumnos pregunten cómo usar bien la IA."
+  },
+  {
+   "id": "FA0cBIqiJ5s",
+   "t": "Una flecha de 15 cm en la cara… y un médico inventó esto",
+   "ch": "Oko, viajero de la historia",
+   "cat": "Historia",
    "lang": "ES",
+   "dur": "1:08",
+   "news": false,
+   "why": "La cirugía de John Bradmore a Enrique V (1403), con fuentes primarias y matices bien señalados."
+  },
+  {
+   "id": "frsANIO6Cl8",
+   "t": "Por qué bajaban un canario a la mina… y el invento para salvarlo",
+   "ch": "Oko, viajero de la historia",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "1:07",
+   "news": false,
+   "why": "Historia industrial con fuentes (Haldane, Science Museum) que desmonta un tópico: buen gancho para ESO."
+  },
+  {
+   "id": "0jItQILK6bQ",
+   "t": "Lo que seguramente no sabías de los soldados romanos",
+   "ch": "betyoudidnt",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "0:51",
+   "news": false,
+   "why": "Mulas de Mario, campamentos diarios, diezmado y las tablillas de Vindolanda en menos de un minuto."
+  },
+  {
+   "id": "F55NzDpTDf8",
+   "t": "¿De verdad la gente moría a los 30 en la Edad Media?",
+   "ch": "Illustrated Facts",
+   "cat": "Historia",
+   "lang": "EN",
    "dur": "0:41",
-   "news": true,
-   "why": "Qué propone el futuro Gobierno para el 0-3, cuánto cuesta hoy y en qué comunidades ya es gratis."
-  },
-  {
-   "id": "arfOyGtL5Vo",
-   "t": "Por qué evaluar a los maestros es tan antipático",
-   "ch": "Un Continente Posible",
-   "cat": "Educación",
-   "lang": "ES",
-   "dur": "1:34",
    "news": false,
-   "why": "Moisés Wasserman plantea una idea incómoda: evaluar el sistema, profesores incluidos, si los resultados no mejoran."
-  },
-  {
-   "id": "6SPfLmdS3Qo",
-   "t": "50 € al mes desde bebé: ¿cuánto tendrías a los 65?",
-   "ch": "jugadabolsa",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "0:45",
-   "news": false,
-   "why": "Una cuenta sencilla de interés compuesto que sirve tanto para tus finanzas como para clase."
-  },
-  {
-   "id": "M19bdStg0h4",
-   "t": "Si cae un 50 %, necesitas subir un 100 %: por qué",
-   "ch": "La Pizarra Financiera",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "0:49",
-   "news": false,
-   "why": "La aritmética de las caídas, muy oportuna en un día de desplomes en la bolsa y en Bitcoin."
-  },
-  {
-   "id": "ujtsO6wxujo",
-   "t": "La historia de España en 3 minutos",
-   "ch": "Historia Dibujada",
-   "cat": "Historia",
-   "lang": "ES",
-   "dur": "2:49",
-   "news": false,
-   "why": "De Atapuerca al euro con mapas y fuentes: material directo para repasar con tus alumnos de ESO."
-  },
-  {
-   "id": "ItazaGSJjHU",
-   "t": "El asedio de Tiro en 2 minutos",
-   "ch": "The Silk Atlas",
-   "cat": "Historia",
-   "lang": "EN",
-   "dur": "2:26",
-   "news": false,
-   "why": "Cómo Alejandro construyó un camino sobre el mar para tomar una isla, y por qué Tiro ya no es isla."
-  },
-  {
-   "id": "qtL_FyA5j10",
-   "t": "Por qué hizo todas las tuberías el doble de grandes",
-   "ch": "Why Town",
-   "cat": "Historia",
-   "lang": "EN",
-   "dur": "0:52",
-   "news": false,
-   "why": "El Gran Hedor de Londres de 1858 y la previsión de Bazalgette: una lección de historia urbana en un minuto."
+   "why": "Desmonta el mito de la esperanza de vida medieval explicando el peso de la mortalidad infantil."
   }
  ],
  "deep": {
-  "id": "8Jn68s-MPGQ",
-  "t": "La burbuja de la IA se agrieta otra vez: esta vez es OpenAI",
-  "ch": "UnCovered Money",
-  "lang": "EN",
-  "dur": "30:43",
-  "why": "Explica a fondo la noticia que domina la edición: por qué un informe sobre los ingresos estancados de OpenAI hizo caer a Nvidia, Oracle, CoreWeave y a las bolsas asiáticas. Lo hace con fuentes citadas, sin recomendar inversiones y comparándolo con la burbuja puntocom, lo que le da perspectiva histórica.",
+  "id": "ghTvBQsRMbM",
+  "t": "Algo grave está pasando con tu sueldo y la inteligencia artificial: el fin del cobro por horas",
+  "ch": "Marc Vidal",
+  "lang": "ES",
+  "dur": "20:08",
+  "why": "La edición gira en torno a la economía de la IA: ingresos de OpenAI, valoraciones y empleo. Marc Vidal baja el debate al bolsillo: qué pasa con los sueldos cuando la IA hace en minutos lo que antes costaba días.",
   "points": [
-   "Qué son los «ingresos anualizados» de OpenAI y por qué 50.000 millones planos durante dos meses preocupan al mercado.",
-   "La cadena de dependencias: unos 750.000 millones comprometidos en computación frente a lo que de verdad ingresa, y quién está expuesto (Oracle, CoreWeave, Nvidia, SoftBank).",
-   "Por qué el dinero no desaparece sino que se mueve: el caso de Anthropic y la caída del precio de los tokens.",
-   "Tres escenarios posibles y la comparación con Cisco y la fibra oscura de 2001."
+   "Origen de la hora facturable (1958) y por qué la IA la deja sin sentido: quien trabaja más rápido cobra menos.",
+   "El aviso de Mustafa Suleyman (Microsoft) sobre el «umbral» que está cruzando la IA.",
+   "Riesgo frente a incertidumbre según Frank Knight: por qué nadie sabe cuántos traductores, radiólogos o programadores harán falta en 2035.",
+   "Alternativas a cobrar por horas: por resultado, por decisión, por garantía o por acceso."
   ]
  },
  "reads": [
   {
-   "type": "Artículo",
-   "t": "OpenAI reportedly missing revenue targets, sparking tech sell-off",
-   "a": "The Guardian, 4 dic 2026",
+   "type": "Libro",
+   "t": "Risk, Uncertainty and Profit",
+   "a": "Frank H. Knight (1921)",
    "lang": "EN",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-   "why": "La crónica de la noticia y de su efecto en las bolsas, con la respuesta de OpenAI."
-  },
-  {
-   "type": "Artículo",
-   "t": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
-   "a": "Reuters (vía Investing.com), 4 dic 2026",
-   "lang": "EN",
-   "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
-   "why": "El resumen de agencia con las cifras del informe del Wall Street Journal."
-  },
-  {
-   "type": "Artículo",
-   "t": "Nvidia misses SEC deadline for quarterly report",
-   "a": "Associated Press, dic 2026",
-   "lang": "EN",
-   "url": "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270",
-   "why": "El otro frente del día: el retraso del informe trimestral de Nvidia."
+   "why": "El clásico que cita el vídeo para distinguir riesgo medible de incertidumbre radical."
   },
   {
    "type": "Libro",
-   "t": "Manías, pánicos y cracs. Historia de las crisis financieras",
-   "a": "Charles P. Kindleberger y Robert Z. Aliber",
+   "t": "Poder y progreso",
+   "a": "Daron Acemoglu y Simon Johnson (2023)",
    "lang": "ES",
-   "why": "El clásico para entender cómo nacen y estallan las burbujas, de los tulipanes a hoy."
+   "why": "Mil años de tecnología y salarios: quién se queda con las ganancias de productividad."
   },
   {
    "type": "Libro",
-   "t": "Boom and Bust: A Global History of Financial Bubbles",
-   "a": "William Quinn y John D. Turner (2020)",
+   "t": "Co-Intelligence: Living and Working with AI",
+   "a": "Ethan Mollick (2024)",
    "lang": "EN",
-   "why": "Historia comparada de las burbujas, incluida la puntocom, con un marco claro para juzgar la actual."
+   "why": "Guía práctica de un profesor de Wharton para trabajar y enseñar con IA."
   },
   {
-   "type": "Libro",
-   "t": "Exuberancia irracional (Irrational Exuberance)",
-   "a": "Robert J. Shiller",
-   "lang": "ES / EN",
-   "why": "El Nobel que avisó de la burbuja puntocom explica el papel de las narrativas en los mercados."
-  },
-  {
-   "type": "Libro",
-   "t": "Empire of AI",
-   "a": "Karen Hao (2025)",
+   "type": "Artículo",
+   "t": "The $2,000 hour problem: When AI efficiency collides with billable time",
+   "a": "Thomson Reuters Institute",
    "lang": "EN",
-   "why": "Una investigación periodística sobre OpenAI que ayuda a entender su modelo de negocio y sus apuestas."
+   "url": "https://legal.thomsonreuters.com/blog/the-2000-hour-problem-when-ai-efficiency-collides-with-billable-time-tri/",
+   "why": "Cómo choca la eficiencia de la IA con la hora facturable en los despachos."
+  },
+  {
+   "type": "Artículo",
+   "t": "The billable hour is not dead, but AI is chipping away at its prevalence",
+   "a": "Virginia Lawyers Weekly, 10-08-2026",
+   "lang": "EN",
+   "url": "https://valawyersweekly.com/2026/08/10/the-billable-hour-is-not-dead-but-ai-is-chipping-away-at-its-prevalence/",
+   "why": "Visión matizada: la hora facturable resiste, pero pierde terreno."
+  },
+  {
+   "type": "Artículo",
+   "t": "A decade after Hinton said AI would make radiologists obsolete, demand keeps growing",
+   "a": "Fortune",
+   "lang": "EN",
+   "url": "https://fortune.com/article/ai-godfather-radiologists-obsolete-salaries-up-to-571k-demand-growing/",
+   "why": "Contraejemplo útil: una profesión «condenada» por la IA que hoy tiene más demanda."
   }
  ]
 }

@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "cmNAgb8vgiI",
+   "t": "OpenAI cambia de estrategia: ya no quiere usuarios, quiere dinero",
+   "ch": "IA EXPLICADA",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:55",
+   "news": true,
+   "why": "Resume con fuentes la noticia del día: los ingresos de OpenAI se estancan y arrastran a toda la bolsa tecnológica."
+  },
+  {
+   "id": "w1ic4CsjGyE",
+   "t": "Por qué Nvidia no entregó a tiempo su informe a la SEC",
+   "ch": "Nic Puckrin",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "2:35",
+   "news": true,
+   "why": "Explica, citando el documento de la SEC y AP, el segundo golpe a Nvidia: fallos en sus controles financieros."
+  },
+  {
+   "id": "4XEhCYM2o6I",
+   "t": "El oro y la plata se disparan tras la sorprendente destrucción de empleo en EE. UU.",
+   "ch": "Negocios TV",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "3:39",
+   "news": true,
+   "why": "Cómo reaccionaron bonos, oro y Nasdaq al dato de empleo de noviembre, a días de la decisión de la Fed."
+  },
+  {
+   "id": "ej1B-5UkbY0",
+   "t": "Crece la inquietud por los ciberataques: HSBC pide reforzar sus defensas digitales",
+   "ch": "Negocios TV",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:36",
+   "news": true,
+   "why": "Muestra cómo el miedo al cifrado ya ha llegado a la gran banca y no solo a Bitcoin."
+  },
+  {
+   "id": "15XV55WVMq4",
+   "t": "¿Pucherazo con el voto de fuera? Cambia un escaño, por ahora",
+   "ch": "A Todo Esto",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "1:10",
+   "news": true,
+   "why": "Verifica con datos los bulos sobre el voto exterior del 29-N: qué cambia en el escrutinio y qué no."
+  },
+  {
+   "id": "SKsbpzTyLTo",
+   "t": "Canadá, dispuesta a contraatacar tras un hackeo masivo hecho con IA",
+   "ch": "Global News",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "2:03",
+   "news": true,
+   "why": "Un caso real de cómo la IA acelera los ciberataques contra gobiernos y empresas."
+  },
+  {
+   "id": "n0gaAYep1mU",
+   "t": "NBC habla con «AI Emma», el chatbot viral por sus fallos",
+   "ch": "NBC News",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:34",
+   "news": true,
+   "why": "Ilustra lo realistas que son ya los avatares de IA y el debate sobre quien presta su cara y su voz."
+  },
+  {
+   "id": "Ev2_el-mLno",
+   "t": "Se estrena en un cine de Los Ángeles un largometraje hecho con IA",
+   "ch": "CBS Evening News",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:03",
+   "news": true,
+   "why": "Primera película generada con IA en salas: buen ejemplo para debatir con alumnos sobre autoría y creatividad."
+  },
+  {
+   "id": "jaSAiyH4pxQ",
+   "t": "El rey Carlos III presenta diez «reglas de seguridad» para la IA",
+   "ch": "9 News Australia",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "1:58",
+   "news": true,
+   "why": "Los principios voluntarios firmados con OpenAI, Google y Nvidia: qué piden y por qué no obligan a nadie."
+  },
+  {
+   "id": "Cpc9e6wevf8",
+   "t": "Mantener la IA bajo control humano o arriesgarse a la extinción, avisa un inversor de Anthropic",
+   "ch": "BBC News",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "0:52",
+   "news": true,
+   "why": "En menos de un minuto, el argumento de fondo del debate sobre seguridad de la IA."
+  },
+  {
+   "id": "opS6fhzEuBw",
+   "t": "¿Qué es Artex? La herramienta contra ciberataques que ahora se usa para hackear",
+   "ch": "Noticias Telemundo",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:02",
+   "news": true,
+   "why": "Explica sin tecnicismos cómo una IA defensiva acabó en manos de atacantes sin conocimientos técnicos."
+  },
+  {
+   "id": "g-esJq7LZ7w",
+   "t": "Claude y GPT ya se pueden instalar dentro de tu empresa",
+   "ch": "Fazt",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:30",
+   "news": true,
+   "why": "Por qué bancos, hospitales y gobiernos querían esto y qué significa para la privacidad de los datos."
+  },
+  {
+   "id": "tAtzoHXdQFo",
+   "t": "Demandas contra Google por funciones de IA que los colegios no pueden desactivar",
+   "ch": "TRT World",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "1:18",
+   "news": true,
+   "why": "Te afecta como docente: el debate sobre quién decide qué IA entra en el aula."
+  },
+  {
+   "id": "D61nVVMA0ys",
+   "t": "Guardería gratis para todos: la promesa del PP",
+   "ch": "FOCO NACIONAL 365",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:41",
+   "news": true,
+   "why": "Qué propone el futuro Gobierno para el 0-3, cuánto cuesta hoy y en qué comunidades ya es gratis."
+  },
+  {
+   "id": "arfOyGtL5Vo",
+   "t": "Por qué evaluar a los maestros es tan antipático",
+   "ch": "Un Continente Posible",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "1:34",
+   "news": false,
+   "why": "Moisés Wasserman plantea una idea incómoda: evaluar el sistema, profesores incluidos, si los resultados no mejoran."
+  },
+  {
+   "id": "6SPfLmdS3Qo",
+   "t": "50 € al mes desde bebé: ¿cuánto tendrías a los 65?",
+   "ch": "jugadabolsa",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:45",
+   "news": false,
+   "why": "Una cuenta sencilla de interés compuesto que sirve tanto para tus finanzas como para clase."
+  },
+  {
+   "id": "M19bdStg0h4",
+   "t": "Si cae un 50 %, necesitas subir un 100 %: por qué",
+   "ch": "La Pizarra Financiera",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:49",
+   "news": false,
+   "why": "La aritmética de las caídas, muy oportuna en un día de desplomes en la bolsa y en Bitcoin."
+  },
+  {
+   "id": "ujtsO6wxujo",
+   "t": "La historia de España en 3 minutos",
+   "ch": "Historia Dibujada",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:49",
+   "news": false,
+   "why": "De Atapuerca al euro con mapas y fuentes: material directo para repasar con tus alumnos de ESO."
+  },
+  {
+   "id": "ItazaGSJjHU",
+   "t": "El asedio de Tiro en 2 minutos",
+   "ch": "The Silk Atlas",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "2:26",
+   "news": false,
+   "why": "Cómo Alejandro construyó un camino sobre el mar para tomar una isla, y por qué Tiro ya no es isla."
+  },
+  {
+   "id": "qtL_FyA5j10",
+   "t": "Por qué hizo todas las tuberías el doble de grandes",
+   "ch": "Why Town",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "0:52",
+   "news": false,
+   "why": "El Gran Hedor de Londres de 1858 y la previsión de Bazalgette: una lección de historia urbana en un minuto."
+  }
+ ],
+ "deep": {
+  "id": "8Jn68s-MPGQ",
+  "t": "La burbuja de la IA se agrieta otra vez: esta vez es OpenAI",
+  "ch": "UnCovered Money",
+  "lang": "EN",
+  "dur": "30:43",
+  "why": "Explica a fondo la noticia que domina la edición: por qué un informe sobre los ingresos estancados de OpenAI hizo caer a Nvidia, Oracle, CoreWeave y a las bolsas asiáticas. Lo hace con fuentes citadas, sin recomendar inversiones y comparándolo con la burbuja puntocom, lo que le da perspectiva histórica.",
+  "points": [
+   "Qué son los «ingresos anualizados» de OpenAI y por qué 50.000 millones planos durante dos meses preocupan al mercado.",
+   "La cadena de dependencias: unos 750.000 millones comprometidos en computación frente a lo que de verdad ingresa, y quién está expuesto (Oracle, CoreWeave, Nvidia, SoftBank).",
+   "Por qué el dinero no desaparece sino que se mueve: el caso de Anthropic y la caída del precio de los tokens.",
+   "Tres escenarios posibles y la comparación con Cisco y la fibra oscura de 2001."
+  ]
+ },
+ "reads": [
+  {
+   "type": "Artículo",
+   "t": "OpenAI reportedly missing revenue targets, sparking tech sell-off",
+   "a": "The Guardian, 4 dic 2026",
+   "lang": "EN",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "why": "La crónica de la noticia y de su efecto en las bolsas, con la respuesta de OpenAI."
+  },
+  {
+   "type": "Artículo",
+   "t": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+   "a": "Reuters (vía Investing.com), 4 dic 2026",
+   "lang": "EN",
+   "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
+   "why": "El resumen de agencia con las cifras del informe del Wall Street Journal."
+  },
+  {
+   "type": "Artículo",
+   "t": "Nvidia misses SEC deadline for quarterly report",
+   "a": "Associated Press, dic 2026",
+   "lang": "EN",
+   "url": "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270",
+   "why": "El otro frente del día: el retraso del informe trimestral de Nvidia."
+  },
+  {
+   "type": "Libro",
+   "t": "Manías, pánicos y cracs. Historia de las crisis financieras",
+   "a": "Charles P. Kindleberger y Robert Z. Aliber",
+   "lang": "ES",
+   "why": "El clásico para entender cómo nacen y estallan las burbujas, de los tulipanes a hoy."
+  },
+  {
+   "type": "Libro",
+   "t": "Boom and Bust: A Global History of Financial Bubbles",
+   "a": "William Quinn y John D. Turner (2020)",
+   "lang": "EN",
+   "why": "Historia comparada de las burbujas, incluida la puntocom, con un marco claro para juzgar la actual."
+  },
+  {
+   "type": "Libro",
+   "t": "Exuberancia irracional (Irrational Exuberance)",
+   "a": "Robert J. Shiller",
+   "lang": "ES / EN",
+   "why": "El Nobel que avisó de la burbuja puntocom explica el papel de las narrativas en los mercados."
+  },
+  {
+   "type": "Libro",
+   "t": "Empire of AI",
+   "a": "Karen Hao (2025)",
+   "lang": "EN",
+   "why": "Una investigación periodística sobre OpenAI que ayuda a entender su modelo de negocio y sus apuestas."
+  }
+ ]
+}
