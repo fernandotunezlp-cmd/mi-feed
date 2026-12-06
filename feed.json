@@ -12,16 +12,6 @@
    "why": "Confirma que en Murcia el lunes 7 es festivo y resume los actos del Día de la Constitución con fuentes (EFE, Congreso)."
   },
   {
-   "id": "SBD_Xnicsm8",
-   "t": "Feijóo y Abascal: lo que se sabe",
-   "ch": "José Manuel López García",
-   "cat": "Actualidad",
-   "lang": "ES",
-   "dur": "2:59",
-   "news": true,
-   "why": "Separa lo confirmado de lo filtrado en la negociación PP-Vox: equipo negociador, presupuestos y ministerios."
-  },
-  {
    "id": "DCP7oZ_Wfdo",
    "t": "Feijóo: ¿qué cambiaría en tu bolsillo si gobierna?",
    "ch": "Sin opinar",
@@ -42,16 +32,6 @@
    "why": "Explica con documentos del BOE la diferencia entre ratificación, sanción y entrada en vigor: material directo para tus clases."
   },
   {
-   "id": "WXTIptERSVY",
-   "t": "Noticias financieras del 5 de diciembre: Nvidia se hunde, cae el empleo y se desploma el bitcoin",
-   "ch": "Finance Explained",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "2:43",
-   "news": true,
-   "why": "Resumen de la semana en Wall Street con cifras y fuentes (CNBC, BLS, Morningstar) y lo que hay que vigilar la próxima."
-  },
-  {
    "id": "gwg_h_lTcCw",
    "t": "La bolsa de EE. UU. abrirá 23 horas al día: lo bueno y lo malo",
    "ch": "Alejandría Tv",
@@ -60,56 +40,6 @@
    "dur": "1:31",
    "news": true,
    "why": "Desde hoy Wall Street opera casi sin cierre; explica qué cambia en horario español y por qué no conviene operar de madrugada."
-  },
-  {
-   "id": "bjPIHvmvHx8",
-   "t": "Reunión de la Fed del 9 de diciembre: subida esperada, qué mirar en el gráfico de puntos y por qué el IPC llega un día después",
-   "ch": "Edge Logic News US",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "3:57",
-   "news": true,
-   "why": "Te prepara para la decisión de tipos del miércoles, la que más moverá hipotecas y mercados esta semana."
-  },
-  {
-   "id": "6HJqNs26zWc",
-   "t": "Bolsa en caída: ¿burbuja o susto?",
-   "ch": "Vera Tech",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "2:43",
-   "news": true,
-   "why": "Explica desde cero qué es un índice, por qué la IA ahora tira de la bolsa hacia abajo y el papel de los tipos de interés."
-  },
-  {
-   "id": "ubT1EkECxUk",
-   "t": "Anthropic y OpenAI: su IA aún no publicada encontró fallos en el cifrado de internet",
-   "ch": "Dig Deep Tech",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "0:49",
-   "news": true,
-   "why": "La confirmación oficial del 5 de diciembre: qué se ha roto, qué no y qué sigue sin confirmarse, con fuentes enlazadas."
-  },
-  {
-   "id": "d6zAHHgNDnw",
-   "t": "Nvidia retrasa su informe e investiga a su jefe",
-   "ch": "Noticias de IA",
-   "cat": "IA",
-   "lang": "ES",
-   "dur": "1:08",
-   "news": true,
-   "why": "Clave para entender la caída de las tecnológicas: solo había pasado una vez, en 2006, y Huang comparece el 10 de diciembre."
-  },
-  {
-   "id": "eeNwXbEUC8Q",
-   "t": "La cifra de 3.000 millones en anuncios de OpenAI no es lo que parece",
-   "ch": "Nic Puckrin",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "1:42",
-   "news": true,
-   "why": "Enseña a leer con espíritu crítico una cifra anualizada a partir de un solo día de ventas (Cyber Monday)."
   },
   {
    "id": "5h7wQHIMq-E",
@@ -122,14 +52,14 @@
    "why": "Lo más reciente del día en IA en minuto y medio, incluida la decisión de YouTube de no pagar por música 100 % artificial."
   },
   {
-   "id": "g9_rPBGkXdk",
-   "t": "Lo que pasó esta semana en la inteligencia artificial: caída en bolsa, un ataque de IA y más",
-   "ch": "Yakutia 71",
+   "id": "zMKOcLHV93w",
+   "t": "Google DeepMind convierte 28.000 artículos en código verificable y la IA marca más de 1.100 como «refutados»: el debate",
+   "ch": "AI is changing the world",
    "cat": "IA",
-   "lang": "ES",
-   "dur": "2:02",
+   "lang": "EN",
+   "dur": "2:05",
    "news": true,
-   "why": "Resumen de la semana (29 nov-5 dic) para no perderte nada: OpenAI, Nvidia, DeepMind, TSMC y Claude en empresas."
+   "why": "Tema nuevo: qué es Formal Papers y por qué expertos como De Moura avisan de que una prueba verificada no garantiza una traducción fiel."
   },
   {
    "id": "fBB5bcUjJnI",
@@ -160,16 +90,6 @@
    "dur": "0:50",
    "news": true,
    "why": "Analiza la guía de Microsoft para colegios y distingue lo que son compromisos de la empresa de lo que está regulado."
-  },
-  {
-   "id": "spRfNI_VREw",
-   "t": "Warren Buffett: el legado y las lecciones del Oráculo de Omaha",
-   "ch": "Deranged History",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "2:53",
-   "news": false,
-   "why": "Tras su muerte a los 96 años, repasa a Graham, Munger, el interés compuesto y la apuesta contra los fondos de cobertura."
   },
   {
    "id": "N_i13bISfbc",
