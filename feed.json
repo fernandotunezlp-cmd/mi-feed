@@ -1,202 +1,28 @@
-{
- "date": "2026-12-06",
- "items": [
-  {
-   "id": "isikUC_xrBw",
-   "t": "¿Libras mañana? Solo es festivo en 9 comunidades",
-   "ch": "Al Día en 1 Minuto",
-   "cat": "Actualidad",
-   "lang": "ES",
-   "dur": "0:54",
-   "news": true,
-   "why": "Confirma que en Murcia el lunes 7 es festivo y resume los actos del Día de la Constitución con fuentes (EFE, Congreso)."
-  },
-  {
-   "id": "DCP7oZ_Wfdo",
-   "t": "Feijóo: ¿qué cambiaría en tu bolsillo si gobierna?",
-   "ch": "Sin opinar",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "2:10",
-   "news": true,
-   "why": "Repasa las medidas del programa del PP (IVA de vivienda, IRPF joven) aclarando que son propuestas, no leyes."
-  },
-  {
-   "id": "ksWyR9f15rI",
-   "t": "Día de la Constitución: ¿por qué se celebra el 6 de diciembre?",
-   "ch": "La Gran Historia De España",
-   "cat": "Historia",
-   "lang": "ES",
-   "dur": "2:31",
-   "news": true,
-   "why": "Explica con documentos del BOE la diferencia entre ratificación, sanción y entrada en vigor: material directo para tus clases."
-  },
-  {
-   "id": "gwg_h_lTcCw",
-   "t": "La bolsa de EE. UU. abrirá 23 horas al día: lo bueno y lo malo",
-   "ch": "Alejandría Tv",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "1:31",
-   "news": true,
-   "why": "Desde hoy Wall Street opera casi sin cierre; explica qué cambia en horario español y por qué no conviene operar de madrugada."
-  },
-  {
-   "id": "5h7wQHIMq-E",
-   "t": "3 noticias de IA hoy: fallos en el cifrado, Amazon Chronos-3 y YouTube frente a la música hecha con IA",
-   "ch": "Escuela para el Éxito",
-   "cat": "IA",
-   "lang": "ES",
-   "dur": "1:37",
-   "news": true,
-   "why": "Lo más reciente del día en IA en minuto y medio, incluida la decisión de YouTube de no pagar por música 100 % artificial."
-  },
-  {
-   "id": "zMKOcLHV93w",
-   "t": "Google DeepMind convierte 28.000 artículos en código verificable y la IA marca más de 1.100 como «refutados»: el debate",
-   "ch": "AI is changing the world",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "2:05",
-   "news": true,
-   "why": "Tema nuevo: qué es Formal Papers y por qué expertos como De Moura avisan de que una prueba verificada no garantiza una traducción fiel."
-  },
-  {
-   "id": "fBB5bcUjJnI",
-   "t": "La jefa del espionaje británico: el mundo vive ahora en la «no paz»",
-   "ch": "Night Cable",
-   "cat": "Actualidad",
-   "lang": "EN",
-   "dur": "0:51",
-   "news": true,
-   "why": "El discurso del MI6 en el Foro de Doha sobre Rusia, IA y seguridad europea, contado con fuentes y sin dramatismo."
-  },
-  {
-   "id": "OV5WCS_zYpQ",
-   "t": "Los profesores de Madrid han votado en plena huelga, y el resultado no deja dudas",
-   "ch": "Noticias Explicadas",
-   "cat": "Educación",
-   "lang": "ES",
-   "dur": "1:12",
-   "news": true,
-   "why": "Resultado de las elecciones sindicales docentes en plena huelga indefinida y qué cambia para la negociación."
-  },
-  {
-   "id": "mF8JyJDlOGY",
-   "t": "¿Quién controla la IA en el aula? La nueva guía de Microsoft",
-   "ch": "Inboxsmith",
-   "cat": "Educación",
-   "lang": "EN",
-   "dur": "0:50",
-   "news": true,
-   "why": "Analiza la guía de Microsoft para colegios y distingue lo que son compromisos de la empresa de lo que está regulado."
-  },
-  {
-   "id": "N_i13bISfbc",
-   "t": "¿El edificio del colegio hace que tus alumnos aprendan menos?",
-   "ch": "Mindset Mastery",
-   "cat": "Educación",
-   "lang": "EN",
-   "dur": "3:55",
-   "news": false,
-   "why": "Resume estudios serios (Salford, Lancet, NBER) sobre aire, calor, ruido y luz en el aula, con ideas aplicables en tu instituto."
-  },
-  {
-   "id": "gyRokFRUv0c",
-   "t": "La epidemia de baile de 1518",
-   "ch": "Crónica Breve",
-   "cat": "Historia",
-   "lang": "ES",
-   "dur": "1:18",
-   "news": false,
-   "why": "Un caso de histeria colectiva bien documentado que distingue lo que dicen las crónicas de 1518 de lo añadido después."
-  },
-  {
-   "id": "xpa-V1dnGBU",
-   "t": "¿Existió la doncella de hierro? Su primera mención es de 1793",
-   "ch": "Why Storian - The World Explained",
-   "cat": "Historia",
-   "lang": "EN",
-   "dur": "1:08",
-   "news": false,
-   "why": "Desmonta un mito «medieval» con fuentes primarias: un ejemplo excelente de crítica de fuentes para llevar a clase."
-  }
- ],
- "deep": {
-  "id": "Jgfxf7MDkGU",
-  "t": "Sánchez dimite: la cuenta que nadie quiere pagar (y vas a pagar tú desde el 1 de enero)",
-  "ch": "Marc Vidal",
-  "lang": "ES",
-  "dur": "17:25",
-  "why": "Marc Vidal mira más allá de quién gobierna y analiza la herencia económica que recibirá el próximo Gobierno. Es el contexto de fondo de casi todas las noticias de hoy: la negociación PP-Vox, el programa económico de Feijóo y la incertidumbre de los mercados.",
-  "points": [
-   "Por qué España llega al cambio de Gobierno con los Presupuestos de 2023 prorrogados y una deuda pública que sigue creciendo.",
-   "Qué pasa cuando el 31 de diciembre llega el último pago de los fondos Next Generation y desaparece ese colchón desde el 1 de enero.",
-   "La lección de Ecuador en 2019, cuando se acabó el dinero extraordinario, y lo que propone el PP sobre auditoría del gasto y vivienda.",
-   "La pregunta que ningún programa se hace: el empleo joven ante la inteligencia artificial."
-  ]
- },
- "reads": [
-  {
-   "type": "Artículo",
-   "t": "Culmina el Plan de Recuperación",
-   "a": "La Moncloa, 30-09-2026",
-   "lang": "ES",
-   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/economia-comercio-empresa/paginas/2026/300926-culmina-plan-recuperacion.aspx",
-   "why": "La fuente oficial sobre el final de los fondos europeos que Marc Vidal señala como el gran cambio del 1 de enero."
-  },
-  {
-   "type": "Artículo",
-   "t": "La deuda pública se dispara 77.000 millones, el octavo mayor incremento de la historia",
-   "a": "El Independiente, 01-04-2026",
-   "lang": "ES",
-   "url": "https://www.elindependiente.com/economia/2026/04/01/deuda-publica-dispara-77000-millones-octavo-mayor-incremento-historia/amp/",
-   "why": "Los datos de deuda que el vídeo usa para dimensionar la herencia fiscal."
-  },
-  {
-   "type": "Artículo",
-   "t": "Sánchez quiere presupuestos para 2026 pero defiende los prorrogados",
-   "a": "Forbes España",
-   "lang": "ES",
-   "url": "https://forbes.es/economia/830463/sanchez-quiere-presupuestos-para-2026-pero-defiende-los-prorrogados-le-sientan-bien-a-la-economia/",
-   "why": "Explica por qué el país sigue funcionando con las cuentas de 2023 y el argumento a favor de la prórroga."
-  },
-  {
-   "type": "Artículo",
-   "t": "PP y Vox apenas abordan la IA en sus programas del 29N",
-   "a": "Público (columna de opinión)",
-   "lang": "ES",
-   "url": "https://www.publico.es/opinion/columnas/pp-vox-apenas-abordan-ia-programas-29n.html",
-   "why": "Desarrolla el último punto del vídeo: la ausencia de la IA y el empleo joven en los programas electorales."
-  },
-  {
-   "type": "Artículo",
-   "t": "IMF Executive Board Approves EFF for Ecuador",
-   "a": "Fondo Monetario Internacional, 11-03-2019",
-   "lang": "EN",
-   "url": "https://www.imf.org/en/news/articles/2019/03/11/ecuador-pr1972-imf-executive-board-approves-eff-for-ecuador",
-   "why": "El documento original del caso de Ecuador que el vídeo usa como comparación histórica."
-  },
-  {
-   "type": "Libro",
-   "t": "Por qué fracasan los países",
-   "a": "Daron Acemoglu y James A. Robinson",
-   "lang": "ES / EN",
-   "why": "Un clásico para entender por qué las instituciones, y no solo los presupuestos, deciden la prosperidad de un país."
-  },
-  {
-   "type": "Libro",
-   "t": "This Time Is Different: Eight Centuries of Financial Folly",
-   "a": "Carmen M. Reinhart y Kenneth S. Rogoff",
-   "lang": "EN",
-   "why": "Ocho siglos de crisis de deuda soberana: el marco histórico perfecto para valorar el endeudamiento actual."
-  },
-  {
-   "type": "Libro",
-   "t": "La era de la humanidad",
-   "a": "Marc Vidal",
-   "lang": "ES",
-   "why": "El libro del propio Marc Vidal sobre trabajo, tecnología y la cuarta revolución industrial, en la línea de su análisis sobre IA y empleo."
-  }
- ]
-}
+{"date":"2026-12-07","items":[
+{"id":"0PBFe14Dpd0","t":"Alsina explica por qué la UCO investiga a Sánchez: las reuniones con Leire Díez y Santos Cerdán","ch":"Onda Cero","cat":"Actualidad","lang":"ES","dur":"2:00","news":true,"why":"Tras la dimisión ya comentada, lo nuevo es el frente judicial: las dos hipótesis de la UCO, explicadas con calma."},
+{"id":"jt7pADHQZgU","t":"Las últimas 24 horas en geopolítica en 90 segundos","ch":"Paralelo 24","cat":"Actualidad","lang":"ES","dur":"1:35","news":true,"why":"Repaso rápido del fin de semana: Eisenkot frente a Netanyahu, Zelenski en Londres y lo que dice la CIA de Putin."},
+{"id":"Xv5Ovu35moM","t":"¿Y si tus chats privados con una IA salieran a la venta?","ch":"DW News","cat":"IA","lang":"EN","dur":"1:43","news":true,"why":"Hoy y mañana un juez decide la venta de Character.AI y los chats de 21 millones de cuentas: privacidad e IA en un caso real."},
+{"id":"T9T6yAk_W-w","t":"Musk pierde 37.000 millones en un día: Tesla y SpaceX caen sin acuerdo de fusión","ch":"Forbes","cat":"Finanzas","lang":"EN","dur":"1:56","news":true,"why":"La posible fusión Tesla-SpaceX sería la mayor de la historia; aquí se ve cuánto pesan las expectativas en bolsa."},
+{"id":"VZbDXhhyBVg","t":"Jubilación a los 67 en 2027: los cambios en pensiones y nóminas","ch":"El Dato del Día","cat":"Finanzas","lang":"ES","dur":"0:50","news":true,"why":"Desde el 1 de enero cambian edad de jubilación, años exigidos y cotizaciones (MEI y cuota de solidaridad): te afecta directamente."},
+{"id":"y1RBBpvbMxQ","t":"La IA ayudó a resolver un misterio de las matemáticas, ¿recibirá el premio de un millón de dólares?","ch":"BBC News Mundo","cat":"IA","lang":"ES","dur":"1:26","news":true,"why":"El Instituto Clay duda si premiar una demostración hecha con IA: el debate sobre el mérito que se avecina también en las aulas."},
+{"id":"JIFv5ZWuDic","t":"Bloomberg: Apple estudia una App Store para agentes de inteligencia artificial","ch":"Canal Mutuo","cat":"IA","lang":"ES","dur":"0:49","news":true,"why":"Pista de hacia dónde van los móviles: agentes que hacen tareas por ti y quién cobra por ellos (aún sin confirmar)."},
+{"id":"Y0-pNzcsYxY","t":"Por qué las aulas coreanas parecen ahora controles de aeropuerto","ch":"KOREA NOW","cat":"Educación","lang":"EN","dur":"3:06","news":true,"why":"Corea vigila los exámenes con detectores por miedo a las gafas y dispositivos con IA: un aviso de lo que puede llegar a la ESO."},
+{"id":"DgN2UNvqAFs","t":"Trump recorta fondos para alumnos que aprenden inglés mientras los docentes piden más apoyo","ch":"Frazz","cat":"Educación","lang":"EN","dur":"0:55","news":true,"why":"Política educativa en EE. UU. contada por una exprofesora: útil para comparar con la atención a la diversidad aquí."},
+{"id":"z-C3rNoWWic","t":"El fin del efectivo: el plan del Banco Central Europeo","ch":"Marc Vidal","cat":"Finanzas","lang":"ES","dur":"1:27","news":false,"why":"Único vídeo sobre el euro digital hoy, con el dato nuevo: el piloto de 2027 sigue con 36 entidades aunque aún no hay ley."},
+{"id":"jhXWdfuujzM","t":"Por qué que la curva de tipos se «arregle» sola es una señal de alarma","ch":"Follow the Debt","cat":"Finanzas","lang":"EN","dur":"2:06","news":false,"why":"Explica con datos de la Fed y el NBER el indicador de recesión más citado, con sus límites, en dos minutos."},
+{"id":"p1Pe2KoXJhs","t":"La IA podría evitar cientos de muertes en hospitales cada año","ch":"National Review","cat":"IA","lang":"EN","dur":"1:07","news":false,"why":"El lado útil de la IA con cifras concretas: triaje de infartos, mamografías y alertas tempranas."},
+{"id":"VUojRCgXTMU","t":"Los estudiantes empiezan a rebelarse contra la IA en sus campus","ch":"Admittedly","cat":"Educación","lang":"EN","dur":"1:16","news":false,"why":"Distingue aprender a usar la IA de dejar que sustituya el aprendizaje: una idea clara para debatir con tus alumnos."},
+{"id":"K1ji_lJw9eI","t":"Sujetaba una bomba atómica con un destornillador… y se le resbaló","ch":"VayaHistory","cat":"Historia","lang":"ES","dur":"1:02","news":false,"why":"La historia del «núcleo del demonio» de Los Álamos, con fuentes, para hablar del final de la Segunda Guerra Mundial y la era nuclear."},
+{"id":"ksRGcyE4lGw","t":"Blindó justo donde no había balazos… y tenía razón","ch":"Jugada Maestra","cat":"Historia","lang":"ES","dur":"0:59","news":false,"why":"Abraham Wald y el sesgo del superviviente: historia y pensamiento crítico en un minuto, con bibliografía citada."},
+{"id":"8XOyWhTOdpk","t":"¿Por qué el Reino Unido son cuatro países? Y por qué tres hablan de irse","ch":"Geo 360 Explained","cat":"Historia","lang":"EN","dur":"1:45","news":false,"why":"De 1282 a 1922 con mapas: perfecto para explicar cómo se forman (y se tensan) los Estados compuestos."},
+{"id":"DzOHPUfEhyY","t":"Por qué el mundo no se pone de acuerdo sobre Crimea","ch":"AtlasChapters","cat":"Historia","lang":"EN","dur":"1:52","news":false,"why":"De Catalina la Grande a 2014 con la resolución 68/262 de la ONU: el trasfondo histórico de un conflicto actual."}
+],
+"deep":{"id":"2xupbb_ULxg","t":"¿Podemos fiarnos de una demostración de la hipótesis de Riemann hecha por una IA?","ch":"Computerphile","lang":"EN","dur":"11:26","why":"La demostración de Riemann hecha con Claude es el ejemplo más claro de la IA haciendo ciencia nueva. Un profesor del Imperial College explica qué significa que una máquina verifique millones de líneas de código y por qué eso no equivale a entender la prueba.","points":["Qué dice la hipótesis de Riemann y por qué importa para los números primos.","Cómo funciona Lean: un lenguaje en el que el ordenador comprueba cada paso de una demostración.","Por qué una prueba verificada por máquina puede ser correcta y a la vez ilegible para los humanos.","Qué cambia para la investigación (y la enseñanza) de las matemáticas cuando la IA produce demostraciones."]},
+"reads":[
+{"type":"Libro","t":"La música de los números primos","a":"Marcus du Sautoy (Acantilado)","lang":"ES","why":"La mejor introducción divulgativa a Riemann y a la caza de los primos, sin necesidad de saber matemáticas avanzadas."},
+{"type":"Libro","t":"Prime Obsession: Bernhard Riemann and the Greatest Unsolved Problem in Mathematics","a":"John Derbyshire","lang":"EN","why":"Alterna capítulos de historia y de matemáticas: ideal para entender el contexto del siglo XIX."},
+{"type":"Artículo","t":"Un empleado de Anthropic afirma haber resuelto el «Santo Grial» de los problemas matemáticos con ayuda de la IA","a":"CNN en Español (AP), 21-11-2026","lang":"ES","url":"https://cnnespanol.cnn.com/2026/11/21/economia/anthropic-problema-matematica-ia-ap","why":"La noticia original en castellano: qué se anunció y qué faltaba por comprobar."},
+{"type":"Artículo","t":"Millennium Prize Problems update","a":"Clay Mathematics Institute, 4-12-2026","lang":"EN","url":"https://www.claymath.org/news/millennium-prize-problems-update/","why":"La postura oficial de quien da el millón de dólares sobre verificación formal y comprensión humana."},
+{"type":"Artículo","t":"Lean verification of the Riemann Hypothesis","a":"Blog de la comunidad Lean","lang":"EN","url":"https://leanprover-community.github.io/blog/posts/riemann-hypothesis/","why":"Cómo se verificó la prueba, contado por quienes mantienen el sistema que la comprobó."},
+{"type":"Artículo","t":"To grieve, or not to grieve?","a":"Kevin Buzzard, Xena Project, 1-10-2026","lang":"EN","url":"https://xenaproject.wordpress.com/2026/10/01/to-grieve-or-not-to-grieve/","why":"Un matemático de Imperial College reflexiona sobre qué les queda a los humanos cuando la IA demuestra teoremas."}
+]}

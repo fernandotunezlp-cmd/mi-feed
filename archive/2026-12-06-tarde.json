@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-06",
+ "items": [
+  {
+   "id": "isikUC_xrBw",
+   "t": "¿Libras mañana? Solo es festivo en 9 comunidades",
+   "ch": "Al Día en 1 Minuto",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "0:54",
+   "news": true,
+   "why": "Confirma que en Murcia el lunes 7 es festivo y resume los actos del Día de la Constitución con fuentes (EFE, Congreso)."
+  },
+  {
+   "id": "DCP7oZ_Wfdo",
+   "t": "Feijóo: ¿qué cambiaría en tu bolsillo si gobierna?",
+   "ch": "Sin opinar",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "2:10",
+   "news": true,
+   "why": "Repasa las medidas del programa del PP (IVA de vivienda, IRPF joven) aclarando que son propuestas, no leyes."
+  },
+  {
+   "id": "ksWyR9f15rI",
+   "t": "Día de la Constitución: ¿por qué se celebra el 6 de diciembre?",
+   "ch": "La Gran Historia De España",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:31",
+   "news": true,
+   "why": "Explica con documentos del BOE la diferencia entre ratificación, sanción y entrada en vigor: material directo para tus clases."
+  },
+  {
+   "id": "gwg_h_lTcCw",
+   "t": "La bolsa de EE. UU. abrirá 23 horas al día: lo bueno y lo malo",
+   "ch": "Alejandría Tv",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:31",
+   "news": true,
+   "why": "Desde hoy Wall Street opera casi sin cierre; explica qué cambia en horario español y por qué no conviene operar de madrugada."
+  },
+  {
+   "id": "5h7wQHIMq-E",
+   "t": "3 noticias de IA hoy: fallos en el cifrado, Amazon Chronos-3 y YouTube frente a la música hecha con IA",
+   "ch": "Escuela para el Éxito",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:37",
+   "news": true,
+   "why": "Lo más reciente del día en IA en minuto y medio, incluida la decisión de YouTube de no pagar por música 100 % artificial."
+  },
+  {
+   "id": "zMKOcLHV93w",
+   "t": "Google DeepMind convierte 28.000 artículos en código verificable y la IA marca más de 1.100 como «refutados»: el debate",
+   "ch": "AI is changing the world",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:05",
+   "news": true,
+   "why": "Tema nuevo: qué es Formal Papers y por qué expertos como De Moura avisan de que una prueba verificada no garantiza una traducción fiel."
+  },
+  {
+   "id": "fBB5bcUjJnI",
+   "t": "La jefa del espionaje británico: el mundo vive ahora en la «no paz»",
+   "ch": "Night Cable",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "0:51",
+   "news": true,
+   "why": "El discurso del MI6 en el Foro de Doha sobre Rusia, IA y seguridad europea, contado con fuentes y sin dramatismo."
+  },
+  {
+   "id": "OV5WCS_zYpQ",
+   "t": "Los profesores de Madrid han votado en plena huelga, y el resultado no deja dudas",
+   "ch": "Noticias Explicadas",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "1:12",
+   "news": true,
+   "why": "Resultado de las elecciones sindicales docentes en plena huelga indefinida y qué cambia para la negociación."
+  },
+  {
+   "id": "mF8JyJDlOGY",
+   "t": "¿Quién controla la IA en el aula? La nueva guía de Microsoft",
+   "ch": "Inboxsmith",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "0:50",
+   "news": true,
+   "why": "Analiza la guía de Microsoft para colegios y distingue lo que son compromisos de la empresa de lo que está regulado."
+  },
+  {
+   "id": "N_i13bISfbc",
+   "t": "¿El edificio del colegio hace que tus alumnos aprendan menos?",
+   "ch": "Mindset Mastery",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "3:55",
+   "news": false,
+   "why": "Resume estudios serios (Salford, Lancet, NBER) sobre aire, calor, ruido y luz en el aula, con ideas aplicables en tu instituto."
+  },
+  {
+   "id": "gyRokFRUv0c",
+   "t": "La epidemia de baile de 1518",
+   "ch": "Crónica Breve",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "1:18",
+   "news": false,
+   "why": "Un caso de histeria colectiva bien documentado que distingue lo que dicen las crónicas de 1518 de lo añadido después."
+  },
+  {
+   "id": "xpa-V1dnGBU",
+   "t": "¿Existió la doncella de hierro? Su primera mención es de 1793",
+   "ch": "Why Storian - The World Explained",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "1:08",
+   "news": false,
+   "why": "Desmonta un mito «medieval» con fuentes primarias: un ejemplo excelente de crítica de fuentes para llevar a clase."
+  }
+ ],
+ "deep": {
+  "id": "Jgfxf7MDkGU",
+  "t": "Sánchez dimite: la cuenta que nadie quiere pagar (y vas a pagar tú desde el 1 de enero)",
+  "ch": "Marc Vidal",
+  "lang": "ES",
+  "dur": "17:25",
+  "why": "Marc Vidal mira más allá de quién gobierna y analiza la herencia económica que recibirá el próximo Gobierno. Es el contexto de fondo de casi todas las noticias de hoy: la negociación PP-Vox, el programa económico de Feijóo y la incertidumbre de los mercados.",
+  "points": [
+   "Por qué España llega al cambio de Gobierno con los Presupuestos de 2023 prorrogados y una deuda pública que sigue creciendo.",
+   "Qué pasa cuando el 31 de diciembre llega el último pago de los fondos Next Generation y desaparece ese colchón desde el 1 de enero.",
+   "La lección de Ecuador en 2019, cuando se acabó el dinero extraordinario, y lo que propone el PP sobre auditoría del gasto y vivienda.",
+   "La pregunta que ningún programa se hace: el empleo joven ante la inteligencia artificial."
+  ]
+ },
+ "reads": [
+  {
+   "type": "Artículo",
+   "t": "Culmina el Plan de Recuperación",
+   "a": "La Moncloa, 30-09-2026",
+   "lang": "ES",
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/economia-comercio-empresa/paginas/2026/300926-culmina-plan-recuperacion.aspx",
+   "why": "La fuente oficial sobre el final de los fondos europeos que Marc Vidal señala como el gran cambio del 1 de enero."
+  },
+  {
+   "type": "Artículo",
+   "t": "La deuda pública se dispara 77.000 millones, el octavo mayor incremento de la historia",
+   "a": "El Independiente, 01-04-2026",
+   "lang": "ES",
+   "url": "https://www.elindependiente.com/economia/2026/04/01/deuda-publica-dispara-77000-millones-octavo-mayor-incremento-historia/amp/",
+   "why": "Los datos de deuda que el vídeo usa para dimensionar la herencia fiscal."
+  },
+  {
+   "type": "Artículo",
+   "t": "Sánchez quiere presupuestos para 2026 pero defiende los prorrogados",
+   "a": "Forbes España",
+   "lang": "ES",
+   "url": "https://forbes.es/economia/830463/sanchez-quiere-presupuestos-para-2026-pero-defiende-los-prorrogados-le-sientan-bien-a-la-economia/",
+   "why": "Explica por qué el país sigue funcionando con las cuentas de 2023 y el argumento a favor de la prórroga."
+  },
+  {
+   "type": "Artículo",
+   "t": "PP y Vox apenas abordan la IA en sus programas del 29N",
+   "a": "Público (columna de opinión)",
+   "lang": "ES",
+   "url": "https://www.publico.es/opinion/columnas/pp-vox-apenas-abordan-ia-programas-29n.html",
+   "why": "Desarrolla el último punto del vídeo: la ausencia de la IA y el empleo joven en los programas electorales."
+  },
+  {
+   "type": "Artículo",
+   "t": "IMF Executive Board Approves EFF for Ecuador",
+   "a": "Fondo Monetario Internacional, 11-03-2019",
+   "lang": "EN",
+   "url": "https://www.imf.org/en/news/articles/2019/03/11/ecuador-pr1972-imf-executive-board-approves-eff-for-ecuador",
+   "why": "El documento original del caso de Ecuador que el vídeo usa como comparación histórica."
+  },
+  {
+   "type": "Libro",
+   "t": "Por qué fracasan los países",
+   "a": "Daron Acemoglu y James A. Robinson",
+   "lang": "ES / EN",
+   "why": "Un clásico para entender por qué las instituciones, y no solo los presupuestos, deciden la prosperidad de un país."
+  },
+  {
+   "type": "Libro",
+   "t": "This Time Is Different: Eight Centuries of Financial Folly",
+   "a": "Carmen M. Reinhart y Kenneth S. Rogoff",
+   "lang": "EN",
+   "why": "Ocho siglos de crisis de deuda soberana: el marco histórico perfecto para valorar el endeudamiento actual."
+  },
+  {
+   "type": "Libro",
+   "t": "La era de la humanidad",
+   "a": "Marc Vidal",
+   "lang": "ES",
+   "why": "El libro del propio Marc Vidal sobre trabajo, tecnología y la cuarta revolución industrial, en la línea de su análisis sobre IA y empleo."
+  }
+ ]
+}
