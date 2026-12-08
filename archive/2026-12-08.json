@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "id": "y2g226PGk0U",
+   "t": "Hernández de Cos promete ante la Eurocámara actuar con contundencia contra la inflación",
+   "ch": "RTVE Noticias",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "2:10",
+   "news": true,
+   "why": "Un español a punto de presidir el BCE: lo que diga sobre tipos e inflación acabará en tu hipoteca y tus ahorros."
+  },
+  {
+   "id": "UQWl9iyqozw",
+   "t": "Irán se burla de EE. UU. después de que su propio fuego derribara un F-16 en Ormuz",
+   "ch": "africanews",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "0:51",
+   "news": true,
+   "why": "Lo nuevo en la guerra con Irán: el Pentágono admite el error y hasta cambia el término «fuego amigo»."
+  },
+  {
+   "id": "oXSuUxYJv9M",
+   "t": "¿Puede Sánchez indultar en funciones a García Ortiz? Las 93 exigencias de Feijóo para el traspaso",
+   "ch": "Sin opinar",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "2:25",
+   "news": true,
+   "why": "Explica sin tomar partido qué puede y qué no puede hacer un Gobierno en funciones, con la ley y la jurisprudencia."
+  },
+  {
+   "id": "WiexIyPCa5Q",
+   "t": "Amazon usa una IA para vigilar a sus empleados y anticipar huelgas",
+   "ch": "Punto de Referencia",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:42",
+   "news": true,
+   "why": "Un juicio en Canadá destapa «Atlas»: la IA aplicada al control laboral, un caso real para debatir en clase."
+  },
+  {
+   "id": "v-zUsVY9RR8",
+   "t": "Polémica por las nuevas funciones de IA del Apple Watch que escuchan en segundo plano",
+   "ch": "Fox News Clips",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:41",
+   "news": true,
+   "why": "Resumir conversaciones sin que los demás lo sepan: dónde poner el límite de la privacidad con los wearables."
+  },
+  {
+   "id": "rxNH7alT9ik",
+   "t": "Miles de personas protestan en Londres contra la IA y piden congelar los centros de datos",
+   "ch": "Mint",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "3:32",
+   "news": true,
+   "why": "La primera gran marcha contra la IA en Europa: muestra que el rechazo social ya es un actor político."
+  },
+  {
+   "id": "oyl484DavAE",
+   "t": "¿España levanta un muro en Ceuta contra la inmigración? Lo que muestra de verdad el vídeo viral",
+   "ch": "Sin opinar",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "2:04",
+   "news": true,
+   "why": "Desmontaje de un bulo con fuentes locales: buen ejemplo de verificación para enseñar a tus alumnos."
+  },
+  {
+   "id": "Kp5QBEbsonk",
+   "t": "Robots humanoides: ¿serás su dueño o su cliente?",
+   "ch": "Marc Vidal",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:24",
+   "news": false,
+   "why": "Marc Vidal recupera la advertencia de Leontief: si el salario deja de repartir la riqueza, la clave es quién posee los robots."
+  },
+  {
+   "id": "mNDotzrR0jM",
+   "t": "Las negociaciones de paz en Ucrania explicadas: el problema del 20 % del mapa",
+   "ch": "History Plot Twist",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "0:42",
+   "news": false,
+   "why": "En 40 segundos y con un mapa, por qué las conversaciones se atascan en menos del 1 % del territorio."
+  },
+  {
+   "id": "k7wMne_cgT8",
+   "t": "¿Cómo gana dinero el banco con tu dinero?",
+   "ch": "Ruta Financiera 360",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:49",
+   "news": false,
+   "why": "Tipo pasivo frente a tipo activo con un ejemplo sencillo: lo básico para entender un depósito o un préstamo."
+  },
+  {
+   "id": "uxYAovG8Uzg",
+   "t": "El mito de los tramos fiscales explicado en 60 segundos",
+   "ch": "Money Decoded",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "0:58",
+   "news": false,
+   "why": "Por qué una subida de sueldo nunca te deja con menos dinero: el mismo principio progresivo que el IRPF."
+  },
+  {
+   "id": "1em8cjveO4g",
+   "t": "Cuánto efectivo deberías guardar de verdad, según Ray Dalio",
+   "ch": "FinaDatos",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:48",
+   "news": false,
+   "why": "Cuánto pierde el dinero parado con un 3 % de inflación y por qué tiene sentido un colchón de 3 a 6 meses."
+  },
+  {
+   "id": "wtLBBUU0e1o",
+   "t": "Si fuera ministra de Educación un día, cambiaría esto",
+   "ch": "Momentum Eureka",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:41",
+   "news": false,
+   "why": "Una maestra, entrevistada por un profesor de la Universidad de Murcia, pide personal, recursos y especialistas."
+  },
+  {
+   "id": "KumqOwJRDX8",
+   "t": "¿La IA vuelve vagos a los estudiantes? El problema es otro",
+   "ch": "Docente Pro",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:31",
+   "news": false,
+   "why": "Una idea práctica: cambiar la pregunta para que la IA no pueda responderla por tus alumnos."
+  },
+  {
+   "id": "vidl_biJFS8",
+   "t": "El colegio de tu hijo en los Emiratos ya tiene una IA para las familias",
+   "ch": "Alex Scott",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "1:39",
+   "news": false,
+   "why": "Mira, la IA del Gobierno emiratí que explica a los padres por qué su hijo se queda atrás: un modelo que puede llegar aquí."
+  },
+  {
+   "id": "OIu07VvZ_Lo",
+   "t": "Una encuesta en Virginia revela que los colegios no están preparados para la IA",
+   "ch": "29News - WVIR",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "1:19",
+   "news": false,
+   "why": "Solo el 31 % de los distritos se siente preparado: un dato útil para comparar con tu propio centro."
+  },
+  {
+   "id": "hi9mI371ELQ",
+   "t": "Cómo desapareció la Unión Soviética sin una guerra",
+   "ch": "Blank Head",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "2:01",
+   "news": false,
+   "why": "Hoy se cumplen 35 años de los Acuerdos de Belovezha (8 de diciembre de 1991): repaso claro con mapas para 4.º de ESO."
+  },
+  {
+   "id": "ps1C9qvqchg",
+   "t": "Historia de España, parte 15: El Argar",
+   "ch": "Crónica Breve",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "0:47",
+   "news": false,
+   "why": "La cultura del Bronce del sureste, con La Almoloya (Pliego), citando a los arqueólogos de la UAB."
+  },
+  {
+   "id": "JC1WE61h_LU",
+   "t": "¿El sueldo en fichas y no en dinero? Iquique, 1907",
+   "ch": "Datospora",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:46",
+   "news": false,
+   "why": "La matanza de Santa María contada con documentos originales del Archivo Nacional de Chile y sus contradicciones."
+  },
+  {
+   "id": "3mG8alPJ-yw",
+   "t": "Un Monopoly como arma de guerra: lo que escondía el cartón",
+   "ch": "Oko, viajero de la historia",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "1:07",
+   "news": false,
+   "why": "Cómo el MI9 británico metía mapas de seda y kits de fuga en juegos de mesa para los prisioneros."
+  }
+ ],
+ "deep": {
+  "id": "CN4cYE4SmN0",
+  "t": "El fin de internet, otra vez: la IA y el negocio del nuevo efecto 2000",
+  "ch": "Marc Vidal",
+  "lang": "ES",
+  "dur": "18:38",
+  "why": "No repite la noticia del cifrado de la semana pasada: Marc Vidal lee el aviso oficial entero y se pregunta quién gana con el miedo. Es un análisis crítico, con el efecto 2000 como precedente, que sirve para aprender a distinguir una alerta seria de un escaparate.",
+  "points": [
+   "Qué dice de verdad el comunicado de la Casa Blanca, la NSA y la CISA, y qué deja fuera",
+   "Por qué cayó el bitcoin y cuál es la realidad técnica de la «grieta» en la criptografía",
+   "El precedente del efecto 2000 y el historial de la NSA con el estándar Dual_EC_DRBG",
+   "Cómo afecta a bancos y usuarios de España y Europa, y una guía para leer alertas sin caer en trampas"
+  ]
+ },
+ "reads": [
+  {
+   "type": "Libro",
+   "t": "Los códigos secretos",
+   "a": "Simon Singh (Debate)",
+   "lang": "ES",
+   "why": "La historia de la criptografía, de César a la era digital: el contexto perfecto para entender por qué importa el cifrado."
+  },
+  {
+   "type": "Libro",
+   "t": "Vigilancia permanente",
+   "a": "Edward Snowden (Planeta, 2019)",
+   "lang": "ES",
+   "why": "Para entender desde dentro la doble función de la NSA, que el vídeo pone en el centro."
+  },
+  {
+   "type": "Artículo",
+   "t": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+   "a": "NIST, agosto de 2024",
+   "lang": "EN",
+   "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+   "why": "La fuente primaria de los estándares poscuánticos de los que habla todo el debate."
+  },
+  {
+   "type": "Artículo",
+   "t": "NIST Removes Cryptography Algorithm from Random Number Generator Recommendations",
+   "a": "NIST, abril de 2014",
+   "lang": "EN",
+   "url": "https://www.nist.gov/news-events/news/2014/04/nist-removes-cryptography-algorithm-random-number-generator-recommendations",
+   "why": "El caso Dual_EC_DRBG, el precedente que explica la desconfianza hacia la NSA."
+  },
+  {
+   "type": "Artículo",
+   "t": "Post-quantum cryptography is still safe",
+   "a": "Cloudflare (blog)",
+   "lang": "EN",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+   "why": "La versión técnica de una de las empresas implicadas, para contrastarla con el análisis del vídeo."
+  },
+  {
+   "type": "Artículo",
+   "t": "Joint statement on recent advances in cryptography",
+   "a": "OpenAI, diciembre de 2026",
+   "lang": "EN",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "why": "El comunicado original: merece la pena leerlo entero, como propone el vídeo."
+  },
+  {
+   "type": "Artículo",
+   "t": "EU reinforces its cybersecurity with post-quantum cryptography",
+   "a": "Comisión Europea",
+   "lang": "EN",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/eu-reinforces-its-cybersecurity-post-quantum-cryptography",
+   "why": "Qué está haciendo la UE: la parte europea de la historia."
+  }
+ ]
+}
