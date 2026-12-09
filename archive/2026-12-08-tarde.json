@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "id": "kjTANVxPzRQ",
+   "t": "Trump amenaza con retirar tropas de todo el mundo si cierra el Gobierno",
+   "ch": "WKYC Channel 3",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "1:50",
+   "news": true,
+   "why": "La noticia del día para Europa: el pulso presupuestario de Washington (con la guerra de Irán de fondo) pone sobre la mesa las tropas de la OTAN y la ayuda a Ucrania antes del viernes."
+  },
+  {
+   "id": "hPkak57vV00",
+   "t": "Ford se va de Alemania: ¿qué salió mal en Colonia?",
+   "ch": "Luis Mi Negocios",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:08",
+   "news": true,
+   "why": "El cierre de la planta de Colonia tras casi un siglo resume la crisis industrial alemana y la apuesta fallida por el coche eléctrico, con Geely y Almussafes de fondo."
+  },
+  {
+   "id": "3hUtv-QatYw",
+   "t": "The New York Times demanda a la IA de SpaceX por entrenar Grok con sus artículos",
+   "ch": "Canal Mutuo",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "0:47",
+   "news": true,
+   "why": "Nuevo frente en la batalla de los derechos de autor: un gran medio pide miles de millones por usar su periodismo para entrenar un chatbot."
+  },
+  {
+   "id": "Jo53O2TB9Bs",
+   "t": "Nvidia, Microsoft y OpenAI se alían para que los agentes de IA hablen entre sí",
+   "ch": "AIM Network",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "3:31",
+   "news": true,
+   "why": "Explica qué es «Interoperable Context», por qué importa no quedar atrapado en una sola IA y quién falta en la foto (Anthropic y Google)."
+  },
+  {
+   "id": "Hn-dbMTXJ5o",
+   "t": "Las gafas inteligentes con IA se extienden y crece la presión para prohibirlas",
+   "ch": "Reuters",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "1:35",
+   "news": true,
+   "why": "Reportaje breve de Reuters sobre un debate que llegará pronto a los institutos: grabar a otros sin que lo sepan."
+  },
+  {
+   "id": "emXvOVWHlUk",
+   "t": "El Departamento de Justicia de EE. UU. promete perseguir los abusos de las empresas de IA: un exfiscal lo pone en duda",
+   "ch": "MS NOW",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "1:45",
+   "news": true,
+   "why": "Primer aviso penal de Washington a las empresas de IA; es un comentario crítico, pero resume bien qué dice el memorando y qué le falta."
+  },
+  {
+   "id": "9txtc28PTnU",
+   "t": "Qualcomm presentará en el MWC un chip auxiliar para llevar la IA grande al móvil",
+   "ch": "Hormigatech",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "2:00",
+   "news": true,
+   "why": "Hacia dónde va la IA: modelos de 100.000 millones de parámetros funcionando en el teléfono, sin depender de la nube."
+  },
+  {
+   "id": "6_vnPQBw1CE",
+   "t": "Pensiones 2027: se calculan de dos formas y cobras la más alta",
+   "ch": "Sin opinar",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:44",
+   "news": true,
+   "why": "Dato nuevo y práctico de la reforma: cómo cambia la base reguladora a partir de enero, con fuentes del BOE y la Seguridad Social."
+  },
+  {
+   "id": "VbJLQTEipY0",
+   "t": "Texas gasta millones en formar profesores para «criar a la próxima generación de patriotas»",
+   "ch": "Frazz",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "1:12",
+   "news": true,
+   "why": "Interesa a un profesor de Historia: el debate sobre la enseñanza patriótica de la historia y quién marca el relato en el aula."
+  },
+  {
+   "id": "4MDjA6szKRw",
+   "t": "El Reino Unido prohíbe las redes sociales a menores de 16 desde mayo: lo que deben saber las familias",
+   "ch": "Wayne Denner",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "1:59",
+   "news": true,
+   "why": "Fecha, plataformas incluidas y cómo se comprobará la edad: un modelo que España mira de cerca para sus alumnos."
+  },
+  {
+   "id": "pwzUpsxmUEQ",
+   "t": "Escuelas de EE. UU. bloquean la IA de Google y estudian dejar sus servicios",
+   "ch": "iProfesional",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:46",
+   "news": true,
+   "why": "Los centros empiezan a poner límites a la IA integrada en sus plataformas: útil para pensar el uso de Classroom y Gemini en clase."
+  },
+  {
+   "id": "u5OR48Tay2Q",
+   "t": "Letras del Tesoro al 3,1 %: ¿ganas o pierdes con la inflación?",
+   "ch": "Capital y Café",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:53",
+   "news": false,
+   "why": "La cuenta que pocos hacen: con el IPC al 4,1 %, el rendimiento real de las Letras sale negativo."
+  },
+  {
+   "id": "zo3GorOfuHI",
+   "t": "Starbucks es, en secreto, un banco",
+   "ch": "Cash Verse",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "1:23",
+   "news": false,
+   "why": "Educación financiera en un minuto: saldos prepagados, préstamos sin intereses y el negocio del dinero que nadie gasta."
+  },
+  {
+   "id": "23WuOx2JhTg",
+   "t": "El efecto Pigmalión: a los maestros les dijeron qué alumnos darían un estirón… elegidos al azar",
+   "ch": "Opositor AI",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "2:08",
+   "news": false,
+   "why": "Revisa con rigor el famoso experimento de Rosenthal: el efecto existe, pero es menor de lo que se cuenta; consejos aplicables al aula."
+  },
+  {
+   "id": "t33zqDdhATg",
+   "t": "Así era España en la Edad de Hielo",
+   "ch": "¿Sabías Geo?",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "0:42",
+   "news": false,
+   "why": "Mapa perfecto para clase de Geografía: mar 120 m más bajo, Baleares unidas y glaciares en Gredos y Sierra Nevada."
+  },
+  {
+   "id": "YTRfXQorlBc",
+   "t": "Europa envió nueve cruzadas: ¿cuáles triunfaron de verdad?",
+   "ch": "Tiny Empires Animations",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "1:39",
+   "news": false,
+   "why": "Síntesis animada y con fuentes de dos siglos de cruzadas; buena para explicar por qué solo funcionó la primera."
+  },
+  {
+   "id": "OkGHFH7IZwo",
+   "t": "¿Por qué en España se dice patata y en América papa?",
+   "ch": "Historia Simple",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "1:21",
+   "news": false,
+   "why": "Historia del intercambio colombino a través de una palabra, con fuentes de la RAE y documentos de 1537 y 1573."
+  },
+  {
+   "id": "38k5yd_xWCE",
+   "t": "¿Qué era la alquimia? ¿Magia o protociencia?",
+   "ch": "Johns Hopkins Krieger School of Arts and Sciences",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "1:42",
+   "news": false,
+   "why": "Una profesora de Johns Hopkins explica la alquimia medieval como antecedente de la química: divulgación universitaria en dos minutos."
+  }
+ ],
+ "deep": {
+  "id": "wWQMp84fH4E",
+  "t": "Trump quiere castigar a España, pero sin la base de Rota Estados Unidos pierde el Mediterráneo",
+  "ch": "El Peso de España",
+  "lang": "ES",
+  "dur": "13:23",
+  "why": "Aterriza en España la noticia del día: si Washington retira tropas de Europa, ¿qué pasa con Rota y Morón? Explica con fuentes la historia de las bases, el valor estratégico del Estrecho y lo que se juega el nuevo Gobierno.",
+  "points": [
+   "Por qué Rota es una base española de uso conjunto y qué dice el convenio de defensa con EE. UU. (y el «no» de 1986)",
+   "El estrecho de Gibraltar como llave del Mediterráneo y el papel de los destructores en el escudo antimisiles de la OTAN",
+   "Qué puede hacer Trump de verdad: aranceles, presión en la OTAN, traslado de tropas o mirar a Marruecos",
+   "Lo que se juegan la bahía de Cádiz, Navantia y el Gobierno de Feijóo, y qué fechas vigilar"
+  ]
+ },
+ "reads": [
+  {
+   "type": "Libro",
+   "t": "En las garras del águila. Los pactos con Estados Unidos, de Francisco Franco a Felipe González (1945-1995)",
+   "a": "Ángel Viñas (Crítica, 2003)",
+   "lang": "ES",
+   "why": "La historia documentada de cómo nacieron las bases de Rota, Morón, Torrejón y Zaragoza y qué cedió España a cambio."
+  },
+  {
+   "type": "Libro",
+   "t": "Prisioneros de la geografía",
+   "a": "Tim Marshall (2015)",
+   "lang": "ES / EN",
+   "why": "Explica por qué estrechos, llanuras y mares siguen decidiendo la política de las potencias; muy útil para clase."
+  },
+  {
+   "type": "Artículo",
+   "t": "Trump amenaza con retirar las tropas de Europa y reducir la ayuda a Ucrania si los demócratas fuerzan el cierre del Gobierno",
+   "a": "El País, 7-12-2026",
+   "lang": "ES",
+   "url": "https://elpais.com/us/2026-12-07/trump-amenaza-con-retirar-las-tropas-de-europa-y-reducir-la-ayuda-a-ucrania-si-los-democratas-fuerzan-el-cierre-del-gobierno.html",
+   "why": "La crónica de la amenaza y del plazo del viernes 11, en castellano."
+  },
+  {
+   "type": "Artículo",
+   "t": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "a": "BBC News, 8-12-2026",
+   "lang": "EN",
+   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+   "why": "Detalla el borrador del memorando de Hegseth y por qué un acuerdo presupuestario sigue siendo lo más probable."
+  },
+  {
+   "type": "Artículo",
+   "t": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+   "a": "Al Jazeera, 8-12-2026",
+   "lang": "EN",
+   "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid",
+   "why": "Separa lo que Trump puede hacer de lo que la ley (el mínimo de 76.000 soldados en Europa) le impide."
+  },
+  {
+   "type": "Artículo",
+   "t": "NATO's Article 5 explained: how collective defense works and when it's triggered",
+   "a": "Belfer Center, Universidad de Harvard",
+   "lang": "EN",
+   "url": "https://www.belfercenter.org/research-analysis/natos-article-5-explained-how-collective-defense-works-and-when-its-triggered",
+   "why": "Para entender qué obliga y qué no el famoso artículo 5 si EE. UU. reduce su presencia."
+  }
+ ]
+}
