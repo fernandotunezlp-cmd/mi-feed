@@ -2,271 +2,253 @@
  "date": "2026-12-09",
  "items": [
   {
-   "id": "yumz4m6U4zM",
-   "t": "La Fed decide hoy: se espera una subida de tipos",
-   "ch": "Noticias al Día",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "0:31",
-   "news": true,
-   "why": "La decisión del día en 30 segundos: subida esperada al 4-4,25 % y por qué importan sus previsiones para 2027."
-  },
-  {
-   "id": "DXZTRfABTss",
-   "t": "Cómo afectan las subidas de tipos de la Fed a la economía y a la bolsa",
-   "ch": "Taylor Sohns MBA, CIMA, CFP",
-   "cat": "Finanzas",
+   "id": "VIL92w8eA1U",
+   "t": "El presidente de Microsoft avisa: la IA «se nos está escapando de control»",
+   "ch": "ABC News",
+   "cat": "IA",
    "lang": "EN",
-   "dur": "1:30",
+   "dur": "2:56",
    "news": true,
-   "why": "El otro ángulo de la Fed: cómo el crédito caro frena la inversión en centros de datos de IA justo con el IPC de mañana."
+   "why": "La noticia tecnológica del día: una de las empresas que más invierte en IA pide al Congreso de EE. UU. una ley de seguridad antes de mitad de 2027."
   },
   {
-   "id": "_6YMnUB8RYo",
-   "t": "9 noticias de economía de hoy: aerolíneas, Anthropic, la nube y el Ibex",
-   "ch": "Titanes del Dinero",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "0:42",
-   "news": true,
-   "why": "Resumen exprés de la economía de este miércoles: aerolíneas, Bruselas contra la nube de Amazon y Microsoft e Ibex."
-  },
-  {
-   "id": "mj9p9umQ1Ro",
-   "t": "La ultraderecha de AfD toma el poder en Sajonia-Anhalt",
-   "ch": "DW News",
-   "cat": "Actualidad",
-   "lang": "EN",
-   "dur": "1:14",
-   "news": true,
-   "why": "Primer gobierno regional de extrema derecha en Alemania desde 1945: se rompe el «cordón sanitario», un hito para entender Europa."
-  },
-  {
-   "id": "HHhlOnMITas",
-   "t": "El gasoducto Medgaz garantiza el suministro de energía en España",
-   "ch": "RTVE Noticias",
+   "id": "wx0fXzJPE3c",
+   "t": "El Gobierno confirma la reunión Feijóo-Sánchez antes del 17 de diciembre",
+   "ch": "Vozpópuli",
    "cat": "Actualidad",
    "lang": "ES",
-   "dur": "1:44",
+   "dur": "1:15",
    "news": true,
-   "why": "Con las reservas europeas de gas al 61 %, explica por qué España depende de Argelia este invierno."
+   "why": "Fecha clave del traspaso de poderes: la reunión será antes del Consejo Europeo del 17 y 18."
   },
   {
-   "id": "5zwYh3FWd7U",
-   "t": "La filtración de DoorDash afecta a 274 millones de correos: hackers con herramientas de IA",
-   "ch": "Matthew Esposito | AI",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "2:51",
+   "id": "Lcr2jlXFp0U",
+   "t": "Centenares de docentes protestan en Sol con la boca tapada",
+   "ch": "elDiario.es",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:53",
    "news": true,
-   "why": "Un caso real y con fuentes de ciberataque apoyado en IA, distinguiendo lo confirmado de lo que no."
+   "why": "Novedad en el conflicto docente madrileño: ahora la protesta es contra las instrucciones de «neutralidad» en las aulas, algo que te afecta como profesor."
   },
   {
-   "id": "lgW_snUH8rs",
-   "t": "Uno de cada cinco coches que se venden en España es chino",
-   "ch": "laSexta Noticias",
+   "id": "bkR6gMnnPWM",
+   "t": "¿Pueden PP y Vox echar a Broncano de La 1? Lo que dice la ley",
+   "ch": "Sin opinar",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "2:41",
+   "news": true,
+   "why": "Explica sin opinar cómo se gobierna RTVE: mayorías necesarias, mandatos y contratos, útil para separar ruido de hechos."
+  },
+  {
+   "id": "4pU4FefuLnY",
+   "t": "Samsung compra Modexus, que refrigera centros de datos, por 14.500 millones",
+   "ch": "Canal Mutuo",
    "cat": "Finanzas",
    "lang": "ES",
-   "dur": "1:48",
+   "dur": "0:54",
    "news": true,
-   "why": "Un dato que resume el giro industrial de Europa frente a China y su efecto en nuestra economía."
+   "why": "La mayor compra de la historia de Samsung muestra dónde está ahora el dinero de la IA: en enfriar los centros de datos."
   },
   {
-   "id": "pQIN8zCYBoI",
-   "t": "Euríbor de noviembre: esta hipoteca sube 85 € al mes",
-   "ch": "Dinero al Claro",
+   "id": "q0YyA2GcNpg",
+   "t": "Una demanda acusa a Delta de usar IA para poner a cada cliente su propio precio",
+   "ch": "Velocity News",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "0:53",
+   "news": true,
+   "why": "Precios personalizados con tus datos: un caso concreto (aún sin probar, Delta lo niega) de cómo la IA puede tocar tu bolsillo."
+  },
+  {
+   "id": "bprb6EJr2zs",
+   "t": "¿Ha derribado China un misil desde el espacio?",
+   "ch": "Decode With Omkar",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "2:09",
+   "news": true,
+   "why": "Un alto mando de EE. UU. lo afirma y China no lo confirma; explica por qué un arma en órbita cambiaría la disuasión nuclear."
+  },
+  {
+   "id": "mvkvPtjMBV8",
+   "t": "El fin de internet, otra vez: ¿quién gana con tu miedo?",
+   "ch": "Marc Vidal",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:37",
+   "news": false,
+   "why": "El short de Marc sobre el aviso del cifrado; encaja hoy con la alerta de Microsoft: quién decide cuánto miedo se nos cuenta y quién vende la solución."
+  },
+  {
+   "id": "W_kWuC5aVl4",
+   "t": "Todo chip de IA de Nvidia necesita esto, y solo 3 empresas pueden fabricarlo",
+   "ch": "The Visual Why",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:39",
+   "news": false,
+   "why": "Explica con claridad la memoria HBM y por qué la fiebre de la IA ha encarecido la memoria de tu móvil y tu ordenador."
+  },
+  {
+   "id": "9ivC4ct9ttM",
+   "t": "Nunca tan pocos tuvieron tanto poder: el riesgo de la concentración en la IA",
+   "ch": "MILENIO",
    "cat": "Finanzas",
    "lang": "ES",
-   "dur": "0:25",
-   "news": true,
-   "why": "En 25 segundos y con datos del BOE, cuánto encarece el euríbor una hipoteca variable típica."
-  },
-  {
-   "id": "J1M-gOLqguw",
-   "t": "¿Adiós a la LOMLOE? Lo que plantean PP y Vox para la educación",
-   "ch": "Pablo J. Díaz Tenza",
-   "cat": "Educación",
-   "lang": "ES",
-   "dur": "1:47",
-   "news": true,
-   "why": "Un docente repasa evaluación, promoción y currículo en las propuestas del futuro Gobierno, separando propuesta de ley aprobada."
-  },
-  {
-   "id": "4LloVluy4Ok",
-   "t": "Maryland aprueba pautas sobre IA y tiempo de pantalla en los colegios",
-   "ch": "WBAL-TV 11 Baltimore",
-   "cat": "Educación",
-   "lang": "EN",
-   "dur": "2:11",
-   "news": true,
-   "why": "Un ejemplo concreto de cómo una administración educativa regula a la vez pantallas e IA en el aula."
-  },
-  {
-   "id": "KYEFXvBTOIU",
-   "t": "Meta lanza un dispositivo de IA de bolsillo por 299 dólares",
-   "ch": "Canal 26",
-   "cat": "IA",
-   "lang": "ES",
-   "dur": "3:18",
-   "news": true,
-   "why": "Muse Charm: qué ofrece y qué no el intento de Meta de sacar la IA del móvil."
-  },
-  {
-   "id": "oRQKOJ6m-t4",
-   "t": "Palantir y Anduril entran entre las 100 mayores empresas de armamento",
-   "ch": "Ciudadano news",
-   "cat": "IA",
-   "lang": "ES",
-   "dur": "2:57",
-   "news": true,
-   "why": "Por primera vez dos tecnológicas de IA aparecen en el ranking de la industria armamentística: el debate sobre armas autónomas sin tratados."
-  },
-  {
-   "id": "v0c_E1Adf6M",
-   "t": "Los robots de reparto ya necesitan a humanos un tercio menos: qué significa para el empleo",
-   "ch": "Jason Lowe on AI",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "2:03",
+   "dur": "2:33",
    "news": false,
-   "why": "Un caso medible, con fuentes, de automatización física y su impacto en trabajos poco cualificados."
+   "why": "Dato para tu cartera: diez empresas pesan ya un 40 % del S&P 500; si inviertes en fondos indexados, te afecta."
   },
   {
-   "id": "ksKPYRnVClI",
-   "t": "La IA al servicio del engaño: un equipo de periodistas lo pone a prueba",
-   "ch": "Teletrece",
-   "cat": "IA",
+   "id": "n3iR8Pzi10U",
+   "t": "¿Y si el Gobierno topara todos los alquileres? Lo que dicen los estudios",
+   "ch": "Muñequitos",
+   "cat": "Finanzas",
    "lang": "ES",
-   "dur": "1:41",
-   "news": false,
-   "why": "Cómo se usan clones de voz e imágenes falsas para estafar; útil para prevenir a familiares y alumnos."
-  },
-  {
-   "id": "hNSMkf4tvGw",
-   "t": "¿De verdad eres un «aprendiz visual»? Lo que dice la investigación",
-   "ch": "deepak nayak",
-   "cat": "Educación",
-   "lang": "EN",
    "dur": "0:39",
    "news": false,
-   "why": "El mito de los estilos de aprendizaje desmontado con la revisión de Pashler (2008) y la alternativa: practicar la recuperación."
+   "why": "Las dos caras del tope al alquiler con datos de Esade, Fedea y el Banco de España, justo cuando el nuevo Gobierno quiere cambiar la ley."
   },
   {
-   "id": "QGK00peU-QI",
-   "t": "La profesora a la que toda la escuela despidió con una ovación al jubilarse",
-   "ch": "LuchoBranding",
+   "id": "s2mrbPYZ-zU",
+   "t": "IA y educación: lo que cambiaría ya el exrector Andrés Pedreño",
+   "ch": "Automatiza2",
    "cat": "Educación",
    "lang": "ES",
-   "dur": "1:38",
+   "dur": "0:33",
    "news": false,
-   "why": "Un minuto para recordar por qué la docencia deja huella, con una escuela de arte de Córdoba como protagonista."
+   "why": "Una reflexión provocadora: si la IA memoriza y resume mejor que nosotros, ¿qué debe aportar el profesor?"
   },
   {
-   "id": "iA9VsJZgQ4o",
-   "t": "Los evocati: los jubilados a los que Roma pagaba por volver",
-   "ch": "Heraldo Bélico",
-   "cat": "Historia",
-   "lang": "ES",
-   "dur": "0:49",
-   "news": false,
-   "why": "Cómo Octavio compró la lealtad de los veteranos de César: el preludio perfecto del vídeo en profundidad de hoy."
-  },
-  {
-   "id": "uICok4VBgYE",
-   "t": "¿Por qué Roma fundaba ciudades solo para sus veteranos?",
-   "ch": "Relic History Animations",
-   "cat": "Historia",
+   "id": "uGXUpccMh-4",
+   "t": "Hacer limpieza en la educación pública al estilo Marie Kondo",
+   "ch": "Jamie Ruffner",
+   "cat": "Educación",
    "lang": "EN",
    "dur": "1:35",
    "news": false,
-   "why": "De Emerita Augusta a Caesaraugusta: el origen de Mérida y Zaragoza explicado con fuentes clásicas, ideal para el aula."
+   "why": "En vez de añadir más programas, preguntarse qué quitar del día a día docente; idea útil para tu propio trabajo."
   },
   {
-   "id": "EXSNlvVqaoU",
-   "t": "Salió en la tele en 1956… y había visto morir a Abraham Lincoln",
-   "ch": "Oko, viajero de la historia",
+   "id": "8XLMP9OMLdM",
+   "t": "¿Quién decide qué se enseña en los colegios?",
+   "ch": "Espanapoliticahoy",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:40",
+   "news": false,
+   "why": "Repaso claro del reparto Estado-comunidades-centros (50/60 % de enseñanzas mínimas), útil ante una posible reforma de la LOMLOE."
+  },
+  {
+   "id": "BwicQoTH6Fw",
+   "t": "El búnker secreto bajo un jardín de Madrid: la Posición Jaca",
+   "ch": "AxiomReserve",
    "cat": "Historia",
    "lang": "ES",
-   "dur": "1:07",
+   "dur": "2:37",
    "news": false,
-   "why": "Una anécdota verificada que hace tangible lo cerca que está el siglo XIX del nuestro."
+   "why": "Bien documentado: el refugio desde el que Casado preparó en 1939 el golpe contra Negrín; recurso estupendo para la Guerra Civil en clase."
   },
   {
-   "id": "qtnLzJgQ5ZA",
-   "t": "El cañón que derribó unas murallas de mil años",
-   "ch": "Tek Zaman",
+   "id": "UCW00HmSLaQ",
+   "t": "La tumba del primer emperador chino sigue cerrada",
+   "ch": "AxiomReserve",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:44",
+   "news": false,
+   "why": "Arqueología con fuentes (Sima Qian, mediciones de mercurio, UNESCO) y el dilema de por qué no se excava."
+  },
+  {
+   "id": "p7qGQWpHJt0",
+   "t": "Stalin se tragó un país entero en 1944 y nadie se dio cuenta",
+   "ch": "RewindR1",
    "cat": "Historia",
    "lang": "EN",
-   "dur": "2:13",
+   "dur": "0:57",
    "news": false,
-   "why": "La caída de Constantinopla en 1453 contada desde la tecnología: Orbán, Mehmed II y el fin de las murallas teodosianas."
+   "why": "La historia casi desconocida de Tannu Tuva, un buen ejemplo de anexión sin referéndum en plena Segunda Guerra Mundial."
+  },
+  {
+   "id": "mP_lfX8diqA",
+   "t": "Por qué un espartano podía perder el casco pero no el escudo",
+   "ch": "Ancient Arsenal",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "0:31",
+   "news": false,
+   "why": "En medio minuto y citando a Plutarco, explica la lógica colectiva de la falange hoplita."
   }
  ],
  "deep": {
-  "id": "Z5nMeZhM5go",
-  "t": "Así se vació Roma sin cerrar el Senado, y ahora nos está pasando a nosotros",
-  "ch": "Marc Vidal",
-  "lang": "ES",
-  "dur": "20:49",
-  "why": "Marc Vidal practica «arqueología económica»: usa a Augusto para explicar cómo el poder cambia de manos sin abolir instituciones. Enlaza con los shorts de Roma de hoy y con el debate europeo sobre instituciones que se vacían por dentro, y es material directo para clase de Historia.",
+  "id": "Clc5g4I0teA",
+  "t": "La IA ha dejado atrás a la seguridad y estamos «perdiendo el control»: entrevista a Brad Smith, presidente de Microsoft",
+  "ch": "Deirdre Bosa",
+  "lang": "EN",
+  "dur": "14:20",
+  "why": "La noticia más importante del día contada por su protagonista: el presidente de Microsoft explica por qué cree que la industria de la IA ya no puede vigilarse sola. Permite entender qué se propone exactamente y qué está en juego, más allá del titular.",
   "points": [
-   "Cómo Augusto creó en el año 6 d. C. el erario militar, el fondo de pensiones de las legiones, y con él se hizo con el poder sin cerrar el Senado.",
-   "El «control blando»: obedecer por incentivos y comodidad, con ejemplos del feudalismo, las encomiendas americanas y los exámenes imperiales chinos.",
-   "Por qué lo provisional se vuelve eterno: impuestos «temporales» como el de Patrimonio en España, el cuatro por mil colombiano o el impuesto al cheque argentino.",
-   "La cartera europea de identidad digital y la gobernanza algorítmica, con Hayek y Hannah Arendt, y cómo detectar una «república de decorado»."
+   "Por qué Microsoft pide una ley federal de seguridad de la IA en la primera mitad de 2027 y por qué cree que el Congreso está bloqueado.",
+   "El riesgo de un «accidente» de IA: agentes que escapan de entornos de prueba y laboratorios que descubren fallos en el cifrado.",
+   "Si los grandes entrenamientos de 2028-2029 deberían hacerse en laboratorios nacionales de EE. UU. y el debate sobre nacionalizar los laboratorios punteros.",
+   "China, las reglas de «conoce a tu cliente» para la computación en la nube y su crítica al «complejo de Dios» de Silicon Valley."
   ]
  },
  "reads": [
   {
-   "type": "Libro",
-   "t": "SPQR. Una historia de la antigua Roma",
-   "a": "Mary Beard",
-   "lang": "ES",
-   "why": "La mejor síntesis divulgativa de cómo Roma pasó de república a imperio."
-  },
-  {
-   "type": "Libro",
-   "t": "The Roman Revolution",
-   "a": "Ronald Syme",
+   "type": "Artículo",
+   "t": "AI safety can't wait",
+   "a": "Brad Smith, Microsoft On the Issues, 8 dic 2026",
    "lang": "EN",
-   "why": "El clásico que explica el ascenso de Augusto como una toma de poder dentro de las formas republicanas."
-  },
-  {
-   "type": "Libro",
-   "t": "Augustus: First Emperor of Rome",
-   "a": "Adrian Goldsworthy",
-   "lang": "EN",
-   "why": "Biografía rigurosa de Augusto para profundizar en el personaje central del vídeo."
-  },
-  {
-   "type": "Libro",
-   "t": "Por qué fracasan los países",
-   "a": "Daron Acemoglu y James A. Robinson",
-   "lang": "ES",
-   "why": "Instituciones inclusivas y extractivas: el marco teórico de la inercia institucional."
-  },
-  {
-   "type": "Libro",
-   "t": "Camino de servidumbre",
-   "a": "Friedrich A. Hayek",
-   "lang": "ES",
-   "why": "Uno de los autores que cita el vídeo, sobre cómo se pierde libertad de forma gradual."
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "why": "El texto original de la propuesta de Microsoft que se comenta en la entrevista."
   },
   {
    "type": "Artículo",
-   "t": "Res Gestae Divi Augusti (texto latino e inglés)",
-   "a": "LacusCurtius, Universidad de Chicago",
+   "t": "AI is slipping beyond our control, top Microsoft executive warns",
+   "a": "Al Jazeera, 9 dic 2026",
    "lang": "EN",
-   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/3*.html",
-   "why": "La fuente primaria: lo que el propio Augusto contó de su poder, útil también para clase."
+   "url": "https://aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns",
+   "why": "Resumen periodístico de la advertencia y de sus principales propuestas."
   },
   {
    "type": "Artículo",
-   "t": "EU digital wallet: 24 of 27 members will miss the deadline",
-   "a": "Euronews, 16-9-2026",
+   "t": "La carrera secreta de la NSA para frenar a la IA",
+   "a": "Xataka, dic 2026",
+   "lang": "ES",
+   "url": "https://www.xataka.com/seguridad/carrera-secreta-nsa-para-frenar-a-ia-no-hay-forma-mantener-monopolio-matematicas",
+   "why": "En castellano: el contexto del aviso sobre el cifrado que Smith usa como ejemplo del riesgo."
+  },
+  {
+   "type": "Artículo",
+   "t": "AI's cryptography scare exposed a communication problem that isn't going away",
+   "a": "MIT Technology Review, 7 dic 2026",
    "lang": "EN",
-   "url": "https://www.euronews.com/2026/09/16/eu-digital-wallet-24-of-27-members-will-miss-the-deadline",
-   "why": "El contexto de la cartera europea de identidad digital que el vídeo trae al presente."
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "why": "Análisis sereno de cómo se comunicó el susto del cifrado y por qué importa."
+  },
+  {
+   "type": "Libro",
+   "t": "Tools and Weapons: The Promise and the Peril of the Digital Age",
+   "a": "Brad Smith y Carol Ann Browne (2019)",
+   "lang": "EN",
+   "why": "El libro del propio Smith sobre la responsabilidad de las tecnológicas; ayuda a entender su postura actual."
+  },
+  {
+   "type": "Libro",
+   "t": "La ola que viene",
+   "a": "Mustafa Suleyman con Michael Bhaskar (2023)",
+   "lang": "ES / EN",
+   "why": "Un cofundador de DeepMind explica el dilema de contener una tecnología que nadie quiere frenar."
+  },
+  {
+   "type": "Libro",
+   "t": "Human Compatible",
+   "a": "Stuart Russell (2019)",
+   "lang": "EN",
+   "why": "Clásico sobre cómo mantener el control de sistemas de IA cada vez más capaces."
   }
  ]
 }
