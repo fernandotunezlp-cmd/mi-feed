@@ -1,0 +1,254 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "VIL92w8eA1U",
+   "t": "El presidente de Microsoft avisa: la IA «se nos está escapando de control»",
+   "ch": "ABC News",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:56",
+   "news": true,
+   "why": "La noticia tecnológica del día: una de las empresas que más invierte en IA pide al Congreso de EE. UU. una ley de seguridad antes de mitad de 2027."
+  },
+  {
+   "id": "wx0fXzJPE3c",
+   "t": "El Gobierno confirma la reunión Feijóo-Sánchez antes del 17 de diciembre",
+   "ch": "Vozpópuli",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "1:15",
+   "news": true,
+   "why": "Fecha clave del traspaso de poderes: la reunión será antes del Consejo Europeo del 17 y 18."
+  },
+  {
+   "id": "Lcr2jlXFp0U",
+   "t": "Centenares de docentes protestan en Sol con la boca tapada",
+   "ch": "elDiario.es",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:53",
+   "news": true,
+   "why": "Novedad en el conflicto docente madrileño: ahora la protesta es contra las instrucciones de «neutralidad» en las aulas, algo que te afecta como profesor."
+  },
+  {
+   "id": "bkR6gMnnPWM",
+   "t": "¿Pueden PP y Vox echar a Broncano de La 1? Lo que dice la ley",
+   "ch": "Sin opinar",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "2:41",
+   "news": true,
+   "why": "Explica sin opinar cómo se gobierna RTVE: mayorías necesarias, mandatos y contratos, útil para separar ruido de hechos."
+  },
+  {
+   "id": "4pU4FefuLnY",
+   "t": "Samsung compra Modexus, que refrigera centros de datos, por 14.500 millones",
+   "ch": "Canal Mutuo",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:54",
+   "news": true,
+   "why": "La mayor compra de la historia de Samsung muestra dónde está ahora el dinero de la IA: en enfriar los centros de datos."
+  },
+  {
+   "id": "q0YyA2GcNpg",
+   "t": "Una demanda acusa a Delta de usar IA para poner a cada cliente su propio precio",
+   "ch": "Velocity News",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "0:53",
+   "news": true,
+   "why": "Precios personalizados con tus datos: un caso concreto (aún sin probar, Delta lo niega) de cómo la IA puede tocar tu bolsillo."
+  },
+  {
+   "id": "bprb6EJr2zs",
+   "t": "¿Ha derribado China un misil desde el espacio?",
+   "ch": "Decode With Omkar",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "2:09",
+   "news": true,
+   "why": "Un alto mando de EE. UU. lo afirma y China no lo confirma; explica por qué un arma en órbita cambiaría la disuasión nuclear."
+  },
+  {
+   "id": "mvkvPtjMBV8",
+   "t": "El fin de internet, otra vez: ¿quién gana con tu miedo?",
+   "ch": "Marc Vidal",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:37",
+   "news": false,
+   "why": "El short de Marc sobre el aviso del cifrado; encaja hoy con la alerta de Microsoft: quién decide cuánto miedo se nos cuenta y quién vende la solución."
+  },
+  {
+   "id": "W_kWuC5aVl4",
+   "t": "Todo chip de IA de Nvidia necesita esto, y solo 3 empresas pueden fabricarlo",
+   "ch": "The Visual Why",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:39",
+   "news": false,
+   "why": "Explica con claridad la memoria HBM y por qué la fiebre de la IA ha encarecido la memoria de tu móvil y tu ordenador."
+  },
+  {
+   "id": "9ivC4ct9ttM",
+   "t": "Nunca tan pocos tuvieron tanto poder: el riesgo de la concentración en la IA",
+   "ch": "MILENIO",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "2:33",
+   "news": false,
+   "why": "Dato para tu cartera: diez empresas pesan ya un 40 % del S&P 500; si inviertes en fondos indexados, te afecta."
+  },
+  {
+   "id": "n3iR8Pzi10U",
+   "t": "¿Y si el Gobierno topara todos los alquileres? Lo que dicen los estudios",
+   "ch": "Muñequitos",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:39",
+   "news": false,
+   "why": "Las dos caras del tope al alquiler con datos de Esade, Fedea y el Banco de España, justo cuando el nuevo Gobierno quiere cambiar la ley."
+  },
+  {
+   "id": "s2mrbPYZ-zU",
+   "t": "IA y educación: lo que cambiaría ya el exrector Andrés Pedreño",
+   "ch": "Automatiza2",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:33",
+   "news": false,
+   "why": "Una reflexión provocadora: si la IA memoriza y resume mejor que nosotros, ¿qué debe aportar el profesor?"
+  },
+  {
+   "id": "uGXUpccMh-4",
+   "t": "Hacer limpieza en la educación pública al estilo Marie Kondo",
+   "ch": "Jamie Ruffner",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "1:35",
+   "news": false,
+   "why": "En vez de añadir más programas, preguntarse qué quitar del día a día docente; idea útil para tu propio trabajo."
+  },
+  {
+   "id": "8XLMP9OMLdM",
+   "t": "¿Quién decide qué se enseña en los colegios?",
+   "ch": "Espanapoliticahoy",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:40",
+   "news": false,
+   "why": "Repaso claro del reparto Estado-comunidades-centros (50/60 % de enseñanzas mínimas), útil ante una posible reforma de la LOMLOE."
+  },
+  {
+   "id": "BwicQoTH6Fw",
+   "t": "El búnker secreto bajo un jardín de Madrid: la Posición Jaca",
+   "ch": "AxiomReserve",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:37",
+   "news": false,
+   "why": "Bien documentado: el refugio desde el que Casado preparó en 1939 el golpe contra Negrín; recurso estupendo para la Guerra Civil en clase."
+  },
+  {
+   "id": "UCW00HmSLaQ",
+   "t": "La tumba del primer emperador chino sigue cerrada",
+   "ch": "AxiomReserve",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:44",
+   "news": false,
+   "why": "Arqueología con fuentes (Sima Qian, mediciones de mercurio, UNESCO) y el dilema de por qué no se excava."
+  },
+  {
+   "id": "p7qGQWpHJt0",
+   "t": "Stalin se tragó un país entero en 1944 y nadie se dio cuenta",
+   "ch": "RewindR1",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "0:57",
+   "news": false,
+   "why": "La historia casi desconocida de Tannu Tuva, un buen ejemplo de anexión sin referéndum en plena Segunda Guerra Mundial."
+  },
+  {
+   "id": "mP_lfX8diqA",
+   "t": "Por qué un espartano podía perder el casco pero no el escudo",
+   "ch": "Ancient Arsenal",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "0:31",
+   "news": false,
+   "why": "En medio minuto y citando a Plutarco, explica la lógica colectiva de la falange hoplita."
+  }
+ ],
+ "deep": {
+  "id": "Clc5g4I0teA",
+  "t": "La IA ha dejado atrás a la seguridad y estamos «perdiendo el control»: entrevista a Brad Smith, presidente de Microsoft",
+  "ch": "Deirdre Bosa",
+  "lang": "EN",
+  "dur": "14:20",
+  "why": "La noticia más importante del día contada por su protagonista: el presidente de Microsoft explica por qué cree que la industria de la IA ya no puede vigilarse sola. Permite entender qué se propone exactamente y qué está en juego, más allá del titular.",
+  "points": [
+   "Por qué Microsoft pide una ley federal de seguridad de la IA en la primera mitad de 2027 y por qué cree que el Congreso está bloqueado.",
+   "El riesgo de un «accidente» de IA: agentes que escapan de entornos de prueba y laboratorios que descubren fallos en el cifrado.",
+   "Si los grandes entrenamientos de 2028-2029 deberían hacerse en laboratorios nacionales de EE. UU. y el debate sobre nacionalizar los laboratorios punteros.",
+   "China, las reglas de «conoce a tu cliente» para la computación en la nube y su crítica al «complejo de Dios» de Silicon Valley."
+  ]
+ },
+ "reads": [
+  {
+   "type": "Artículo",
+   "t": "AI safety can't wait",
+   "a": "Brad Smith, Microsoft On the Issues, 8 dic 2026",
+   "lang": "EN",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "why": "El texto original de la propuesta de Microsoft que se comenta en la entrevista."
+  },
+  {
+   "type": "Artículo",
+   "t": "AI is slipping beyond our control, top Microsoft executive warns",
+   "a": "Al Jazeera, 9 dic 2026",
+   "lang": "EN",
+   "url": "https://aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns",
+   "why": "Resumen periodístico de la advertencia y de sus principales propuestas."
+  },
+  {
+   "type": "Artículo",
+   "t": "La carrera secreta de la NSA para frenar a la IA",
+   "a": "Xataka, dic 2026",
+   "lang": "ES",
+   "url": "https://www.xataka.com/seguridad/carrera-secreta-nsa-para-frenar-a-ia-no-hay-forma-mantener-monopolio-matematicas",
+   "why": "En castellano: el contexto del aviso sobre el cifrado que Smith usa como ejemplo del riesgo."
+  },
+  {
+   "type": "Artículo",
+   "t": "AI's cryptography scare exposed a communication problem that isn't going away",
+   "a": "MIT Technology Review, 7 dic 2026",
+   "lang": "EN",
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "why": "Análisis sereno de cómo se comunicó el susto del cifrado y por qué importa."
+  },
+  {
+   "type": "Libro",
+   "t": "Tools and Weapons: The Promise and the Peril of the Digital Age",
+   "a": "Brad Smith y Carol Ann Browne (2019)",
+   "lang": "EN",
+   "why": "El libro del propio Smith sobre la responsabilidad de las tecnológicas; ayuda a entender su postura actual."
+  },
+  {
+   "type": "Libro",
+   "t": "La ola que viene",
+   "a": "Mustafa Suleyman con Michael Bhaskar (2023)",
+   "lang": "ES / EN",
+   "why": "Un cofundador de DeepMind explica el dilema de contener una tecnología que nadie quiere frenar."
+  },
+  {
+   "type": "Libro",
+   "t": "Human Compatible",
+   "a": "Stuart Russell (2019)",
+   "lang": "EN",
+   "why": "Clásico sobre cómo mantener el control de sistemas de IA cada vez más capaces."
+  }
+ ]
+}
