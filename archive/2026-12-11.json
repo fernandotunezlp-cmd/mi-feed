@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "id": "gEdFYxNHUc8",
+   "t": "El Parlamento israelí aprueba el Gobierno de Eisenkot y Netanyahu deja el poder",
+   "ch": "Bloomberg Television",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "3:55",
+   "news": true,
+   "why": "El fin de la era Netanyahu tras años en el poder: qué coalición llega y qué puede cambiar en Oriente Próximo."
+  },
+  {
+   "id": "KBxzllCepgc",
+   "t": "El PP confirma que derogará la Amnistía y la Memoria Democrática si gobierna con Vox",
+   "ch": "Negocios TV",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "0:43",
+   "news": true,
+   "why": "Primer compromiso concreto del pacto PP-Vox, con fecha: acuerdo antes del 23 de diciembre; la Memoria Democrática te toca de lleno como profesor de Historia."
+  },
+  {
+   "id": "ycRD0v0XM6g",
+   "t": "Ayuso afea a Vox su actitud y deja claro que no aplicará la «prioridad nacional» en Madrid",
+   "ch": "El Mundo",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "0:35",
+   "news": true,
+   "why": "El otro lado de la negociación: la inmigración es donde PP y Vox chocan, y eso condicionará el futuro Gobierno."
+  },
+  {
+   "id": "w1xEIQJKQpY",
+   "t": "Fuerte caída en Wall Street por una inflación que no cede y tipos más altos",
+   "ch": "CBS Evening News",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "1:52",
+   "news": true,
+   "why": "Lo nuevo tras la subida de la Fed: el dato de inflación del jueves hundió la bolsa y reaviva el miedo a que los tipos frenen el auge de la IA."
+  },
+  {
+   "id": "-tcxkaHtzak",
+   "t": "La revista Time elige a Dario Amodei, CEO de Anthropic, Persona del Año 2026",
+   "ch": "Noticias Telemundo",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:08",
+   "news": true,
+   "why": "Por qué Time pone en portada al jefe de una empresa de IA que alerta de sus riesgos mientras la desarrolla."
+  },
+  {
+   "id": "4_iewJwvBn8",
+   "t": "Crecen las dudas sobre cómo se financia la IA: lo que hay que saber",
+   "ch": "CNBC Television",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "2:14",
+   "news": true,
+   "why": "El caso Nscale, respaldada por Nvidia, muestra la deuda que sostiene los centros de datos: clave para entender el riesgo en bolsa."
+  },
+  {
+   "id": "EiEyMs4G1QU",
+   "t": "Zelenski denuncia que no le han invitado al G20 de Trump, pero a Putin sí",
+   "ch": "Red Label News",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "0:30",
+   "news": true,
+   "why": "Un gesto diplomático que dice mucho de cómo ve Washington la negociación sobre Ucrania antes de la cumbre de Miami."
+  },
+  {
+   "id": "twBb7kJvZ6c",
+   "t": "Personas ciegas usan gafas con IA para moverse por la vida diaria",
+   "ch": "CTV News",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:28",
+   "news": false,
+   "why": "La cara útil de la IA: accesibilidad real para personas con discapacidad visual, con testimonios de usuarios."
+  },
+  {
+   "id": "PTumNqkdlxc",
+   "t": "Resume un PDF de 40 páginas o una reunión con IA en dos minutos, sin que se invente nada",
+   "ch": "Curra con IA",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "2:31",
+   "news": false,
+   "why": "Truco práctico para el claustro y para la UNIR: pedir a la IA la página de cada dato para comprobar que no inventa."
+  },
+  {
+   "id": "NVMte-oh6tc",
+   "t": "La IA que ayuda en los deberes y perjudica en el examen",
+   "ch": "Virtualis",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:59",
+   "news": false,
+   "why": "Un estudio en PNAS con casi mil alumnos: sin reglas, la IA hizo que sacaran un 17 % menos; con un tutor con reglas, no."
+  },
+  {
+   "id": "EA4P_MUNqeE",
+   "t": "«Si la IA ya lo hace, ¿para qué aprenderlo?»: la respuesta de una profesora",
+   "ch": "Miss Estruch Teach & Tell",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "1:12",
+   "news": false,
+   "why": "Dos argumentos claros para responder a tus alumnos de ESO cuando te hagan esta pregunta."
+  },
+  {
+   "id": "3koOSUo8QEQ",
+   "t": "Harvard publica una guía de qué IA conviene a cada edad",
+   "ch": "Henry Yu",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "0:42",
+   "news": false,
+   "why": "Una herramienta basada en más de 5.000 estudios para decidir si una aplicación de IA encaja con la edad de tus alumnos."
+  },
+  {
+   "id": "_Xx-D9_J0-A",
+   "t": "Dime cuánto cobras y te digo qué hipoteca puedes conseguir",
+   "ch": "Nacho",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:52",
+   "news": false,
+   "why": "Cuentas rápidas con datos de España: cuánto te prestan según el sueldo y por qué la hipoteca no es el precio del piso."
+  },
+  {
+   "id": "nHvkv0Y6l10",
+   "t": "Por qué una comisión del 0,5 % se come el 15 % de tu jubilación",
+   "ch": "Linework",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "0:50",
+   "news": false,
+   "why": "El interés compuesto al revés: una cifra que conviene revisar en tus fondos o planes de pensiones."
+  },
+  {
+   "id": "YvW3gSwiuCo",
+   "t": "Timothy Dexter, el hombre que se hizo rico con malas ideas",
+   "ch": "Empty M",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:58",
+   "news": false,
+   "why": "Historia económica con humor: suerte, especulación y mercados en la Nueva Inglaterra del siglo XVIII."
+  },
+  {
+   "id": "tMWfuEGblLo",
+   "t": "En la Edad Media dormían dos veces cada noche",
+   "ch": "BoK",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "0:58",
+   "news": false,
+   "why": "El «primer y segundo sueño», con fuentes (Ekirch, Wehr) y el debate abierto: buen gancho para clase."
+  },
+  {
+   "id": "j_q61GLUGAQ",
+   "t": "Los 23 centímetros que partieron en dos la frontera de los Pirineos",
+   "ch": "AxiomReserve",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:44",
+   "news": false,
+   "why": "Canfranc, el ancho de vía ibérico y el oro nazi: geografía e historia de España en un solo caso, con fuentes."
+  },
+  {
+   "id": "KSmhDLR0HgE",
+   "t": "La colina que tomaron por un cementerio: Göbekli Tepe",
+   "ch": "Saltgrave Stories",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "1:20",
+   "news": false,
+   "why": "El templo de hace 11.500 años que obliga a replantear el Neolítico, explicado con rigor y avisando de lo que se debate."
+  }
+ ],
+ "deep": {
+  "id": "SBuaaoW31GM",
+  "t": "Europa en shock: la AfD gobierna por primera vez una región alemana y no es una rareza",
+  "ch": "Marc Vidal",
+  "lang": "ES",
+  "dur": "20:50",
+  "why": "Marc Vidal explica cómo la AfD ha llegado a gobernar Sajonia-Anhalt y por qué no es un caso aislado. Encaja con la noticia del día en España: la negociación PP-Vox y lo que puede cambiar cuando la derecha radical entra en un gobierno.",
+  "points": [
+   "Cómo fue elegido Ulrich Siegmund, primer presidente regional de la AfD, y por qué el cordón sanitario (Brandmauer) no lo frenó.",
+   "La desindustrialización alemana como raíz del voto: la fábrica de Intel en Magdeburgo que nunca llegó y la caída de la industria intensiva en energía.",
+   "Por qué un cordón sanitario no sustituye a una política económica, y cómo ha respondido la CDU de Merz.",
+   "Qué puede decidir de verdad un gobierno regional y si sus promesas son financiables, según el instituto económico de Halle."
+  ]
+ },
+ "reads": [
+  {
+   "type": "Libro",
+   "t": "Cómo mueren las democracias (How Democracies Die)",
+   "a": "Steven Levitsky y Daniel Ziblatt, 2018",
+   "lang": "ES / EN",
+   "why": "El clásico sobre cómo los partidos tradicionales hacen de «guardianes» frente a los extremos, la idea que está detrás del cordón sanitario."
+  },
+  {
+   "type": "Libro",
+   "t": "The Far Right Today",
+   "a": "Cas Mudde, 2019",
+   "lang": "EN",
+   "why": "Una síntesis breve y rigurosa de qué es la derecha radical europea, de dónde sale su voto y cómo se normaliza."
+  },
+  {
+   "type": "Artículo",
+   "t": "The AfD's victory in Saxony-Anhalt marks a turning point for Germany",
+   "a": "Chatham House, septiembre de 2026",
+   "lang": "EN",
+   "url": "https://www.chathamhouse.org/2026/09/afds-victory-saxony-anhalt-marks-turning-point-germany-perspective-important",
+   "why": "Análisis de un centro de referencia sobre por qué esta victoria cambia la política alemana."
+  },
+  {
+   "type": "Artículo",
+   "t": "Far-right AfD wins key state election, throwing Germany's politics into uncertain era",
+   "a": "The Irish Times, 6 de septiembre de 2026",
+   "lang": "EN",
+   "url": "https://irishtimes.com/world/europe/2026/09/06/far-right-afd-posts-historic-german-state-election-win-exit-polls-show",
+   "why": "La crónica de la noche electoral que abrió el camino al gobierno de la AfD."
+  },
+  {
+   "type": "Artículo",
+   "t": "Intel exit in Magdeburg: \"This is not a good day for Europe\"",
+   "a": "heise online",
+   "lang": "EN",
+   "url": "https://heise.de/-10500343",
+   "why": "El caso de la fábrica de chips que no llegó, clave en el argumento económico del vídeo."
+  },
+  {
+   "type": "Artículo",
+   "t": "New orders in manufacturing in October 2026: -3.1% on the previous month",
+   "a": "Destatis (Oficina Federal de Estadística de Alemania), diciembre de 2026",
+   "lang": "EN",
+   "url": "https://www.destatis.de/EN/Press/2026/12/PE26_423_421",
+   "why": "El dato oficial que respalda el diagnóstico de una industria alemana en retroceso."
+  }
+ ]
+}
