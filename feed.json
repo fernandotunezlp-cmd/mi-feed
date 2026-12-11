@@ -1,31 +1,247 @@
-{"date":"2026-12-10","items":[
-{"id":"E6-LnCcCHPE","t":"Última hora: Europa da luz verde al euro digital y así cambiará la forma de pagar","ch":"Negocios TV","cat":"Finanzas","lang":"ES","dur":"1:30","news":true,"why":"Novedad real sobre un tema ya visto: hoy hay acuerdo político UE, con tope de unos 3.000 €, uso gratuito, piloto en 2027 y el efectivo protegido por ley."},
-{"id":"Al6ShD5atGc","t":"Nvidia ya ha presentado sus cuentas: un auditor encuentra tres cosas de las que nadie habla","ch":"Syed Abbas, CPA","cat":"Finanzas","lang":"EN","dur":"3:37","news":true,"why":"Un contable lee el 10-Q de Nvidia: cifras sin rectificar, controles internos «no eficaces», una citación de un gran jurado y 105.000 M$ en garantías para OpenAI."},
-{"id":"MZENEQsQdN4","t":"Ataques con IA tumban los sistemas de paro de al menos 17 estados de EE. UU.","ch":"ABC News","cat":"IA","lang":"EN","dur":"1:32","news":true,"why":"El primer gran ciberataque atribuido a la IA contra servicios públicos: siete estados han tenido que desconectar sus portales."},
-{"id":"13Ph8PhjdRk","t":"Alarma en China porque la CIA comparte inteligencia sobre IA con empresas de EE. UU.","ch":"FRANCE 24 English","cat":"IA","lang":"EN","dur":"1:28","news":true,"why":"La carrera de la IA ya es asunto de espionaje entre Estados: la CIA informa a OpenAI, Google o Anthropic sobre los avances chinos."},
-{"id":"Ta4bX0bupTo","t":"Putin presume de avances en Ucrania en su rueda de prensa anual","ch":"NBC News","cat":"Actualidad","lang":"EN","dur":"2:18","news":true,"why":"Lo esencial de la gran comparecencia de fin de año de Putin: qué dice del frente y de las negociaciones de paz."},
-{"id":"-tI3t9mPq7Y","t":"Costa aplaza a enero la negociación del presupuesto europeo tras la carta de Sánchez","ch":"OKDIARIO","cat":"Actualidad","lang":"ES","dur":"0:51","news":true,"why":"Primer efecto europeo del Gobierno en funciones: la ley impide a Sánchez cerrar el presupuesto de la UE post-2027 y Bruselas espera a enero."},
-{"id":"5_2DeoDVkfs","t":"La luz, en máximos desde 2022: por qué sube y por qué no baja el IVA","ch":"¿Y A MÍ QUÉ?","cat":"Finanzas","lang":"ES","dur":"1:23","news":true,"why":"Explica con fuentes la factura más alta en tres años, el gas casi al triple y qué pasa con el bono social el 1 de enero."},
-{"id":"euQ_4lt5AmM","t":"¿Sube la gasolina el 1 de enero? La rebaja de 20 céntimos acaba y nadie la prorroga","ch":"Sin opinar","cat":"Finanzas","lang":"ES","dur":"1:15","news":true,"why":"Cuánto te costaría llenar el depósito si la bonificación caduca el 31 de diciembre y quién tiene que decidirlo, sin opinar."},
-{"id":"kbfhtszd_qU","t":"Profesores cortan la Gran Vía con pupitres y juegos de recreo para protestar por la educación","ch":"elDiarioes","cat":"Educación","lang":"ES","dur":"0:39","news":true,"why":"La huelga docente madrileña da un paso más: tras el silencio de Sol, hoy convierten la Gran Vía en un patio, el día del control a Ayuso."},
-{"id":"cIpkGw6CQRg","t":"¿Cuánta agua y luz gasta una pregunta a la IA? Los datos de OpenAI","ch":"IA Explicada","cat":"IA","lang":"ES","dur":"2:53","news":true,"why":"OpenAI publica por fin cifras por consulta (0,33 Wh de mediana): útil para desmontar bulos en clase y entender lo que el informe no cuenta."},
-{"id":"q4bvV5E_CWY","t":"La IA podría haber resuelto la conjetura de Poincaré y OpenAI pide un «punto de parada»","ch":"Matthew Esposito | AI","cat":"IA","lang":"EN","dur":"2:41","news":true,"why":"Un resultado matemático aún sin verificar y la propuesta del científico jefe de OpenAI de fijar un límite: separa bien lo probado de lo que no."},
-{"id":"86jkaY0cOcc","t":"Europa lo inventó casi todo y ahora paga por usarlo","ch":"Marc Vidal","cat":"Actualidad","lang":"ES","dur":"1:31","news":false,"why":"El short de hoy de Marc Vidal encaja con el euro digital: por qué Europa depende de tecnología y pagos ajenos."},
-{"id":"AZwR2QyOs3s","t":"Las clases preparadas con IA pueden aburrir más a los alumnos","ch":"Henry Yu","cat":"Educación","lang":"EN","dur":"0:54","news":false,"why":"Un ensayo de la Universidad de Pensilvania con 2.800 alumnos: cuando el profesor delega la preparación en ChatGPT, baja el interés."},
-{"id":"mGvm3zZkPCM","t":"¿Te quitará la IA el trabajo si eres profesor? Secundaria 30, primaria 26, infantil 21","ch":"IAcedemy","cat":"Educación","lang":"ES","dur":"3:56","news":false,"why":"Con el índice de la OIT, qué tareas docentes cambian con la IA (programaciones, correcciones, informes) y cuáles no."},
-{"id":"6sG_RtEoaw0","t":"¿Prohibir los móviles en las aulas? El debate que divide a España","ch":"Randonautico","cat":"Educación","lang":"ES","dur":"0:35","news":false,"why":"Repasa los datos de Murcia tras restringir el móvil en los centros: te toca de cerca."},
-{"id":"0H1cId8oIBo","t":"18 años perforando un túnel para un tren que nunca llegó: La Engaña","ch":"AxiomReserve","cat":"Historia","lang":"ES","dur":"2:44","news":false,"why":"El Santander-Mediterráneo, presos republicanos y el Plan de Estabilización de 1959 en un solo túnel: historia de España contada con fuentes."},
-{"id":"a_dO7Y5js9Y","t":"Navarra salvó una novena parte frente a España y luego su rey heredó Francia","ch":"Pin The Past","cat":"Historia","lang":"EN","dur":"0:43","news":false,"why":"La conquista de Navarra de 1512 y la Baja Navarra en un mapa animado, con las dos versiones del conflicto."},
-{"id":"AZGAegizYpQ","t":"El buque de guerra que se hundió antes de salir del puerto","ch":"Counterweight","cat":"Historia","lang":"EN","dur":"1:37","news":false,"why":"Del Vasa de 1628 al navío de línea: cómo se fue construyendo el buque de guerra a base de desastres."},
-{"id":"IF0sFrbP-20","t":"¿Cómo saben que esta armadura era de Filipo II de Macedonia?","ch":"La Lupa de la Historia","cat":"Historia","lang":"ES","dur":"0:54","news":false,"why":"La tumba de Vergina y la pista de las grebas desiguales: un buen ejemplo de cómo razona la arqueología."}
-],
-"deep":{"id":"7IVM3s46BHs","t":"Nvidia rebaja el sueldo de Jensen Huang a 1 dólar y presenta con retraso su informe trimestral","ch":"Bloomberg Television","lang":"EN","dur":"10:12","why":"La empresa que sostiene la bolsa de la IA reconoce fallos de control interno y posibles multas por exportaciones. Bloomberg explica desde Washington qué hay en el informe y qué riesgos quedan abiertos para Nvidia y para el mercado.","points":["Qué contiene el 10-Q presentado en el último momento: cifras sin cambios pero controles internos declarados no eficaces.","El aviso de multas «potencialmente materiales» por entregas a Taiwán a un cliente sin identificar y posibles violaciones de las restricciones a la exportación.","La rebaja del sueldo de Jensen Huang a 1 dólar y lo que dice del gobierno corporativo de Nvidia.","La lectura desde Washington: investigaciones federales en marcha y por qué el caso preocupa más allá de la bolsa."]},
-"reads":[
-{"type":"Libro","t":"La guerra de los chips","a":"Chris Miller (Deusto, 2023; original Chip War, 2022)","lang":"ES / EN","why":"El contexto imprescindible: por qué los semiconductores son la pieza central de la rivalidad entre EE. UU., China y Taiwán."},
-{"type":"Libro","t":"The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip","a":"Stephen Witt (2025)","lang":"EN","why":"La biografía de Huang y de cómo Nvidia pasó de las tarjetas gráficas a dominar la IA."},
-{"type":"Libro","t":"The Nvidia Way","a":"Tae Kim (2024)","lang":"EN","why":"Cómo funciona por dentro Nvidia y su dependencia de un solo líder, clave para entender la crisis actual."},
-{"type":"Artículo","t":"Nvidia files delayed quarterly financial report","a":"The Wall Street Journal, 9 dic 2026","lang":"EN","url":"https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899","why":"La crónica del día con lo esencial del informe presentado a contrarreloj."},
-{"type":"Artículo","t":"Nvidia SEC filing and Jensen Huang","a":"CNN, 9 dic 2026","lang":"EN","url":"https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang","why":"Resume las investigaciones abiertas, el sueldo de 1 dólar y la reacción de la bolsa."},
-{"type":"Artículo","t":"Nvidia, Jensen Huang and the governance controls","a":"CNBC, 9 dic 2026","lang":"EN","url":"https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html","why":"Se centra en el problema de fondo: los fallos de gobierno corporativo y de controles internos."},
-{"type":"Artículo","t":"NVIDIA Form 10-Q, trimestre cerrado el 25 de octubre de 2026","a":"NVIDIA / SEC, 9 dic 2026","lang":"EN","url":"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm","why":"La fuente primaria, por si quieres comprobar tú mismo las cifras y los riesgos que declara la empresa."}
-]}
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "id": "gEdFYxNHUc8",
+   "t": "El Parlamento israelí aprueba el Gobierno de Eisenkot y Netanyahu deja el poder",
+   "ch": "Bloomberg Television",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "3:55",
+   "news": true,
+   "why": "El fin de la era Netanyahu tras años en el poder: qué coalición llega y qué puede cambiar en Oriente Próximo."
+  },
+  {
+   "id": "KBxzllCepgc",
+   "t": "El PP confirma que derogará la Amnistía y la Memoria Democrática si gobierna con Vox",
+   "ch": "Negocios TV",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "0:43",
+   "news": true,
+   "why": "Primer compromiso concreto del pacto PP-Vox, con fecha: acuerdo antes del 23 de diciembre; la Memoria Democrática te toca de lleno como profesor de Historia."
+  },
+  {
+   "id": "ycRD0v0XM6g",
+   "t": "Ayuso afea a Vox su actitud y deja claro que no aplicará la «prioridad nacional» en Madrid",
+   "ch": "El Mundo",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "0:35",
+   "news": true,
+   "why": "El otro lado de la negociación: la inmigración es donde PP y Vox chocan, y eso condicionará el futuro Gobierno."
+  },
+  {
+   "id": "w1xEIQJKQpY",
+   "t": "Fuerte caída en Wall Street por una inflación que no cede y tipos más altos",
+   "ch": "CBS Evening News",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "1:52",
+   "news": true,
+   "why": "Lo nuevo tras la subida de la Fed: el dato de inflación del jueves hundió la bolsa y reaviva el miedo a que los tipos frenen el auge de la IA."
+  },
+  {
+   "id": "-tcxkaHtzak",
+   "t": "La revista Time elige a Dario Amodei, CEO de Anthropic, Persona del Año 2026",
+   "ch": "Noticias Telemundo",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:08",
+   "news": true,
+   "why": "Por qué Time pone en portada al jefe de una empresa de IA que alerta de sus riesgos mientras la desarrolla."
+  },
+  {
+   "id": "4_iewJwvBn8",
+   "t": "Crecen las dudas sobre cómo se financia la IA: lo que hay que saber",
+   "ch": "CNBC Television",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "2:14",
+   "news": true,
+   "why": "El caso Nscale, respaldada por Nvidia, muestra la deuda que sostiene los centros de datos: clave para entender el riesgo en bolsa."
+  },
+  {
+   "id": "EiEyMs4G1QU",
+   "t": "Zelenski denuncia que no le han invitado al G20 de Trump, pero a Putin sí",
+   "ch": "Red Label News",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "0:30",
+   "news": true,
+   "why": "Un gesto diplomático que dice mucho de cómo ve Washington la negociación sobre Ucrania antes de la cumbre de Miami."
+  },
+  {
+   "id": "twBb7kJvZ6c",
+   "t": "Personas ciegas usan gafas con IA para moverse por la vida diaria",
+   "ch": "CTV News",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:28",
+   "news": false,
+   "why": "La cara útil de la IA: accesibilidad real para personas con discapacidad visual, con testimonios de usuarios."
+  },
+  {
+   "id": "PTumNqkdlxc",
+   "t": "Resume un PDF de 40 páginas o una reunión con IA en dos minutos, sin que se invente nada",
+   "ch": "Curra con IA",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "2:31",
+   "news": false,
+   "why": "Truco práctico para el claustro y para la UNIR: pedir a la IA la página de cada dato para comprobar que no inventa."
+  },
+  {
+   "id": "NVMte-oh6tc",
+   "t": "La IA que ayuda en los deberes y perjudica en el examen",
+   "ch": "Virtualis",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:59",
+   "news": false,
+   "why": "Un estudio en PNAS con casi mil alumnos: sin reglas, la IA hizo que sacaran un 17 % menos; con un tutor con reglas, no."
+  },
+  {
+   "id": "EA4P_MUNqeE",
+   "t": "«Si la IA ya lo hace, ¿para qué aprenderlo?»: la respuesta de una profesora",
+   "ch": "Miss Estruch Teach & Tell",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "1:12",
+   "news": false,
+   "why": "Dos argumentos claros para responder a tus alumnos de ESO cuando te hagan esta pregunta."
+  },
+  {
+   "id": "3koOSUo8QEQ",
+   "t": "Harvard publica una guía de qué IA conviene a cada edad",
+   "ch": "Henry Yu",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "0:42",
+   "news": false,
+   "why": "Una herramienta basada en más de 5.000 estudios para decidir si una aplicación de IA encaja con la edad de tus alumnos."
+  },
+  {
+   "id": "_Xx-D9_J0-A",
+   "t": "Dime cuánto cobras y te digo qué hipoteca puedes conseguir",
+   "ch": "Nacho",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:52",
+   "news": false,
+   "why": "Cuentas rápidas con datos de España: cuánto te prestan según el sueldo y por qué la hipoteca no es el precio del piso."
+  },
+  {
+   "id": "nHvkv0Y6l10",
+   "t": "Por qué una comisión del 0,5 % se come el 15 % de tu jubilación",
+   "ch": "Linework",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "0:50",
+   "news": false,
+   "why": "El interés compuesto al revés: una cifra que conviene revisar en tus fondos o planes de pensiones."
+  },
+  {
+   "id": "YvW3gSwiuCo",
+   "t": "Timothy Dexter, el hombre que se hizo rico con malas ideas",
+   "ch": "Empty M",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:58",
+   "news": false,
+   "why": "Historia económica con humor: suerte, especulación y mercados en la Nueva Inglaterra del siglo XVIII."
+  },
+  {
+   "id": "tMWfuEGblLo",
+   "t": "En la Edad Media dormían dos veces cada noche",
+   "ch": "BoK",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "0:58",
+   "news": false,
+   "why": "El «primer y segundo sueño», con fuentes (Ekirch, Wehr) y el debate abierto: buen gancho para clase."
+  },
+  {
+   "id": "j_q61GLUGAQ",
+   "t": "Los 23 centímetros que partieron en dos la frontera de los Pirineos",
+   "ch": "AxiomReserve",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:44",
+   "news": false,
+   "why": "Canfranc, el ancho de vía ibérico y el oro nazi: geografía e historia de España en un solo caso, con fuentes."
+  },
+  {
+   "id": "KSmhDLR0HgE",
+   "t": "La colina que tomaron por un cementerio: Göbekli Tepe",
+   "ch": "Saltgrave Stories",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "1:20",
+   "news": false,
+   "why": "El templo de hace 11.500 años que obliga a replantear el Neolítico, explicado con rigor y avisando de lo que se debate."
+  }
+ ],
+ "deep": {
+  "id": "SBuaaoW31GM",
+  "t": "Europa en shock: la AfD gobierna por primera vez una región alemana y no es una rareza",
+  "ch": "Marc Vidal",
+  "lang": "ES",
+  "dur": "20:50",
+  "why": "Marc Vidal explica cómo la AfD ha llegado a gobernar Sajonia-Anhalt y por qué no es un caso aislado. Encaja con la noticia del día en España: la negociación PP-Vox y lo que puede cambiar cuando la derecha radical entra en un gobierno.",
+  "points": [
+   "Cómo fue elegido Ulrich Siegmund, primer presidente regional de la AfD, y por qué el cordón sanitario (Brandmauer) no lo frenó.",
+   "La desindustrialización alemana como raíz del voto: la fábrica de Intel en Magdeburgo que nunca llegó y la caída de la industria intensiva en energía.",
+   "Por qué un cordón sanitario no sustituye a una política económica, y cómo ha respondido la CDU de Merz.",
+   "Qué puede decidir de verdad un gobierno regional y si sus promesas son financiables, según el instituto económico de Halle."
+  ]
+ },
+ "reads": [
+  {
+   "type": "Libro",
+   "t": "Cómo mueren las democracias (How Democracies Die)",
+   "a": "Steven Levitsky y Daniel Ziblatt, 2018",
+   "lang": "ES / EN",
+   "why": "El clásico sobre cómo los partidos tradicionales hacen de «guardianes» frente a los extremos, la idea que está detrás del cordón sanitario."
+  },
+  {
+   "type": "Libro",
+   "t": "The Far Right Today",
+   "a": "Cas Mudde, 2019",
+   "lang": "EN",
+   "why": "Una síntesis breve y rigurosa de qué es la derecha radical europea, de dónde sale su voto y cómo se normaliza."
+  },
+  {
+   "type": "Artículo",
+   "t": "The AfD's victory in Saxony-Anhalt marks a turning point for Germany",
+   "a": "Chatham House, septiembre de 2026",
+   "lang": "EN",
+   "url": "https://www.chathamhouse.org/2026/09/afds-victory-saxony-anhalt-marks-turning-point-germany-perspective-important",
+   "why": "Análisis de un centro de referencia sobre por qué esta victoria cambia la política alemana."
+  },
+  {
+   "type": "Artículo",
+   "t": "Far-right AfD wins key state election, throwing Germany's politics into uncertain era",
+   "a": "The Irish Times, 6 de septiembre de 2026",
+   "lang": "EN",
+   "url": "https://irishtimes.com/world/europe/2026/09/06/far-right-afd-posts-historic-german-state-election-win-exit-polls-show",
+   "why": "La crónica de la noche electoral que abrió el camino al gobierno de la AfD."
+  },
+  {
+   "type": "Artículo",
+   "t": "Intel exit in Magdeburg: \"This is not a good day for Europe\"",
+   "a": "heise online",
+   "lang": "EN",
+   "url": "https://heise.de/-10500343",
+   "why": "El caso de la fábrica de chips que no llegó, clave en el argumento económico del vídeo."
+  },
+  {
+   "type": "Artículo",
+   "t": "New orders in manufacturing in October 2026: -3.1% on the previous month",
+   "a": "Destatis (Oficina Federal de Estadística de Alemania), diciembre de 2026",
+   "lang": "EN",
+   "url": "https://www.destatis.de/EN/Press/2026/12/PE26_423_421",
+   "why": "El dato oficial que respalda el diagnóstico de una industria alemana en retroceso."
+  }
+ ]
+}
