@@ -1,267 +1,274 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "items": [
   {
-   "id": "xaMgV5ZOMRA",
-   "t": "Seis noticias del mundo en el mapa: el BCE sube tipos, el veto de Trump y el traspaso de poder en España",
-   "ch": "Dato y Punto",
+   "id": "6f2Xz0CyL64",
+   "t": "Sánchez envía 2.200 páginas a PP y Vox para el traspaso de poderes, pero sin los informes del CNI",
+   "ch": "Al Día en 1 Minuto",
    "cat": "Actualidad",
    "lang": "ES",
-   "dur": "1:06",
+   "dur": "0:53",
    "news": true,
-   "why": "En un minuto y sobre el mapa: la subida de tipos del BCE, el traspaso en la Moncloa y cuatro noticias internacionales más."
+   "why": "Novedad de ayer en el relevo de Gobierno: qué documentos se han entregado, cuáles no y por qué."
   },
   {
-   "id": "acxxmBNdX-8",
-   "t": "Hacienda investiga un ciberataque contra la Agencia Tributaria",
-   "ch": "Negocios TV",
-   "cat": "Actualidad",
-   "lang": "ES",
-   "dur": "0:55",
-   "news": true,
-   "why": "Te afecta como contribuyente: según Euronews se consultaron NIF y nombres, no declaraciones ni cuentas, así que ojo con las estafas que se hagan pasar por Hacienda."
-  },
-  {
-   "id": "Dm2RRt6q3vA",
-   "t": "La policía entra en la sede de Vox y todo empieza en Bruselas",
-   "ch": "Enrique Moris",
-   "cat": "Actualidad",
-   "lang": "ES",
-   "dur": "1:08",
-   "news": true,
-   "why": "Explica qué busca la Fiscalía Europea, por qué y qué responde Vox, en plena negociación del nuevo Gobierno."
-  },
-  {
-   "id": "JjiF07en-Y8",
-   "t": "Bruselas congela 1.555 millones de fondos europeos a España",
-   "ch": "Noticias al Día",
+   "id": "bq9HCc2eZ_c",
+   "t": "El Nasdaq sube un 4 % de la mano de Nvidia: resumen financiero del 17 de diciembre",
+   "ch": "ROBZ MEDIA",
    "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "0:31",
+   "lang": "EN",
+   "dur": "2:45",
    "news": true,
-   "why": "Siete compromisos sin acreditar y dos meses para demostrarlos: el último pago de los Next Generation está en juego."
+   "why": "Después de semanas de dudas, el fuerte rebote de Wall Street y los datos que lo acompañan, con sus fuentes."
   },
   {
-   "id": "n2j26GREi58",
-   "t": "Google intentó imponer la IA en los colegios y le ha costado 1.000 millones de dólares",
-   "ch": "More Perfect Union",
+   "id": "onhiNGObBHY",
+   "t": "Cuatro estados de EE. UU. demandan a las grandes empresas de IA para frenar los modelos de alto riesgo",
+   "ch": "¡Noticias Ahora",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "2:50",
+   "news": true,
+   "why": "Aclara lo importante: es una demanda recién presentada, no una prohibición en vigor."
+  },
+  {
+   "id": "SkkB33pcbnw",
+   "t": "Los profesores en huelga indefinida protestan ante la Asamblea de Madrid contra los presupuestos",
+   "ch": "elDiarioes",
    "cat": "Educación",
-   "lang": "EN",
-   "dur": "2:19",
+   "lang": "ES",
+   "dur": "1:16",
    "news": true,
-   "why": "Un precedente sobre quién decide qué IA entra en el aula: los centros de EE. UU. podrán desactivarla en el buscador. El canal es activista, tenlo en cuenta."
+   "why": "La huelga docente madrileña llega al debate de los presupuestos, un conflicto que te toca de cerca como profesor."
   },
   {
-   "id": "iLYj8f7IWPU",
-   "t": "Sánchez se despide de los líderes europeos y el presupuesto de la UE queda para enero",
-   "ch": "RTVE Noticias",
+   "id": "VfV1YZRKNA8",
+   "t": "Japón sube los tipos al 1,50 %, su nivel más alto desde 1995",
+   "ch": "Celestial Prime Global",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "0:54",
+   "news": true,
+   "why": "Decisión de ayer: tercera subida del año en un país que pasó décadas con el dinero casi gratis."
+  },
+  {
+   "id": "Rt10EezQiw0",
+   "t": "Pensiones 2027: qué se votaría el 22 de diciembre",
+   "ch": "España Hoy",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:30",
+   "news": true,
+   "why": "En medio minuto, la votación prevista para el martes sobre el decreto de pensiones."
+  },
+  {
+   "id": "WANG96xPnzw",
+   "t": "La economía de Irán cae un 10,8 % por la guerra y el desplome del petróleo",
+   "ch": "WION",
    "cat": "Actualidad",
-   "lang": "ES",
-   "dur": "1:45",
-   "news": true,
-   "why": "Novedad sobre el aplazamiento que ya viste: la cumbre del presupuesto será el 21 de enero y España la negociará con Feijóo."
-  },
-  {
-   "id": "Pqi2Clmkun8",
-   "t": "¿Qué ha salido de la cumbre del G20 de Trump en Miami?",
-   "ch": "The Newsmakers",
-   "cat": "Actualidad",
-   "lang": "EN",
-   "dur": "2:54",
-   "news": true,
-   "why": "Balance de la cumbre ya cerrada: comercio, seguridad energética e inteligencia artificial, en menos de tres minutos."
-  },
-  {
-   "id": "-l4lIrDpsZg",
-   "t": "«La madre de todos los acuerdos»: el tratado comercial entre la UE y la India, explicado",
-   "ch": "Peek TV",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "2:21",
-   "news": true,
-   "why": "Casi 20 años de negociación resumidos en qué gana cada parte, qué se ha protegido y qué riesgos tiene."
-  },
-  {
-   "id": "teACUbuVhhg",
-   "t": "Casi una de cada cinco hipotecas menos que hace un año, pero más grandes",
-   "ch": "Enrique Moris",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "1:04",
-   "news": true,
-   "why": "Los datos de octubre, explicados con claridad: se firman menos hipotecas y la media ronda los 177.000 euros."
-  },
-  {
-   "id": "Z3ud76I6yyA",
-   "t": "Roban los datos de 500.000 tarjetas en España y Redsys tarda dos semanas en contarlo",
-   "ch": "Daniel Lavara",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "1:31",
-   "news": true,
-   "why": "Distingue lo que reconoce la empresa de lo que dicen fuentes bancarias; útil para saber si te toca vigilar los cargos."
-  },
-  {
-   "id": "VMKci092Muc",
-   "t": "El nuevo modelo de OpenAI despierta dudas de seguridad: la NBC lo pone a prueba",
-   "ch": "NBC News",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "3:34",
-   "news": true,
-   "why": "En lugar de repetir los vídeos virales, periodistas comprueban si GPT-6.3 Astra puede reconstruir un documento triturado."
-  },
-  {
-   "id": "gXz1cwVJoxs",
-   "t": "EE. UU. quiere chips de IA que se puedan apagar si acaban en China",
-   "ch": "Snippets Ltd.",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "1:53",
-   "news": true,
-   "why": "La guerra de los chips da un paso más; incluye también la demanda contra Grok y los 100 millones de Anthropic para probar hipótesis de biología."
-  },
-  {
-   "id": "7xRlK4eKp-0",
-   "t": "Una IA se saca un título universitario y ChatGPT gana un juicio a una aseguradora",
-   "ch": "Matthew Esposito | AI",
-   "cat": "IA",
    "lang": "EN",
    "dur": "2:31",
    "news": true,
-   "why": "El caso del alumno que dejó que la IA hiciera toda la carrera toca de lleno el problema de evaluar a distancia."
+   "why": "Pone cifras al coste económico de la guerra, más allá de los titulares militares."
   },
   {
-   "id": "5H2LH9MvL_k",
-   "t": "El plan para eliminar el efectivo",
-   "ch": "Marc Vidal",
-   "cat": "Finanzas",
+   "id": "2q-lNOO9RZA",
+   "t": "Milei presume de crecimiento mientras Argentina entra en recesión técnica",
+   "ch": "Vozpópuli",
+   "cat": "Actualidad",
    "lang": "ES",
-   "dur": "1:34",
-   "news": false,
-   "why": "El nuevo short de Marc Vidal, publicado hoy; es opinión y combina bien con el vídeo en profundidad."
+   "dur": "1:56",
+   "news": true,
+   "why": "Buen caso para contrastar el discurso político con el dato económico."
   },
   {
-   "id": "Dyl-SrqF5gM",
-   "t": "¿La IA puede hacer tu trabajo? Lo que este gráfico mide de verdad",
-   "ch": "Sabias Que Curiosidades",
+   "id": "srewQhdFwho",
+   "t": "Google lanza Gemini Helium, un modelo de IA que promete abaratar la programación",
+   "ch": "CNBC Television",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "1:47",
+   "news": true,
+   "why": "La competencia entre los grandes modelos pasa ahora por el precio: un 20-30 % menos en algunas tareas, según Google."
+  },
+  {
+   "id": "Erso4HaagYg",
+   "t": "La «semilla 42»: los 500 estudios científicos señalados por usar datos generados",
+   "ch": "Narai Kana",
    "cat": "IA",
    "lang": "ES",
-   "dur": "2:55",
-   "news": false,
-   "why": "Enseña a leer bien un estudio de Microsoft muy citado: mide el encaje de la IA con las tareas, no la probabilidad de despido."
+   "dur": "1:56",
+   "news": true,
+   "why": "Muestra, con fuentes, cómo se detectan datos que no son reales y por qué importa revisar la ciencia publicada."
   },
   {
-   "id": "AyglzM-_-Sg",
-   "t": "Para trabajar solos, las filas de toda la vida ganan a los grupos",
-   "ch": "Opositor AI",
-   "cat": "Educación",
+   "id": "W-YagqP1nXc",
+   "t": "Un vídeo falso en minutos: lo que ha cambiado en tres años",
+   "ch": "Santiago Bilinkis",
+   "cat": "IA",
    "lang": "ES",
-   "dur": "2:16",
+   "dur": "2:04",
    "news": false,
-   "why": "Estudios concretos, con sus límites, para decidir cómo colocar las mesas: filas para la ficha, grupos para el equipo y círculo para el debate."
+   "why": "Demostración práctica de lo fácil que es hoy crear un vídeo falso; útil para trabajar el espíritu crítico en clase."
   },
   {
-   "id": "HpUkAdrErxU",
-   "t": "Veo, pienso, me pregunto: una rutina para que la clase piense",
-   "ch": "Manual para robots | Podcast",
+   "id": "fFnMQhl6-cs",
+   "t": "¿De quién es hoy Telepizza? De sus acreedores",
+   "ch": "Topo Infiltrado",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:43",
+   "news": false,
+   "why": "Explica con una marca conocida cómo la deuda puede acabar convertida en propiedad de la empresa."
+  },
+  {
+   "id": "ek8-Fkx06Ss",
+   "t": "¿Por qué a Nike le cuesta tanto vender?",
+   "ch": "India Global Review",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "1:22",
+   "news": false,
+   "why": "Una marca enorme tampoco basta: competencia y estrategia explicadas con un caso real."
+  },
+  {
+   "id": "TH46IAn8SoM",
+   "t": "La falta de profesores es un problema crónico en América Latina",
+   "ch": "DW Cómo te afecta",
    "cat": "Educación",
    "lang": "ES",
+   "dur": "1:30",
+   "news": false,
+   "why": "Amplía la mirada sobre la profesión docente más allá de España."
+  },
+  {
+   "id": "JwOan8u-TA4",
+   "t": "No suspendas a un alumno por lo que diga un detector de IA",
+   "ch": "Planning Period AI",
+   "cat": "Educación",
+   "lang": "EN",
    "dur": "0:38",
    "news": false,
-   "why": "Rutina de Project Zero (Harvard) que funciona con una foto o un cuadro histórico, ideal para el último día antes de vacaciones."
+   "why": "Un estudio de Stanford de 2023 halló un 61 % de falsos positivos con autores no nativos; propone alternativas."
   },
   {
-   "id": "70J04Z18Fus",
-   "t": "El Argar: el «Juego de Tronos» que existió en España hace 3.700 años",
-   "ch": "Pasajeros del Tiempo",
-   "cat": "Historia",
-   "lang": "ES",
-   "dur": "0:37",
+   "id": "zvd-7wjM-Ec",
+   "t": "Si la IA hace los deberes, ¿quién aprende?",
+   "ch": "Innovamat",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "0:26",
    "news": false,
-   "why": "Historia de tu tierra: La Almoloya, en Murcia, con su sala de gobierno y la tumba de la mujer de la diadema."
+   "why": "La profesora Diana Laurillard (UCL) lo resume bien: quien delega el pensar, delega el aprender."
   },
   {
-   "id": "mWszQs_Zmgw",
-   "t": "¿Por qué la hora tiene 60 minutos y no 100?",
-   "ch": "Empty M",
-   "cat": "Historia",
-   "lang": "ES",
-   "dur": "2:58",
-   "news": false,
-   "why": "De Babilonia a la hora decimal de la Revolución francesa: un hilo perfecto para unir dos temas de clase."
-  },
-  {
-   "id": "KkhJIj106Lo",
-   "t": "Los romanos levantaron un puente de 15 pisos para que el agua bajara dos centímetros y medio",
-   "ch": "Counterweight",
+   "id": "OXq02twXD-0",
+   "t": "¿Por qué las trincheras de 1914 apenas se movieron en más de tres años?",
+   "ch": "The Untold History Official",
    "cat": "Historia",
    "lang": "EN",
-   "dur": "1:35",
+   "dur": "1:54",
    "news": false,
-   "why": "Cada pieza del acueducto se explica por el problema que resolvía; la animación sirve tal cual para clase."
+   "why": "Explica sobre el mapa el bloqueo del frente occidental; encaja con la Primera Guerra Mundial en 4.º de ESO."
+  },
+  {
+   "id": "K1DNvANOtBA",
+   "t": "Bernardo de Gálvez y Pensacola: la ayuda española a la independencia de EE. UU.",
+   "ch": "Historia & Sucesos",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:39",
+   "news": false,
+   "why": "Un episodio poco contado en clase, narrado con fuentes de la época."
+  },
+  {
+   "id": "Jp_RC17KsKM",
+   "t": "El Tratado de Tordesillas: la raya que partió el mundo",
+   "ch": "Mente Brillante",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "1:08",
+   "news": false,
+   "why": "Aclara que la raya definitiva la pactaron los reyes y no el Papa, y por qué en Brasil se habla portugués."
+  },
+  {
+   "id": "qpTW8nhaLjg",
+   "t": "¿Por qué en Hanói criaban ratas en 1902?",
+   "ch": "Econs Archive",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "0:44",
+   "news": false,
+   "why": "Historia colonial y economía juntas: un ejemplo perfecto de incentivo que empeora el problema."
   }
  ],
  "deep": {
-  "id": "MfHvZXcnoo0",
-  "t": "Hackeo masivo en 6 países a la vez: ¿qué nos van a vender con este miedo?",
+  "id": "5Ja9rjrygGw",
+  "t": "El fin del coche en propiedad: por qué vas a pagar hasta por no conducir",
   "ch": "Marc Vidal",
   "lang": "ES",
-  "dur": "24:14",
-  "why": "La ola de ciberataques de diciembre ya ha tocado a Redsys, a Hacienda y a decenas de organismos de EE. UU. Marc Vidal va más allá del susto y se pregunta quién aprovecha ese miedo. Él mismo presenta la relación con el euro digital como una teoría: no hay pruebas de que nadie haya organizado los ataques.",
+  "dur": "21:10",
+  "why": "Los países de la UE acaban de respaldar la conducción asistida de Tesla, y Marc Vidal usa la noticia para mirar lo que viene después. Le interesa menos la tecnología que sus efectos en la vivienda, el trabajo y el bolsillo. Ojo: incluye un tramo patrocinado por Trade Republic.",
   "points": [
-   "Qué ha pasado: Redsys y unas 500.000 tarjetas, la caída de Nuek, la agencia tributaria balear y unos 80 organismos públicos de EE. UU.",
-   "La amenaza es real, pero el miedo cambia cuánto control está dispuesta a aceptar una sociedad.",
-   "El euro digital: las dudas sobre la puntuación de riesgo de las operaciones y el límite al pago en efectivo, que pasaría de 2.500 a 1.000 euros.",
-   "El precedente de Canadá en 2022, cuando se congelaron cuentas con herramientas pensadas contra el fraude."
+   "Qué ha votado Europa y por qué sigue siendo un asistente de nivel 2, no un coche autónomo.",
+   "La hora diaria de desplazamiento que describió Cesare Marchetti y quién quiere quedársela.",
+   "De los tranvías y las parcelas de Arturo Soria al suelo de hoy: cómo el transporte cambia el valor de la vivienda.",
+   "Del coche comprado a la suscripción mensual: fabricantes, seguros y datos de los trayectos."
   ]
  },
  "reads": [
   {
    "type": "Artículo",
-   "t": "Del hackeo de Redsys al euro digital, la arquitectura de la aceptación",
-   "a": "Marc Vidal, 16 dic 2026",
+   "t": "Tesla obtiene el respaldo de la UE para llevar su conducción asistida a los 27 países",
+   "a": "Euronews, 15 de diciembre de 2026",
    "lang": "ES",
-   "url": "https://www.marcvidal.net/blog/2026/12/16/del-hackeo-de-redsys-al-euro-digital-la-arquitectura-de-la-aceptacin",
-   "why": "La tesis del vídeo por escrito, con más matices sobre el euro digital."
+   "url": "https://es.euronews.com/2026/12/15/tesla-logra-luz-verde-para-su-conduccion-asistida-en-los-27-paises-de-la-ue",
+   "why": "La noticia de partida del vídeo."
   },
   {
    "type": "Artículo",
-   "t": "España: Hacienda sufre un ciberataque que expuso identidades vinculadas a miles de números fiscales",
-   "a": "Euronews, 17 dic 2026",
+   "t": "Valdeluz, la ciudad del AVE que la burbuja dejó a medias",
+   "a": "Motorpasión",
    "lang": "ES",
-   "url": "https://es.euronews.com/2026/12/17/agencia-fiscal-espana-sufre-ciberataque-expuso-identidades-vinculadas-miles-numeros-fiscal",
-   "why": "Qué datos se vieron y cuáles no, según la propia Agencia Tributaria."
+   "url": "https://www.motorpasion.com/industria/sesena-guadalajara-otra-ciudad-que-burbuja-inmobiliaria-dejo-a-medio-construir-calles-enormes-rotondas-gigantes-estacion-ave",
+   "why": "Qué ocurre cuando se construye una ciudad confiando en un transporte; muy útil para Geografía."
   },
   {
    "type": "Artículo",
-   "t": "El ritmo de los ciberataques se dispara en diciembre",
-   "a": "La Marea, 18 dic 2026",
-   "lang": "ES",
-   "url": "https://www.lamarea.com/2026/12/18/ciberataques-diciembre/",
-   "why": "Repasa los casos españoles del mes: Hacienda, Aena, la ONT, Seur y Redsys."
-  },
-  {
-   "type": "Artículo",
-   "t": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
-   "a": "The Record, 16 dic 2026",
+   "t": "Should emailing during your commute be counted as work?",
+   "a": "The Irish Times",
    "lang": "EN",
-   "url": "https://therecord.media/nemesiis-autohunt",
-   "why": "La parte técnica, bien contada: el gusano que salta de servidor en servidor."
+   "url": "https://www.irishtimes.com/life-and-style/people/should-emailing-during-your-commute-be-counted-as-work-1.3613756",
+   "why": "El debate sobre si el trayecto es tiempo de trabajo, anterior al coche autónomo."
+  },
+  {
+   "type": "Artículo",
+   "t": "Tesla will only offer subscriptions for Full Self-Driving (Supervised) going forward",
+   "a": "TechCrunch, 14 de enero de 2026",
+   "lang": "EN",
+   "url": "https://www.techcrunch.com/2026/01/14/tesla-will-only-offer-subscriptions-for-full-self-driving-supervised-going-forward/",
+   "why": "El paso de comprar a pagar cada mes, en un caso concreto."
   },
   {
    "type": "Libro",
-   "t": "La doctrina del shock",
-   "a": "Naomi Klein",
+   "t": "Driverless: Intelligent Cars and the Road Ahead",
+   "a": "Hod Lipson y Melba Kurman, 2016",
+   "lang": "EN",
+   "why": "Explica cómo funciona el coche sin conductor y qué puede cambiar en la sociedad."
+  },
+  {
+   "type": "Libro",
+   "t": "Autonomy: The Quest to Build the Driverless Car",
+   "a": "Lawrence D. Burns y Christopher Shulgan, 2018",
+   "lang": "EN",
+   "why": "La historia del coche autónomo contada por un antiguo directivo de General Motors."
+  },
+  {
+   "type": "Libro",
+   "t": "Muerte y vida de las grandes ciudades",
+   "a": "Jane Jacobs, 1961",
    "lang": "ES / EN",
-   "why": "El clásico sobre cómo se aprovechan las crisis para aprobar lo que antes se rechazaba; léelo como tesis, no como consenso."
-  },
-  {
-   "type": "Libro",
-   "t": "Sandworm",
-   "a": "Andy Greenberg",
-   "lang": "EN",
-   "why": "Reportaje sobre los hackers rusos que apagaron la luz en Ucrania: la mejor entrada a la ciberguerra real."
+   "why": "El clásico sobre lo que el coche y el urbanismo hacen a la vida de los barrios."
   }
  ]
 }

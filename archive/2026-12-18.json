@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "id": "xaMgV5ZOMRA",
+   "t": "Seis noticias del mundo en el mapa: el BCE sube tipos, el veto de Trump y el traspaso de poder en España",
+   "ch": "Dato y Punto",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "1:06",
+   "news": true,
+   "why": "En un minuto y sobre el mapa: la subida de tipos del BCE, el traspaso en la Moncloa y cuatro noticias internacionales más."
+  },
+  {
+   "id": "acxxmBNdX-8",
+   "t": "Hacienda investiga un ciberataque contra la Agencia Tributaria",
+   "ch": "Negocios TV",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "0:55",
+   "news": true,
+   "why": "Te afecta como contribuyente: según Euronews se consultaron NIF y nombres, no declaraciones ni cuentas, así que ojo con las estafas que se hagan pasar por Hacienda."
+  },
+  {
+   "id": "Dm2RRt6q3vA",
+   "t": "La policía entra en la sede de Vox y todo empieza en Bruselas",
+   "ch": "Enrique Moris",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "1:08",
+   "news": true,
+   "why": "Explica qué busca la Fiscalía Europea, por qué y qué responde Vox, en plena negociación del nuevo Gobierno."
+  },
+  {
+   "id": "JjiF07en-Y8",
+   "t": "Bruselas congela 1.555 millones de fondos europeos a España",
+   "ch": "Noticias al Día",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:31",
+   "news": true,
+   "why": "Siete compromisos sin acreditar y dos meses para demostrarlos: el último pago de los Next Generation está en juego."
+  },
+  {
+   "id": "n2j26GREi58",
+   "t": "Google intentó imponer la IA en los colegios y le ha costado 1.000 millones de dólares",
+   "ch": "More Perfect Union",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "2:19",
+   "news": true,
+   "why": "Un precedente sobre quién decide qué IA entra en el aula: los centros de EE. UU. podrán desactivarla en el buscador. El canal es activista, tenlo en cuenta."
+  },
+  {
+   "id": "iLYj8f7IWPU",
+   "t": "Sánchez se despide de los líderes europeos y el presupuesto de la UE queda para enero",
+   "ch": "RTVE Noticias",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "1:45",
+   "news": true,
+   "why": "Novedad sobre el aplazamiento que ya viste: la cumbre del presupuesto será el 21 de enero y España la negociará con Feijóo."
+  },
+  {
+   "id": "Pqi2Clmkun8",
+   "t": "¿Qué ha salido de la cumbre del G20 de Trump en Miami?",
+   "ch": "The Newsmakers",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "2:54",
+   "news": true,
+   "why": "Balance de la cumbre ya cerrada: comercio, seguridad energética e inteligencia artificial, en menos de tres minutos."
+  },
+  {
+   "id": "-l4lIrDpsZg",
+   "t": "«La madre de todos los acuerdos»: el tratado comercial entre la UE y la India, explicado",
+   "ch": "Peek TV",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "2:21",
+   "news": true,
+   "why": "Casi 20 años de negociación resumidos en qué gana cada parte, qué se ha protegido y qué riesgos tiene."
+  },
+  {
+   "id": "teACUbuVhhg",
+   "t": "Casi una de cada cinco hipotecas menos que hace un año, pero más grandes",
+   "ch": "Enrique Moris",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:04",
+   "news": true,
+   "why": "Los datos de octubre, explicados con claridad: se firman menos hipotecas y la media ronda los 177.000 euros."
+  },
+  {
+   "id": "Z3ud76I6yyA",
+   "t": "Roban los datos de 500.000 tarjetas en España y Redsys tarda dos semanas en contarlo",
+   "ch": "Daniel Lavara",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:31",
+   "news": true,
+   "why": "Distingue lo que reconoce la empresa de lo que dicen fuentes bancarias; útil para saber si te toca vigilar los cargos."
+  },
+  {
+   "id": "VMKci092Muc",
+   "t": "El nuevo modelo de OpenAI despierta dudas de seguridad: la NBC lo pone a prueba",
+   "ch": "NBC News",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "3:34",
+   "news": true,
+   "why": "En lugar de repetir los vídeos virales, periodistas comprueban si GPT-6.3 Astra puede reconstruir un documento triturado."
+  },
+  {
+   "id": "gXz1cwVJoxs",
+   "t": "EE. UU. quiere chips de IA que se puedan apagar si acaban en China",
+   "ch": "Snippets Ltd.",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "1:53",
+   "news": true,
+   "why": "La guerra de los chips da un paso más; incluye también la demanda contra Grok y los 100 millones de Anthropic para probar hipótesis de biología."
+  },
+  {
+   "id": "7xRlK4eKp-0",
+   "t": "Una IA se saca un título universitario y ChatGPT gana un juicio a una aseguradora",
+   "ch": "Matthew Esposito | AI",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "2:31",
+   "news": true,
+   "why": "El caso del alumno que dejó que la IA hiciera toda la carrera toca de lleno el problema de evaluar a distancia."
+  },
+  {
+   "id": "5H2LH9MvL_k",
+   "t": "El plan para eliminar el efectivo",
+   "ch": "Marc Vidal",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:34",
+   "news": false,
+   "why": "El nuevo short de Marc Vidal, publicado hoy; es opinión y combina bien con el vídeo en profundidad."
+  },
+  {
+   "id": "Dyl-SrqF5gM",
+   "t": "¿La IA puede hacer tu trabajo? Lo que este gráfico mide de verdad",
+   "ch": "Sabias Que Curiosidades",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "2:55",
+   "news": false,
+   "why": "Enseña a leer bien un estudio de Microsoft muy citado: mide el encaje de la IA con las tareas, no la probabilidad de despido."
+  },
+  {
+   "id": "AyglzM-_-Sg",
+   "t": "Para trabajar solos, las filas de toda la vida ganan a los grupos",
+   "ch": "Opositor AI",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "2:16",
+   "news": false,
+   "why": "Estudios concretos, con sus límites, para decidir cómo colocar las mesas: filas para la ficha, grupos para el equipo y círculo para el debate."
+  },
+  {
+   "id": "HpUkAdrErxU",
+   "t": "Veo, pienso, me pregunto: una rutina para que la clase piense",
+   "ch": "Manual para robots | Podcast",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:38",
+   "news": false,
+   "why": "Rutina de Project Zero (Harvard) que funciona con una foto o un cuadro histórico, ideal para el último día antes de vacaciones."
+  },
+  {
+   "id": "70J04Z18Fus",
+   "t": "El Argar: el «Juego de Tronos» que existió en España hace 3.700 años",
+   "ch": "Pasajeros del Tiempo",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "0:37",
+   "news": false,
+   "why": "Historia de tu tierra: La Almoloya, en Murcia, con su sala de gobierno y la tumba de la mujer de la diadema."
+  },
+  {
+   "id": "mWszQs_Zmgw",
+   "t": "¿Por qué la hora tiene 60 minutos y no 100?",
+   "ch": "Empty M",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:58",
+   "news": false,
+   "why": "De Babilonia a la hora decimal de la Revolución francesa: un hilo perfecto para unir dos temas de clase."
+  },
+  {
+   "id": "KkhJIj106Lo",
+   "t": "Los romanos levantaron un puente de 15 pisos para que el agua bajara dos centímetros y medio",
+   "ch": "Counterweight",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "1:35",
+   "news": false,
+   "why": "Cada pieza del acueducto se explica por el problema que resolvía; la animación sirve tal cual para clase."
+  }
+ ],
+ "deep": {
+  "id": "MfHvZXcnoo0",
+  "t": "Hackeo masivo en 6 países a la vez: ¿qué nos van a vender con este miedo?",
+  "ch": "Marc Vidal",
+  "lang": "ES",
+  "dur": "24:14",
+  "why": "La ola de ciberataques de diciembre ya ha tocado a Redsys, a Hacienda y a decenas de organismos de EE. UU. Marc Vidal va más allá del susto y se pregunta quién aprovecha ese miedo. Él mismo presenta la relación con el euro digital como una teoría: no hay pruebas de que nadie haya organizado los ataques.",
+  "points": [
+   "Qué ha pasado: Redsys y unas 500.000 tarjetas, la caída de Nuek, la agencia tributaria balear y unos 80 organismos públicos de EE. UU.",
+   "La amenaza es real, pero el miedo cambia cuánto control está dispuesta a aceptar una sociedad.",
+   "El euro digital: las dudas sobre la puntuación de riesgo de las operaciones y el límite al pago en efectivo, que pasaría de 2.500 a 1.000 euros.",
+   "El precedente de Canadá en 2022, cuando se congelaron cuentas con herramientas pensadas contra el fraude."
+  ]
+ },
+ "reads": [
+  {
+   "type": "Artículo",
+   "t": "Del hackeo de Redsys al euro digital, la arquitectura de la aceptación",
+   "a": "Marc Vidal, 16 dic 2026",
+   "lang": "ES",
+   "url": "https://www.marcvidal.net/blog/2026/12/16/del-hackeo-de-redsys-al-euro-digital-la-arquitectura-de-la-aceptacin",
+   "why": "La tesis del vídeo por escrito, con más matices sobre el euro digital."
+  },
+  {
+   "type": "Artículo",
+   "t": "España: Hacienda sufre un ciberataque que expuso identidades vinculadas a miles de números fiscales",
+   "a": "Euronews, 17 dic 2026",
+   "lang": "ES",
+   "url": "https://es.euronews.com/2026/12/17/agencia-fiscal-espana-sufre-ciberataque-expuso-identidades-vinculadas-miles-numeros-fiscal",
+   "why": "Qué datos se vieron y cuáles no, según la propia Agencia Tributaria."
+  },
+  {
+   "type": "Artículo",
+   "t": "El ritmo de los ciberataques se dispara en diciembre",
+   "a": "La Marea, 18 dic 2026",
+   "lang": "ES",
+   "url": "https://www.lamarea.com/2026/12/18/ciberataques-diciembre/",
+   "why": "Repasa los casos españoles del mes: Hacienda, Aena, la ONT, Seur y Redsys."
+  },
+  {
+   "type": "Artículo",
+   "t": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+   "a": "The Record, 16 dic 2026",
+   "lang": "EN",
+   "url": "https://therecord.media/nemesiis-autohunt",
+   "why": "La parte técnica, bien contada: el gusano que salta de servidor en servidor."
+  },
+  {
+   "type": "Libro",
+   "t": "La doctrina del shock",
+   "a": "Naomi Klein",
+   "lang": "ES / EN",
+   "why": "El clásico sobre cómo se aprovechan las crisis para aprobar lo que antes se rechazaba; léelo como tesis, no como consenso."
+  },
+  {
+   "type": "Libro",
+   "t": "Sandworm",
+   "a": "Andy Greenberg",
+   "lang": "EN",
+   "why": "Reportaje sobre los hackers rusos que apagaron la luz en Ucrania: la mejor entrada a la ciberguerra real."
+  }
+ ]
+}
