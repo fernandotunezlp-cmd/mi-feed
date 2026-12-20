@@ -1,274 +1,274 @@
 {
- "date": "2026-12-19",
- "items": [
-  {
-   "id": "6f2Xz0CyL64",
-   "t": "Sánchez envía 2.200 páginas a PP y Vox para el traspaso de poderes, pero sin los informes del CNI",
-   "ch": "Al Día en 1 Minuto",
-   "cat": "Actualidad",
-   "lang": "ES",
-   "dur": "0:53",
-   "news": true,
-   "why": "Novedad de ayer en el relevo de Gobierno: qué documentos se han entregado, cuáles no y por qué."
+  "date": "2026-12-20",
+  "items": [
+    {
+      "id": "8Mb6JLrrX7s",
+      "t": "Tres días clave: último Consejo de Ministros el lunes, pensiones el martes y nuevas Cortes el miércoles",
+      "ch": "Sin opinar",
+      "cat": "Actualidad",
+      "lang": "ES",
+      "dur": "1:41",
+      "news": true,
+      "why": "Novedad sobre lo de ayer: el Gobierno en funciones prepara para mañana un decreto con las medidas económicas pendientes. Te ordena la semana política."
+    },
+    {
+      "id": "fvk1QqFkcLs",
+      "t": "La IA dispara los ciberataques en España",
+      "ch": "RTVE Noticias",
+      "cat": "IA",
+      "lang": "ES",
+      "dur": "2:26",
+      "news": true,
+      "why": "Actualiza los ataques de esta semana: Renfe se suma a la lista, y los expertos lo atribuyen a la rapidez con que la IA encuentra fallos."
+    },
+    {
+      "id": "v1h2eQR5ZBE",
+      "t": "España debe más, pero la deuda pesa menos",
+      "ch": "Qué Cambió Hoy",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "0:32",
+      "news": true,
+      "why": "En medio minuto, por qué la deuda sube en euros y baja en porcentaje del PIB (98,9 % en octubre). Sirve tal cual para clase."
+    },
+    {
+      "id": "LRFtyQEDQ6Q",
+      "t": "El Banco de España rebaja la inflación de 2027, pero el paro no baja del 10 %",
+      "ch": "Noticias Planas",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "0:51",
+      "news": true,
+      "why": "Las previsiones del viernes en cifras: precios un 3,1 % más altos en 2027 y por qué el paro no cede aunque crezca el empleo."
+    },
+    {
+      "id": "y0EIG9IWy-8",
+      "t": "Puigdemont deja su escaño y Alemania estudia si pedir la ilegalización de AfD: el 18 de diciembre en dos minutos",
+      "ch": "Hoy en 2 minutos",
+      "cat": "Actualidad",
+      "lang": "ES",
+      "dur": "1:47",
+      "news": true,
+      "why": "Un repaso rápido al viernes, con dos noticias que aún no habían salido aquí: la renuncia de Puigdemont y el paso del Bundesrat."
+    },
+    {
+      "id": "ggmzX8NmkUM",
+      "t": "¿Quién da el visto bueno a la seguridad de los modelos de OpenAI?",
+      "ch": "BigGo Finance",
+      "cat": "IA",
+      "lang": "EN",
+      "dur": "0:54",
+      "news": true,
+      "why": "Dato nuevo en la demanda de los cuatro estados: tres investigadores despedidos declaran que los equipos de lanzamiento aprobaban su propia seguridad. Es su versión, no un hecho probado."
+    },
+    {
+      "id": "Y-ob6ovH1Ao",
+      "t": "Mercadona subirá los sueldos un 6,5 % más el IPC en 2027",
+      "ch": "Sin opinar",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "1:28",
+      "news": true,
+      "why": "Compara los nuevos sueldos con los convenios y recoge también el debate sobre precios y beneficios."
+    },
+    {
+      "id": "dhUJd96mckg",
+      "t": "Anthropic impedirá que su próximo modelo ayude a investigar cómo crear otras IA",
+      "ch": "Plausible Shorts",
+      "cat": "IA",
+      "lang": "EN",
+      "dur": "0:56",
+      "news": true,
+      "why": "Plantea una pregunta de fondo: quién decide qué se puede investigar con IA, si la propia empresa no se aplica ese límite."
+    },
+    {
+      "id": "DzkDhHSNapQ",
+      "t": "Los nuevos billetes de euro llevarán seis aves que se ven en España",
+      "ch": "RTVE Noticias",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "1:40",
+      "news": true,
+      "why": "Qué ave y qué institución europea irá en cada billete: un buen recurso para explicar la UE en clase."
+    },
+    {
+      "id": "P7pXCMdcwEg",
+      "t": "¿Por qué cae Micron en bolsa tras unos resultados récord?",
+      "ch": "OH-ee",
+      "cat": "Finanzas",
+      "lang": "EN",
+      "dur": "1:56",
+      "news": true,
+      "why": "Un caso claro de cómo la bolsa premia o castiga las expectativas, no solo los beneficios."
+    },
+    {
+      "id": "Lb1D_BLpT-Y",
+      "t": "El fin de conducir en Europa ha llegado",
+      "ch": "Marc Vidal",
+      "cat": "Actualidad",
+      "lang": "ES",
+      "dur": "1:44",
+      "news": false,
+      "why": "El nuevo short de Marc Vidal resume en menos de dos minutos la idea de su vídeo largo de ayer sobre el coche autónomo."
+    },
+    {
+      "id": "wNPyLT_m880",
+      "t": "Precio de la vivienda: cuánto ha subido en tu comunidad",
+      "ch": "Sonicia La Noticia",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "0:54",
+      "news": false,
+      "why": "Con datos del INE del tercer trimestre: Murcia sube un 14,5 %, por encima de la media española (11,9 %)."
+    },
+    {
+      "id": "qOYbQUsoo9Y",
+      "t": "Google enviará chips de IA al espacio",
+      "ch": "AINewsDaily",
+      "cat": "IA",
+      "lang": "EN",
+      "dur": "0:46",
+      "news": false,
+      "why": "Presenta el satélite de prueba con el que Google quiere comprobar si sus chips de IA funcionan en órbita."
+    },
+    {
+      "id": "JM5BKVwNY8A",
+      "t": "Uno de cada tres titulados en España trabaja en algo que no exige su título",
+      "ch": "Sin opinar",
+      "cat": "Educación",
+      "lang": "ES",
+      "dur": "1:22",
+      "news": false,
+      "why": "Datos de Eurostat para hablar de orientación con tus alumnos: un 34 % frente al 21 % de la UE, y qué ventajas sigue dando estudiar."
+    },
+    {
+      "id": "2Lxn8smBhTw",
+      "t": "Adaptar el examen no basta: hay que adaptar también el material",
+      "ch": "MariTeacher",
+      "cat": "Educación",
+      "lang": "ES",
+      "dur": "0:54",
+      "news": false,
+      "why": "Una profesora de PT lo concreta con un alumno con TDAH de 1.º de ESO: trocear y secuenciar el texto antes del examen."
+    },
+    {
+      "id": "FeNVQq5PAQM",
+      "t": "¿Funciona prohibir el móvil en los centros? Lo que dicen los estudios",
+      "ch": "SmartifyVX",
+      "cat": "Educación",
+      "lang": "EN",
+      "dur": "0:47",
+      "news": false,
+      "why": "Resume resultados modestos y desiguales en las notas, y mejoras en el ambiente del centro con el tiempo."
+    },
+    {
+      "id": "EcY_ZaBzVow",
+      "t": "Guiar la práctica del alumno: el quinto principio de Rosenshine",
+      "ch": "DistillED",
+      "cat": "Educación",
+      "lang": "EN",
+      "dur": "3:15",
+      "news": false,
+      "why": "Cinco maneras de acompañar la práctica antes del trabajo autónomo, con pizarras pequeñas y visualizador."
+    },
+    {
+      "id": "mBHmmnxr4mc",
+      "t": "El Camino Español: la ruta por tierra de los tercios",
+      "ch": "Hispania Explicada",
+      "cat": "Historia",
+      "lang": "ES",
+      "dur": "0:38",
+      "news": false,
+      "why": "Más de mil kilómetros de Milán a Flandes sobre el mapa, con fuentes citadas: encaja con la España de los Austrias."
+    },
+    {
+      "id": "V1lwYhRAZ80",
+      "t": "¿Por qué los castillos dejaron de tener torres cuadradas?",
+      "ch": "Age Of Ruin",
+      "cat": "Historia",
+      "lang": "EN",
+      "dur": "1:49",
+      "news": false,
+      "why": "Cada forma de asedio explica un cambio en la arquitectura: útil para enseñar causa y consecuencia en la Edad Media."
+    },
+    {
+      "id": "dmBIAn9xEow",
+      "t": "El Arco de Constantino está hecho con arte de otros emperadores",
+      "ch": "Hidden Anatomy",
+      "cat": "Historia",
+      "lang": "EN",
+      "dur": "1:13",
+      "news": false,
+      "why": "Relieves de Trajano, Adriano y Marco Aurelio reutilizados, y la duda de si fue ahorro o propaganda."
+    }
+  ],
+  "deep": {
+    "id": "Ux0ChJm_H34",
+    "t": "5 soluciones para que los jóvenes de hoy no vivan peor que sus padres (y por qué nadie las aplica)",
+    "ch": "Marc Vidal",
+    "lang": "ES",
+    "dur": "16:50",
+    "why": "Une varios temas de esta edición: la vivienda que sube, los titulados en puestos que no piden su título y los sueldos. En lugar de quedarse en el diagnóstico, repasa medidas que ya se aplican en otros países. Son tus alumnos dentro de unos años, así que da para un buen debate en clase.",
+    "points": [
+      "El punto de partida: la vivienda se ha encarecido mucho más que los ingresos y la primera casa cada vez más se hereda en lugar de comprarse.",
+      "Vivienda y ahorro: las cooperativas de ayuda mutua de Uruguay y las cuentas infantiles con aportación pública de Israel y Alemania.",
+      "Trabajo y formación: la rebaja del impuesto sobre la renta a los jóvenes en Portugal y la formación profesional suiza, con contrato y sueldo desde los 16 años.",
+      "Por qué casi nadie las aplica: dan fruto a largo plazo. Gales intenta corregirlo con un comisionado para las generaciones futuras."
+    ]
   },
-  {
-   "id": "bq9HCc2eZ_c",
-   "t": "El Nasdaq sube un 4 % de la mano de Nvidia: resumen financiero del 17 de diciembre",
-   "ch": "ROBZ MEDIA",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "2:45",
-   "news": true,
-   "why": "Después de semanas de dudas, el fuerte rebote de Wall Street y los datos que lo acompañan, con sus fuentes."
-  },
-  {
-   "id": "onhiNGObBHY",
-   "t": "Cuatro estados de EE. UU. demandan a las grandes empresas de IA para frenar los modelos de alto riesgo",
-   "ch": "¡Noticias Ahora",
-   "cat": "IA",
-   "lang": "ES",
-   "dur": "2:50",
-   "news": true,
-   "why": "Aclara lo importante: es una demanda recién presentada, no una prohibición en vigor."
-  },
-  {
-   "id": "SkkB33pcbnw",
-   "t": "Los profesores en huelga indefinida protestan ante la Asamblea de Madrid contra los presupuestos",
-   "ch": "elDiarioes",
-   "cat": "Educación",
-   "lang": "ES",
-   "dur": "1:16",
-   "news": true,
-   "why": "La huelga docente madrileña llega al debate de los presupuestos, un conflicto que te toca de cerca como profesor."
-  },
-  {
-   "id": "VfV1YZRKNA8",
-   "t": "Japón sube los tipos al 1,50 %, su nivel más alto desde 1995",
-   "ch": "Celestial Prime Global",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "0:54",
-   "news": true,
-   "why": "Decisión de ayer: tercera subida del año en un país que pasó décadas con el dinero casi gratis."
-  },
-  {
-   "id": "Rt10EezQiw0",
-   "t": "Pensiones 2027: qué se votaría el 22 de diciembre",
-   "ch": "España Hoy",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "0:30",
-   "news": true,
-   "why": "En medio minuto, la votación prevista para el martes sobre el decreto de pensiones."
-  },
-  {
-   "id": "WANG96xPnzw",
-   "t": "La economía de Irán cae un 10,8 % por la guerra y el desplome del petróleo",
-   "ch": "WION",
-   "cat": "Actualidad",
-   "lang": "EN",
-   "dur": "2:31",
-   "news": true,
-   "why": "Pone cifras al coste económico de la guerra, más allá de los titulares militares."
-  },
-  {
-   "id": "2q-lNOO9RZA",
-   "t": "Milei presume de crecimiento mientras Argentina entra en recesión técnica",
-   "ch": "Vozpópuli",
-   "cat": "Actualidad",
-   "lang": "ES",
-   "dur": "1:56",
-   "news": true,
-   "why": "Buen caso para contrastar el discurso político con el dato económico."
-  },
-  {
-   "id": "srewQhdFwho",
-   "t": "Google lanza Gemini Helium, un modelo de IA que promete abaratar la programación",
-   "ch": "CNBC Television",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "1:47",
-   "news": true,
-   "why": "La competencia entre los grandes modelos pasa ahora por el precio: un 20-30 % menos en algunas tareas, según Google."
-  },
-  {
-   "id": "Erso4HaagYg",
-   "t": "La «semilla 42»: los 500 estudios científicos señalados por usar datos generados",
-   "ch": "Narai Kana",
-   "cat": "IA",
-   "lang": "ES",
-   "dur": "1:56",
-   "news": true,
-   "why": "Muestra, con fuentes, cómo se detectan datos que no son reales y por qué importa revisar la ciencia publicada."
-  },
-  {
-   "id": "W-YagqP1nXc",
-   "t": "Un vídeo falso en minutos: lo que ha cambiado en tres años",
-   "ch": "Santiago Bilinkis",
-   "cat": "IA",
-   "lang": "ES",
-   "dur": "2:04",
-   "news": false,
-   "why": "Demostración práctica de lo fácil que es hoy crear un vídeo falso; útil para trabajar el espíritu crítico en clase."
-  },
-  {
-   "id": "fFnMQhl6-cs",
-   "t": "¿De quién es hoy Telepizza? De sus acreedores",
-   "ch": "Topo Infiltrado",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "0:43",
-   "news": false,
-   "why": "Explica con una marca conocida cómo la deuda puede acabar convertida en propiedad de la empresa."
-  },
-  {
-   "id": "ek8-Fkx06Ss",
-   "t": "¿Por qué a Nike le cuesta tanto vender?",
-   "ch": "India Global Review",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "1:22",
-   "news": false,
-   "why": "Una marca enorme tampoco basta: competencia y estrategia explicadas con un caso real."
-  },
-  {
-   "id": "TH46IAn8SoM",
-   "t": "La falta de profesores es un problema crónico en América Latina",
-   "ch": "DW Cómo te afecta",
-   "cat": "Educación",
-   "lang": "ES",
-   "dur": "1:30",
-   "news": false,
-   "why": "Amplía la mirada sobre la profesión docente más allá de España."
-  },
-  {
-   "id": "JwOan8u-TA4",
-   "t": "No suspendas a un alumno por lo que diga un detector de IA",
-   "ch": "Planning Period AI",
-   "cat": "Educación",
-   "lang": "EN",
-   "dur": "0:38",
-   "news": false,
-   "why": "Un estudio de Stanford de 2023 halló un 61 % de falsos positivos con autores no nativos; propone alternativas."
-  },
-  {
-   "id": "zvd-7wjM-Ec",
-   "t": "Si la IA hace los deberes, ¿quién aprende?",
-   "ch": "Innovamat",
-   "cat": "Educación",
-   "lang": "EN",
-   "dur": "0:26",
-   "news": false,
-   "why": "La profesora Diana Laurillard (UCL) lo resume bien: quien delega el pensar, delega el aprender."
-  },
-  {
-   "id": "OXq02twXD-0",
-   "t": "¿Por qué las trincheras de 1914 apenas se movieron en más de tres años?",
-   "ch": "The Untold History Official",
-   "cat": "Historia",
-   "lang": "EN",
-   "dur": "1:54",
-   "news": false,
-   "why": "Explica sobre el mapa el bloqueo del frente occidental; encaja con la Primera Guerra Mundial en 4.º de ESO."
-  },
-  {
-   "id": "K1DNvANOtBA",
-   "t": "Bernardo de Gálvez y Pensacola: la ayuda española a la independencia de EE. UU.",
-   "ch": "Historia & Sucesos",
-   "cat": "Historia",
-   "lang": "ES",
-   "dur": "2:39",
-   "news": false,
-   "why": "Un episodio poco contado en clase, narrado con fuentes de la época."
-  },
-  {
-   "id": "Jp_RC17KsKM",
-   "t": "El Tratado de Tordesillas: la raya que partió el mundo",
-   "ch": "Mente Brillante",
-   "cat": "Historia",
-   "lang": "ES",
-   "dur": "1:08",
-   "news": false,
-   "why": "Aclara que la raya definitiva la pactaron los reyes y no el Papa, y por qué en Brasil se habla portugués."
-  },
-  {
-   "id": "qpTW8nhaLjg",
-   "t": "¿Por qué en Hanói criaban ratas en 1902?",
-   "ch": "Econs Archive",
-   "cat": "Historia",
-   "lang": "EN",
-   "dur": "0:44",
-   "news": false,
-   "why": "Historia colonial y economía juntas: un ejemplo perfecto de incentivo que empeora el problema."
-  }
- ],
- "deep": {
-  "id": "5Ja9rjrygGw",
-  "t": "El fin del coche en propiedad: por qué vas a pagar hasta por no conducir",
-  "ch": "Marc Vidal",
-  "lang": "ES",
-  "dur": "21:10",
-  "why": "Los países de la UE acaban de respaldar la conducción asistida de Tesla, y Marc Vidal usa la noticia para mirar lo que viene después. Le interesa menos la tecnología que sus efectos en la vivienda, el trabajo y el bolsillo. Ojo: incluye un tramo patrocinado por Trade Republic.",
-  "points": [
-   "Qué ha votado Europa y por qué sigue siendo un asistente de nivel 2, no un coche autónomo.",
-   "La hora diaria de desplazamiento que describió Cesare Marchetti y quién quiere quedársela.",
-   "De los tranvías y las parcelas de Arturo Soria al suelo de hoy: cómo el transporte cambia el valor de la vivienda.",
-   "Del coche comprado a la suscripción mensual: fabricantes, seguros y datos de los trayectos."
+  "reads": [
+    {
+      "type": "Artículo",
+      "t": "La primera casa ya no se compra, cada vez más se hereda",
+      "a": "Marc Vidal, 16 de diciembre de 2026",
+      "lang": "ES",
+      "url": "https://www.marcvidal.net/blog/2026/12/16/la-primera-casa-ya-no-se-compra-cada-vez-ms-se-hereda",
+      "why": "El texto que acompaña al vídeo, con las fuentes de sus cifras."
+    },
+    {
+      "type": "Artículo",
+      "t": "El alquiler medio ya consume el 98,7% del salario juvenil en pisos individuales en España",
+      "a": "Lucia Blasco, Euronews, 22 de mayo de 2026",
+      "lang": "ES",
+      "url": "https://es.euronews.com/business/2026/05/22/el-alquiler-consume-el-987-del-salario-juvenil-en-pisos-individuales-y-mas-del-33-en-compa",
+      "why": "Los datos del Consejo de la Juventud: solo el 14,5 % de los jóvenes de 16 a 29 años se había emancipado en 2025."
+    },
+    {
+      "type": "Artículo",
+      "t": "Survey of Household Finances: is Spain not a country for the young? (part 2, two years later)",
+      "a": "CaixaBank Research, 16 de junio de 2026",
+      "lang": "EN",
+      "url": "https://www.caixabankresearch.com/en/economics-markets/labour-market-demographics/survey-household-finances-spain-not-country-young-part",
+      "why": "Aporta un matiz: la brecha de riqueza de los jóvenes sigue, pero se redujo algo entre 2022 y 2024."
+    },
+    {
+      "type": "Artículo",
+      "t": "Foundational challenges: The housing struggles of Europe's youth",
+      "a": "Eurofound, 17 de diciembre de 2025",
+      "lang": "EN",
+      "url": "https://www.eurofound.europa.eu/en/publications/all/youth-and-housing-europe-challenges-and-policy-responses",
+      "why": "Compara el acceso a la vivienda de los jóvenes en toda la UE, con España entre los casos más difíciles."
+    },
+    {
+      "type": "Libro",
+      "t": "Vivir peor que nuestros padres",
+      "a": "Azahara Palomeque, 2023",
+      "lang": "ES",
+      "why": "Un ensayo breve (96 páginas) sobre el mismo asunto, desde la experiencia de su generación."
+    },
+    {
+      "type": "Libro",
+      "t": "El muro invisible: las dificultades de ser joven en España",
+      "a": "Politikon, 2017",
+      "lang": "ES",
+      "why": "Explica con datos cómo el empleo, la educación y las pensiones reparten las cargas entre generaciones."
+    },
+    {
+      "type": "Libro",
+      "t": "The Good Ancestor (El buen antepasado)",
+      "a": "Roman Krznaric, 2020",
+      "lang": "ES / EN",
+      "why": "Sobre cómo decidir pensando en quienes aún no votan, la idea que hay detrás del comisionado de Gales."
+    }
   ]
- },
- "reads": [
-  {
-   "type": "Artículo",
-   "t": "Tesla obtiene el respaldo de la UE para llevar su conducción asistida a los 27 países",
-   "a": "Euronews, 15 de diciembre de 2026",
-   "lang": "ES",
-   "url": "https://es.euronews.com/2026/12/15/tesla-logra-luz-verde-para-su-conduccion-asistida-en-los-27-paises-de-la-ue",
-   "why": "La noticia de partida del vídeo."
-  },
-  {
-   "type": "Artículo",
-   "t": "Valdeluz, la ciudad del AVE que la burbuja dejó a medias",
-   "a": "Motorpasión",
-   "lang": "ES",
-   "url": "https://www.motorpasion.com/industria/sesena-guadalajara-otra-ciudad-que-burbuja-inmobiliaria-dejo-a-medio-construir-calles-enormes-rotondas-gigantes-estacion-ave",
-   "why": "Qué ocurre cuando se construye una ciudad confiando en un transporte; muy útil para Geografía."
-  },
-  {
-   "type": "Artículo",
-   "t": "Should emailing during your commute be counted as work?",
-   "a": "The Irish Times",
-   "lang": "EN",
-   "url": "https://www.irishtimes.com/life-and-style/people/should-emailing-during-your-commute-be-counted-as-work-1.3613756",
-   "why": "El debate sobre si el trayecto es tiempo de trabajo, anterior al coche autónomo."
-  },
-  {
-   "type": "Artículo",
-   "t": "Tesla will only offer subscriptions for Full Self-Driving (Supervised) going forward",
-   "a": "TechCrunch, 14 de enero de 2026",
-   "lang": "EN",
-   "url": "https://www.techcrunch.com/2026/01/14/tesla-will-only-offer-subscriptions-for-full-self-driving-supervised-going-forward/",
-   "why": "El paso de comprar a pagar cada mes, en un caso concreto."
-  },
-  {
-   "type": "Libro",
-   "t": "Driverless: Intelligent Cars and the Road Ahead",
-   "a": "Hod Lipson y Melba Kurman, 2016",
-   "lang": "EN",
-   "why": "Explica cómo funciona el coche sin conductor y qué puede cambiar en la sociedad."
-  },
-  {
-   "type": "Libro",
-   "t": "Autonomy: The Quest to Build the Driverless Car",
-   "a": "Lawrence D. Burns y Christopher Shulgan, 2018",
-   "lang": "EN",
-   "why": "La historia del coche autónomo contada por un antiguo directivo de General Motors."
-  },
-  {
-   "type": "Libro",
-   "t": "Muerte y vida de las grandes ciudades",
-   "a": "Jane Jacobs, 1961",
-   "lang": "ES / EN",
-   "why": "El clásico sobre lo que el coche y el urbanismo hacen a la vida de los barrios."
-  }
- ]
 }

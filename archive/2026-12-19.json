@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "id": "6f2Xz0CyL64",
+   "t": "Sánchez envía 2.200 páginas a PP y Vox para el traspaso de poderes, pero sin los informes del CNI",
+   "ch": "Al Día en 1 Minuto",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "0:53",
+   "news": true,
+   "why": "Novedad de ayer en el relevo de Gobierno: qué documentos se han entregado, cuáles no y por qué."
+  },
+  {
+   "id": "bq9HCc2eZ_c",
+   "t": "El Nasdaq sube un 4 % de la mano de Nvidia: resumen financiero del 17 de diciembre",
+   "ch": "ROBZ MEDIA",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "2:45",
+   "news": true,
+   "why": "Después de semanas de dudas, el fuerte rebote de Wall Street y los datos que lo acompañan, con sus fuentes."
+  },
+  {
+   "id": "onhiNGObBHY",
+   "t": "Cuatro estados de EE. UU. demandan a las grandes empresas de IA para frenar los modelos de alto riesgo",
+   "ch": "¡Noticias Ahora",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "2:50",
+   "news": true,
+   "why": "Aclara lo importante: es una demanda recién presentada, no una prohibición en vigor."
+  },
+  {
+   "id": "SkkB33pcbnw",
+   "t": "Los profesores en huelga indefinida protestan ante la Asamblea de Madrid contra los presupuestos",
+   "ch": "elDiarioes",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "1:16",
+   "news": true,
+   "why": "La huelga docente madrileña llega al debate de los presupuestos, un conflicto que te toca de cerca como profesor."
+  },
+  {
+   "id": "VfV1YZRKNA8",
+   "t": "Japón sube los tipos al 1,50 %, su nivel más alto desde 1995",
+   "ch": "Celestial Prime Global",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "0:54",
+   "news": true,
+   "why": "Decisión de ayer: tercera subida del año en un país que pasó décadas con el dinero casi gratis."
+  },
+  {
+   "id": "Rt10EezQiw0",
+   "t": "Pensiones 2027: qué se votaría el 22 de diciembre",
+   "ch": "España Hoy",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:30",
+   "news": true,
+   "why": "En medio minuto, la votación prevista para el martes sobre el decreto de pensiones."
+  },
+  {
+   "id": "WANG96xPnzw",
+   "t": "La economía de Irán cae un 10,8 % por la guerra y el desplome del petróleo",
+   "ch": "WION",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "2:31",
+   "news": true,
+   "why": "Pone cifras al coste económico de la guerra, más allá de los titulares militares."
+  },
+  {
+   "id": "2q-lNOO9RZA",
+   "t": "Milei presume de crecimiento mientras Argentina entra en recesión técnica",
+   "ch": "Vozpópuli",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "1:56",
+   "news": true,
+   "why": "Buen caso para contrastar el discurso político con el dato económico."
+  },
+  {
+   "id": "srewQhdFwho",
+   "t": "Google lanza Gemini Helium, un modelo de IA que promete abaratar la programación",
+   "ch": "CNBC Television",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "1:47",
+   "news": true,
+   "why": "La competencia entre los grandes modelos pasa ahora por el precio: un 20-30 % menos en algunas tareas, según Google."
+  },
+  {
+   "id": "Erso4HaagYg",
+   "t": "La «semilla 42»: los 500 estudios científicos señalados por usar datos generados",
+   "ch": "Narai Kana",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:56",
+   "news": true,
+   "why": "Muestra, con fuentes, cómo se detectan datos que no son reales y por qué importa revisar la ciencia publicada."
+  },
+  {
+   "id": "W-YagqP1nXc",
+   "t": "Un vídeo falso en minutos: lo que ha cambiado en tres años",
+   "ch": "Santiago Bilinkis",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "2:04",
+   "news": false,
+   "why": "Demostración práctica de lo fácil que es hoy crear un vídeo falso; útil para trabajar el espíritu crítico en clase."
+  },
+  {
+   "id": "fFnMQhl6-cs",
+   "t": "¿De quién es hoy Telepizza? De sus acreedores",
+   "ch": "Topo Infiltrado",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:43",
+   "news": false,
+   "why": "Explica con una marca conocida cómo la deuda puede acabar convertida en propiedad de la empresa."
+  },
+  {
+   "id": "ek8-Fkx06Ss",
+   "t": "¿Por qué a Nike le cuesta tanto vender?",
+   "ch": "India Global Review",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "1:22",
+   "news": false,
+   "why": "Una marca enorme tampoco basta: competencia y estrategia explicadas con un caso real."
+  },
+  {
+   "id": "TH46IAn8SoM",
+   "t": "La falta de profesores es un problema crónico en América Latina",
+   "ch": "DW Cómo te afecta",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "1:30",
+   "news": false,
+   "why": "Amplía la mirada sobre la profesión docente más allá de España."
+  },
+  {
+   "id": "JwOan8u-TA4",
+   "t": "No suspendas a un alumno por lo que diga un detector de IA",
+   "ch": "Planning Period AI",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "0:38",
+   "news": false,
+   "why": "Un estudio de Stanford de 2023 halló un 61 % de falsos positivos con autores no nativos; propone alternativas."
+  },
+  {
+   "id": "zvd-7wjM-Ec",
+   "t": "Si la IA hace los deberes, ¿quién aprende?",
+   "ch": "Innovamat",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "0:26",
+   "news": false,
+   "why": "La profesora Diana Laurillard (UCL) lo resume bien: quien delega el pensar, delega el aprender."
+  },
+  {
+   "id": "OXq02twXD-0",
+   "t": "¿Por qué las trincheras de 1914 apenas se movieron en más de tres años?",
+   "ch": "The Untold History Official",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "1:54",
+   "news": false,
+   "why": "Explica sobre el mapa el bloqueo del frente occidental; encaja con la Primera Guerra Mundial en 4.º de ESO."
+  },
+  {
+   "id": "K1DNvANOtBA",
+   "t": "Bernardo de Gálvez y Pensacola: la ayuda española a la independencia de EE. UU.",
+   "ch": "Historia & Sucesos",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:39",
+   "news": false,
+   "why": "Un episodio poco contado en clase, narrado con fuentes de la época."
+  },
+  {
+   "id": "Jp_RC17KsKM",
+   "t": "El Tratado de Tordesillas: la raya que partió el mundo",
+   "ch": "Mente Brillante",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "1:08",
+   "news": false,
+   "why": "Aclara que la raya definitiva la pactaron los reyes y no el Papa, y por qué en Brasil se habla portugués."
+  },
+  {
+   "id": "qpTW8nhaLjg",
+   "t": "¿Por qué en Hanói criaban ratas en 1902?",
+   "ch": "Econs Archive",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "0:44",
+   "news": false,
+   "why": "Historia colonial y economía juntas: un ejemplo perfecto de incentivo que empeora el problema."
+  }
+ ],
+ "deep": {
+  "id": "5Ja9rjrygGw",
+  "t": "El fin del coche en propiedad: por qué vas a pagar hasta por no conducir",
+  "ch": "Marc Vidal",
+  "lang": "ES",
+  "dur": "21:10",
+  "why": "Los países de la UE acaban de respaldar la conducción asistida de Tesla, y Marc Vidal usa la noticia para mirar lo que viene después. Le interesa menos la tecnología que sus efectos en la vivienda, el trabajo y el bolsillo. Ojo: incluye un tramo patrocinado por Trade Republic.",
+  "points": [
+   "Qué ha votado Europa y por qué sigue siendo un asistente de nivel 2, no un coche autónomo.",
+   "La hora diaria de desplazamiento que describió Cesare Marchetti y quién quiere quedársela.",
+   "De los tranvías y las parcelas de Arturo Soria al suelo de hoy: cómo el transporte cambia el valor de la vivienda.",
+   "Del coche comprado a la suscripción mensual: fabricantes, seguros y datos de los trayectos."
+  ]
+ },
+ "reads": [
+  {
+   "type": "Artículo",
+   "t": "Tesla obtiene el respaldo de la UE para llevar su conducción asistida a los 27 países",
+   "a": "Euronews, 15 de diciembre de 2026",
+   "lang": "ES",
+   "url": "https://es.euronews.com/2026/12/15/tesla-logra-luz-verde-para-su-conduccion-asistida-en-los-27-paises-de-la-ue",
+   "why": "La noticia de partida del vídeo."
+  },
+  {
+   "type": "Artículo",
+   "t": "Valdeluz, la ciudad del AVE que la burbuja dejó a medias",
+   "a": "Motorpasión",
+   "lang": "ES",
+   "url": "https://www.motorpasion.com/industria/sesena-guadalajara-otra-ciudad-que-burbuja-inmobiliaria-dejo-a-medio-construir-calles-enormes-rotondas-gigantes-estacion-ave",
+   "why": "Qué ocurre cuando se construye una ciudad confiando en un transporte; muy útil para Geografía."
+  },
+  {
+   "type": "Artículo",
+   "t": "Should emailing during your commute be counted as work?",
+   "a": "The Irish Times",
+   "lang": "EN",
+   "url": "https://www.irishtimes.com/life-and-style/people/should-emailing-during-your-commute-be-counted-as-work-1.3613756",
+   "why": "El debate sobre si el trayecto es tiempo de trabajo, anterior al coche autónomo."
+  },
+  {
+   "type": "Artículo",
+   "t": "Tesla will only offer subscriptions for Full Self-Driving (Supervised) going forward",
+   "a": "TechCrunch, 14 de enero de 2026",
+   "lang": "EN",
+   "url": "https://www.techcrunch.com/2026/01/14/tesla-will-only-offer-subscriptions-for-full-self-driving-supervised-going-forward/",
+   "why": "El paso de comprar a pagar cada mes, en un caso concreto."
+  },
+  {
+   "type": "Libro",
+   "t": "Driverless: Intelligent Cars and the Road Ahead",
+   "a": "Hod Lipson y Melba Kurman, 2016",
+   "lang": "EN",
+   "why": "Explica cómo funciona el coche sin conductor y qué puede cambiar en la sociedad."
+  },
+  {
+   "type": "Libro",
+   "t": "Autonomy: The Quest to Build the Driverless Car",
+   "a": "Lawrence D. Burns y Christopher Shulgan, 2018",
+   "lang": "EN",
+   "why": "La historia del coche autónomo contada por un antiguo directivo de General Motors."
+  },
+  {
+   "type": "Libro",
+   "t": "Muerte y vida de las grandes ciudades",
+   "a": "Jane Jacobs, 1961",
+   "lang": "ES / EN",
+   "why": "El clásico sobre lo que el coche y el urbanismo hacen a la vida de los barrios."
+  }
+ ]
+}
