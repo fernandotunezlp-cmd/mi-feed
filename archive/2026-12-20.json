@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "id": "8Mb6JLrrX7s",
+      "t": "Tres días clave: último Consejo de Ministros el lunes, pensiones el martes y nuevas Cortes el miércoles",
+      "ch": "Sin opinar",
+      "cat": "Actualidad",
+      "lang": "ES",
+      "dur": "1:41",
+      "news": true,
+      "why": "Novedad sobre lo de ayer: el Gobierno en funciones prepara para mañana un decreto con las medidas económicas pendientes. Te ordena la semana política."
+    },
+    {
+      "id": "fvk1QqFkcLs",
+      "t": "La IA dispara los ciberataques en España",
+      "ch": "RTVE Noticias",
+      "cat": "IA",
+      "lang": "ES",
+      "dur": "2:26",
+      "news": true,
+      "why": "Actualiza los ataques de esta semana: Renfe se suma a la lista, y los expertos lo atribuyen a la rapidez con que la IA encuentra fallos."
+    },
+    {
+      "id": "v1h2eQR5ZBE",
+      "t": "España debe más, pero la deuda pesa menos",
+      "ch": "Qué Cambió Hoy",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "0:32",
+      "news": true,
+      "why": "En medio minuto, por qué la deuda sube en euros y baja en porcentaje del PIB (98,9 % en octubre). Sirve tal cual para clase."
+    },
+    {
+      "id": "LRFtyQEDQ6Q",
+      "t": "El Banco de España rebaja la inflación de 2027, pero el paro no baja del 10 %",
+      "ch": "Noticias Planas",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "0:51",
+      "news": true,
+      "why": "Las previsiones del viernes en cifras: precios un 3,1 % más altos en 2027 y por qué el paro no cede aunque crezca el empleo."
+    },
+    {
+      "id": "y0EIG9IWy-8",
+      "t": "Puigdemont deja su escaño y Alemania estudia si pedir la ilegalización de AfD: el 18 de diciembre en dos minutos",
+      "ch": "Hoy en 2 minutos",
+      "cat": "Actualidad",
+      "lang": "ES",
+      "dur": "1:47",
+      "news": true,
+      "why": "Un repaso rápido al viernes, con dos noticias que aún no habían salido aquí: la renuncia de Puigdemont y el paso del Bundesrat."
+    },
+    {
+      "id": "ggmzX8NmkUM",
+      "t": "¿Quién da el visto bueno a la seguridad de los modelos de OpenAI?",
+      "ch": "BigGo Finance",
+      "cat": "IA",
+      "lang": "EN",
+      "dur": "0:54",
+      "news": true,
+      "why": "Dato nuevo en la demanda de los cuatro estados: tres investigadores despedidos declaran que los equipos de lanzamiento aprobaban su propia seguridad. Es su versión, no un hecho probado."
+    },
+    {
+      "id": "Y-ob6ovH1Ao",
+      "t": "Mercadona subirá los sueldos un 6,5 % más el IPC en 2027",
+      "ch": "Sin opinar",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "1:28",
+      "news": true,
+      "why": "Compara los nuevos sueldos con los convenios y recoge también el debate sobre precios y beneficios."
+    },
+    {
+      "id": "dhUJd96mckg",
+      "t": "Anthropic impedirá que su próximo modelo ayude a investigar cómo crear otras IA",
+      "ch": "Plausible Shorts",
+      "cat": "IA",
+      "lang": "EN",
+      "dur": "0:56",
+      "news": true,
+      "why": "Plantea una pregunta de fondo: quién decide qué se puede investigar con IA, si la propia empresa no se aplica ese límite."
+    },
+    {
+      "id": "DzkDhHSNapQ",
+      "t": "Los nuevos billetes de euro llevarán seis aves que se ven en España",
+      "ch": "RTVE Noticias",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "1:40",
+      "news": true,
+      "why": "Qué ave y qué institución europea irá en cada billete: un buen recurso para explicar la UE en clase."
+    },
+    {
+      "id": "P7pXCMdcwEg",
+      "t": "¿Por qué cae Micron en bolsa tras unos resultados récord?",
+      "ch": "OH-ee",
+      "cat": "Finanzas",
+      "lang": "EN",
+      "dur": "1:56",
+      "news": true,
+      "why": "Un caso claro de cómo la bolsa premia o castiga las expectativas, no solo los beneficios."
+    },
+    {
+      "id": "Lb1D_BLpT-Y",
+      "t": "El fin de conducir en Europa ha llegado",
+      "ch": "Marc Vidal",
+      "cat": "Actualidad",
+      "lang": "ES",
+      "dur": "1:44",
+      "news": false,
+      "why": "El nuevo short de Marc Vidal resume en menos de dos minutos la idea de su vídeo largo de ayer sobre el coche autónomo."
+    },
+    {
+      "id": "wNPyLT_m880",
+      "t": "Precio de la vivienda: cuánto ha subido en tu comunidad",
+      "ch": "Sonicia La Noticia",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "0:54",
+      "news": false,
+      "why": "Con datos del INE del tercer trimestre: Murcia sube un 14,5 %, por encima de la media española (11,9 %)."
+    },
+    {
+      "id": "qOYbQUsoo9Y",
+      "t": "Google enviará chips de IA al espacio",
+      "ch": "AINewsDaily",
+      "cat": "IA",
+      "lang": "EN",
+      "dur": "0:46",
+      "news": false,
+      "why": "Presenta el satélite de prueba con el que Google quiere comprobar si sus chips de IA funcionan en órbita."
+    },
+    {
+      "id": "JM5BKVwNY8A",
+      "t": "Uno de cada tres titulados en España trabaja en algo que no exige su título",
+      "ch": "Sin opinar",
+      "cat": "Educación",
+      "lang": "ES",
+      "dur": "1:22",
+      "news": false,
+      "why": "Datos de Eurostat para hablar de orientación con tus alumnos: un 34 % frente al 21 % de la UE, y qué ventajas sigue dando estudiar."
+    },
+    {
+      "id": "2Lxn8smBhTw",
+      "t": "Adaptar el examen no basta: hay que adaptar también el material",
+      "ch": "MariTeacher",
+      "cat": "Educación",
+      "lang": "ES",
+      "dur": "0:54",
+      "news": false,
+      "why": "Una profesora de PT lo concreta con un alumno con TDAH de 1.º de ESO: trocear y secuenciar el texto antes del examen."
+    },
+    {
+      "id": "FeNVQq5PAQM",
+      "t": "¿Funciona prohibir el móvil en los centros? Lo que dicen los estudios",
+      "ch": "SmartifyVX",
+      "cat": "Educación",
+      "lang": "EN",
+      "dur": "0:47",
+      "news": false,
+      "why": "Resume resultados modestos y desiguales en las notas, y mejoras en el ambiente del centro con el tiempo."
+    },
+    {
+      "id": "EcY_ZaBzVow",
+      "t": "Guiar la práctica del alumno: el quinto principio de Rosenshine",
+      "ch": "DistillED",
+      "cat": "Educación",
+      "lang": "EN",
+      "dur": "3:15",
+      "news": false,
+      "why": "Cinco maneras de acompañar la práctica antes del trabajo autónomo, con pizarras pequeñas y visualizador."
+    },
+    {
+      "id": "mBHmmnxr4mc",
+      "t": "El Camino Español: la ruta por tierra de los tercios",
+      "ch": "Hispania Explicada",
+      "cat": "Historia",
+      "lang": "ES",
+      "dur": "0:38",
+      "news": false,
+      "why": "Más de mil kilómetros de Milán a Flandes sobre el mapa, con fuentes citadas: encaja con la España de los Austrias."
+    },
+    {
+      "id": "V1lwYhRAZ80",
+      "t": "¿Por qué los castillos dejaron de tener torres cuadradas?",
+      "ch": "Age Of Ruin",
+      "cat": "Historia",
+      "lang": "EN",
+      "dur": "1:49",
+      "news": false,
+      "why": "Cada forma de asedio explica un cambio en la arquitectura: útil para enseñar causa y consecuencia en la Edad Media."
+    },
+    {
+      "id": "dmBIAn9xEow",
+      "t": "El Arco de Constantino está hecho con arte de otros emperadores",
+      "ch": "Hidden Anatomy",
+      "cat": "Historia",
+      "lang": "EN",
+      "dur": "1:13",
+      "news": false,
+      "why": "Relieves de Trajano, Adriano y Marco Aurelio reutilizados, y la duda de si fue ahorro o propaganda."
+    }
+  ],
+  "deep": {
+    "id": "Ux0ChJm_H34",
+    "t": "5 soluciones para que los jóvenes de hoy no vivan peor que sus padres (y por qué nadie las aplica)",
+    "ch": "Marc Vidal",
+    "lang": "ES",
+    "dur": "16:50",
+    "why": "Une varios temas de esta edición: la vivienda que sube, los titulados en puestos que no piden su título y los sueldos. En lugar de quedarse en el diagnóstico, repasa medidas que ya se aplican en otros países. Son tus alumnos dentro de unos años, así que da para un buen debate en clase.",
+    "points": [
+      "El punto de partida: la vivienda se ha encarecido mucho más que los ingresos y la primera casa cada vez más se hereda en lugar de comprarse.",
+      "Vivienda y ahorro: las cooperativas de ayuda mutua de Uruguay y las cuentas infantiles con aportación pública de Israel y Alemania.",
+      "Trabajo y formación: la rebaja del impuesto sobre la renta a los jóvenes en Portugal y la formación profesional suiza, con contrato y sueldo desde los 16 años.",
+      "Por qué casi nadie las aplica: dan fruto a largo plazo. Gales intenta corregirlo con un comisionado para las generaciones futuras."
+    ]
+  },
+  "reads": [
+    {
+      "type": "Artículo",
+      "t": "La primera casa ya no se compra, cada vez más se hereda",
+      "a": "Marc Vidal, 16 de diciembre de 2026",
+      "lang": "ES",
+      "url": "https://www.marcvidal.net/blog/2026/12/16/la-primera-casa-ya-no-se-compra-cada-vez-ms-se-hereda",
+      "why": "El texto que acompaña al vídeo, con las fuentes de sus cifras."
+    },
+    {
+      "type": "Artículo",
+      "t": "El alquiler medio ya consume el 98,7% del salario juvenil en pisos individuales en España",
+      "a": "Lucia Blasco, Euronews, 22 de mayo de 2026",
+      "lang": "ES",
+      "url": "https://es.euronews.com/business/2026/05/22/el-alquiler-consume-el-987-del-salario-juvenil-en-pisos-individuales-y-mas-del-33-en-compa",
+      "why": "Los datos del Consejo de la Juventud: solo el 14,5 % de los jóvenes de 16 a 29 años se había emancipado en 2025."
+    },
+    {
+      "type": "Artículo",
+      "t": "Survey of Household Finances: is Spain not a country for the young? (part 2, two years later)",
+      "a": "CaixaBank Research, 16 de junio de 2026",
+      "lang": "EN",
+      "url": "https://www.caixabankresearch.com/en/economics-markets/labour-market-demographics/survey-household-finances-spain-not-country-young-part",
+      "why": "Aporta un matiz: la brecha de riqueza de los jóvenes sigue, pero se redujo algo entre 2022 y 2024."
+    },
+    {
+      "type": "Artículo",
+      "t": "Foundational challenges: The housing struggles of Europe's youth",
+      "a": "Eurofound, 17 de diciembre de 2025",
+      "lang": "EN",
+      "url": "https://www.eurofound.europa.eu/en/publications/all/youth-and-housing-europe-challenges-and-policy-responses",
+      "why": "Compara el acceso a la vivienda de los jóvenes en toda la UE, con España entre los casos más difíciles."
+    },
+    {
+      "type": "Libro",
+      "t": "Vivir peor que nuestros padres",
+      "a": "Azahara Palomeque, 2023",
+      "lang": "ES",
+      "why": "Un ensayo breve (96 páginas) sobre el mismo asunto, desde la experiencia de su generación."
+    },
+    {
+      "type": "Libro",
+      "t": "El muro invisible: las dificultades de ser joven en España",
+      "a": "Politikon, 2017",
+      "lang": "ES",
+      "why": "Explica con datos cómo el empleo, la educación y las pensiones reparten las cargas entre generaciones."
+    },
+    {
+      "type": "Libro",
+      "t": "The Good Ancestor (El buen antepasado)",
+      "a": "Roman Krznaric, 2020",
+      "lang": "ES / EN",
+      "why": "Sobre cómo decidir pensando en quienes aún no votan, la idea que hay detrás del comisionado de Gales."
+    }
+  ]
+}
