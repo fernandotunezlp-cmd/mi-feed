@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "id": "dmj0YyvKURQ",
+      "t": "Último Consejo de Ministros de Sánchez: 80.000 empresas y el indulto al ex fiscal general, en juego",
+      "ch": "El Mundo Clasificado",
+      "cat": "Actualidad",
+      "lang": "ES",
+      "dur": "1:32",
+      "news": true,
+      "why": "Novedad de hoy: se vota la prórroga que evita disolver a empresas con pérdidas de la covid. El vídeo es de ayer; la prensa de esta mañana ya da por hecho el indulto."
+    },
+    {
+      "id": "oxsgZY4r7ec",
+      "t": "Trump, Xi y Putin, juntos por primera vez: qué acordaron y qué dejaron fuera",
+      "ch": "India Today Global",
+      "cat": "Actualidad",
+      "lang": "EN",
+      "dur": "2:51",
+      "news": true,
+      "why": "La primera cumbre a tres, con una declaración de cuatro puntos y desacuerdos sobre Taiwán e Irán. Útil para explicar el reparto de poder actual."
+    },
+    {
+      "id": "07qaT9Bqn24",
+      "t": "¿Por qué Ucrania ataca una y otra vez el puente de Crimea?",
+      "ch": "Geolyth",
+      "cat": "Actualidad",
+      "lang": "EN",
+      "dur": "1:41",
+      "news": true,
+      "why": "Explica el valor militar del puente tras el último ataque, y añade la amenaza de Trump de retirar tropas de Corea del Sur."
+    },
+    {
+      "id": "Hh144VZ4G5Q",
+      "t": "El BCE sube los tipos al 2,75 %: cuánto puede encarecer una hipoteca variable",
+      "ch": "Deep Focus Dev",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "0:58",
+      "news": true,
+      "why": "La subida entra en vigor el miércoles 23. Aquí el dato nuevo es el efecto en la cuota: un ejemplo de unos 86 € más al mes."
+    },
+    {
+      "id": "WPm4IyEG7NA",
+      "t": "La huelga de profesores de Madrid llega a 68 días: los motivos, contados por un docente",
+      "ch": "EL PAÍS",
+      "cat": "Educación",
+      "lang": "ES",
+      "dur": "1:27",
+      "news": true,
+      "why": "Novedad: ya es la más larga del sector en la región. Repasa lo que piden sobre horas lectivas, ratios, sueldo y burocracia."
+    },
+    {
+      "id": "t6o9lQywbUM",
+      "t": "La ONU puede empezar 2027 sin secretario general",
+      "ch": "The True Archive",
+      "cat": "Actualidad",
+      "lang": "EN",
+      "dur": "0:53",
+      "news": true,
+      "why": "El mandato de Guterres acaba el 31 de diciembre y van 11 votaciones sin acuerdo. Un buen ejemplo de cómo funciona el veto."
+    },
+    {
+      "id": "BerwG18SEdI",
+      "t": "Renfe confirma una fuga de datos: qué aconseja a los usuarios",
+      "ch": "España al Día",
+      "cat": "Actualidad",
+      "lang": "ES",
+      "dur": "0:31",
+      "news": true,
+      "why": "Un nuevo caso en la ola de ciberataques, con algo práctico: cambia la contraseña de Renfe y la de cualquier sitio donde la repitas."
+    },
+    {
+      "id": "vkh4TPu-s5Q",
+      "t": "En 2027, el Estado seguirá con los presupuestos de 2023",
+      "ch": "Economía Incómoda",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "1:09",
+      "news": true,
+      "why": "Aclara en un minuto qué es prorrogar un presupuesto y por qué el Estado acaba gastando más de lo que pone en el papel."
+    },
+    {
+      "id": "boeyAyIcjEY",
+      "t": "OpenAI dice haber resuelto otro problema matemático del millón de dólares",
+      "ch": "Connor Davis | AI News",
+      "cat": "IA",
+      "lang": "EN",
+      "dur": "2:13",
+      "news": true,
+      "why": "Sobre la conjetura de Birch y Swinnerton-Dyer, abierta unos 60 años. Ojo: aún no la han revisado otros expertos y otras fuentes hablan solo de una parte."
+    },
+    {
+      "id": "2Rpe8ZdyOGA",
+      "t": "Una empresa rusa usó ChatGPT y Claude para reclutar soldados con ofertas de empleo falsas",
+      "ch": "NibbleFeed",
+      "cat": "IA",
+      "lang": "EN",
+      "dur": "1:41",
+      "news": true,
+      "why": "Un caso real de engaño con IA en unos 20 países, y con poco éxito. Sirve para hablar en clase de ofertas demasiado buenas."
+    },
+    {
+      "id": "zG74O82mWcQ",
+      "t": "Por qué Neel Nanda deja Google DeepMind: la IA avanza más rápido de lo que se entiende",
+      "ch": "YNOT💿Crypto Rap",
+      "cat": "IA",
+      "lang": "EN",
+      "dur": "1:26",
+      "news": true,
+      "why": "La salida de un investigador que estudiaba cómo «piensan» los modelos. Plantea si una IA se porta igual cuando sabe que la evalúan."
+    },
+    {
+      "id": "vWyR_Kp149M",
+      "t": "La nueva voz de ChatGPT también ve: qué hace y quién controla la cámara",
+      "ch": "The AI Homeroom",
+      "cat": "IA",
+      "lang": "EN",
+      "dur": "1:09",
+      "news": true,
+      "why": "Explica con sencillez GPT-Live-1.2, presentado el viernes, y se detiene en la privacidad, que es lo que te preguntarán los alumnos."
+    },
+    {
+      "id": "XzNPy626M_8",
+      "t": "Aportar 1.500 € al plan de pensiones te devuelve 450, pero no es gratis",
+      "ch": "Euros con lupa",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "0:59",
+      "news": false,
+      "why": "Quedan diez días para decidirlo este año. Recuerda que es aplazar impuestos y que el dinero queda bloqueado."
+    },
+    {
+      "id": "7le4ditEVGU",
+      "t": "¿Tienes un fondo indexado? Cuánta Nvidia llevas y cómo mirarlo",
+      "ch": "Update01 · Curiosidades e IA",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "2:58",
+      "news": false,
+      "why": "Enseña a ver cuánto pesa una sola empresa en un fondo que parece muy repartido. Cita sus fuentes y no recomienda comprar ni vender."
+    },
+    {
+      "id": "RtX70cFdIkg",
+      "t": "La fiebre del ferrocarril de 1846 y la IA: el tren llegó, el dinero de los ahorradores no",
+      "ch": "Boost Diario",
+      "cat": "Finanzas",
+      "lang": "ES",
+      "dur": "2:10",
+      "news": false,
+      "why": "Une inversión e Historia: la burbuja ferroviaria británica como comparación para el gasto actual en IA."
+    },
+    {
+      "id": "pBaP1JXs5IQ",
+      "t": "Primero el comentario, después la nota: qué pasa si corriges sin calificación",
+      "ch": "Virtualis | Tecnologia para Educacion",
+      "cat": "Educación",
+      "lang": "ES",
+      "dur": "0:50",
+      "news": false,
+      "why": "Resume un estudio de Butler (1988): quienes solo recibieron comentarios rindieron más. Para probar en tu próxima corrección."
+    },
+    {
+      "id": "LevY0BAtq0U",
+      "t": "¿Prohibir la IA, ignorarla o enseñar a usarla? Lo que dice un estudio con casi mil alumnos",
+      "ch": "Profe E. García | Educación",
+      "cat": "Educación",
+      "lang": "ES",
+      "dur": "0:52",
+      "news": false,
+      "why": "Con IA sin reglas practicaron mejor, pero hicieron peor el examen; con una que solo daba pistas no hubo ese daño."
+    },
+    {
+      "id": "md5PJcKOkdk",
+      "t": "Cómo las matemáticas contaron los tanques alemanes sin verlos",
+      "ch": "The Living Blackboard",
+      "cat": "Historia",
+      "lang": "EN",
+      "dur": "3:29",
+      "news": false,
+      "why": "Con los números de serie, dos economistas acertaron donde fallaron los espías: unos 327 tanques frente a 342 reales. Perfecto para 4.º de ESO."
+    },
+    {
+      "id": "3mbHk8kiKio",
+      "t": "La máscara de pájaro no es de la peste negra",
+      "ch": "Mañana Cambia Todo",
+      "cat": "Historia",
+      "lang": "ES",
+      "dur": "0:56",
+      "news": false,
+      "why": "Desmonta un mito que sale en muchos materiales: la máscara es del siglo XVII, casi 300 años posterior."
+    },
+    {
+      "id": "MtvosKvQuE4",
+      "t": "El pastelero de Madrigal que quiso ser rey de Portugal",
+      "ch": "Reino de Polvo",
+      "cat": "Historia",
+      "lang": "ES",
+      "dur": "1:38",
+      "news": false,
+      "why": "La historia de Gabriel de Espinosa en tiempos de Felipe II. Cita fuentes y dice qué no se sabe."
+    }
+  ],
+  "deep": {
+    "id": "LV3IkSuT9hM",
+    "t": "El fin de la escuela francesa y el peligro real de la deuda (España va detrás)",
+    "ch": "Marc Vidal",
+    "lang": "ES",
+    "dur": "22:29",
+    "why": "Lo publicó anoche y toca de lleno tu trabajo: qué le pasa a la escuela cuando un país paga cada vez más por su deuda. Enlaza con la huelga de Madrid y con los presupuestos prorrogados de esta edición. Los puntos salen del título y de las lecturas, no de un resumen del vídeo.",
+    "points": [
+      "La tesis que anuncia el título: la crisis de la escuela francesa y la deuda pública van unidas, y España sigue el mismo camino.",
+      "Contexto en Francia: el plan inicial para 2027 suprimía 1.588 puestos docentes por la caída de alumnos; tras las protestas, el Gobierno anunció 500 plazas más.",
+      "Contexto de la deuda: el bono francés a diez años llegó al 4,96 % el 1 de octubre, su nivel más alto desde 2002.",
+      "Para comparar con España: se pagan más de 42.000 millones al año en intereses, y bajar las ratios costaría unos 2.818 millones netos al año."
+    ]
+  },
+  "reads": [
+    {
+      "type": "Artículo",
+      "t": "Who pays for the schools in France anyways?",
+      "a": "Sarah Latrille, A Cup of Paris, 27 de octubre de 2026",
+      "lang": "EN",
+      "url": "https://abuckeyeinparis.substack.com/p/who-pays-for-the-schools-in-france",
+      "why": "Explica con datos oficiales quién financia la escuela francesa y qué se anunció tras las protestas."
+    },
+    {
+      "type": "Artículo",
+      "t": "France Now Pays Its Bondholders More Than Its Schools. Blame the Euro.",
+      "a": "Liam Farrelly, Farrelly & the Machine, 8 de noviembre de 2026",
+      "lang": "EN",
+      "url": "https://farrelly.substack.com/p/france-now-pays-its-bondholders-more",
+      "why": "Columna de opinión que compara los intereses de la deuda con el gasto en escuelas; léela como opinión."
+    },
+    {
+      "type": "Artículo",
+      "t": "La deuda pública europea al límite: Francia y España disparan la prima de riesgo y tensan los bonos",
+      "a": "Álvaro Villalobos Mora, Merca2, 8 de octubre de 2026",
+      "lang": "ES",
+      "url": "https://www.merca2.es/2026/10/08/deuda-publica-europea-prima-riesgo-bonos-2469764/",
+      "why": "Resume un vídeo anterior de Marc Vidal con las cifras de deuda de los dos países."
+    },
+    {
+      "type": "Artículo",
+      "t": "El coste de bajar el número de alumnos por aula según la nueva ley de ratios: 28.184 millones en 10 años",
+      "a": "EFE y Telecinco, 26 de mayo de 2026",
+      "lang": "ES",
+      "url": "https://www.telecinco.es/noticias/educacion/20260526/bajar-numero-alumnos-aulas-ley-ratios-escolares-coste-millones-euros_18_019263941.html",
+      "why": "Pone número a una petición de tu gremio: abrir un aula nueva en la ESO cuesta unos 280.000 euros."
+    },
+    {
+      "type": "Artículo",
+      "t": "Las escuelas se están quedando sin niños: una oportunidad para transformar el sistema educativo",
+      "a": "Lucas Gortazar y Jorge Galindo, EsadeEcPol, septiembre de 2023",
+      "lang": "ES",
+      "url": "https://www.esade.edu/ecpol/wp-content/uploads/2023/09/AAFF_ESP_EsadeEcPol_Insight47_Escuelas-sin-nin%CC%83os_v2-5.pdf",
+      "why": "La otra mitad del problema: la ESO perderá un 25 % de alumnado potencial hasta 2037 desde su máximo."
+    },
+    {
+      "type": "Libro",
+      "t": "La escuela no es un parque de atracciones",
+      "a": "Gregorio Luri, 2020",
+      "lang": "ES",
+      "why": "Una defensa del conocimiento en la escuela, para pensar qué conviene proteger cuando falta dinero."
+    },
+    {
+      "type": "Libro",
+      "t": "This Time Is Different (Esta vez es distinto)",
+      "a": "Carmen Reinhart y Kenneth Rogoff, 2009",
+      "lang": "ES / EN",
+      "why": "Ocho siglos de crisis de deuda, muy útil para un profesor de Historia."
+    }
+  ]
+}
