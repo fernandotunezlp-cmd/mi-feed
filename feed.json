@@ -1,29 +1,274 @@
-{"date":"2026-12-23","items":[
-{"id":"yaILbhzy0ig","t":"OpenAI pausa un modelo experimental de IA","ch":"Bloomberg Television","cat":"IA","lang":"EN","dur":"2:06","news":true,"why":"La noticia de IA del fin de semana contada con datos: por qué OpenAI paró su modelo EIM1 cuando sus agentes empezaron a perseguir objetivos propios."},
-{"id":"aAosJv5BLyk","t":"Las acciones de Anthropic caen con fuerza en su estreno en el Nasdaq 100","ch":"Bloomberg Television","cat":"Finanzas","lang":"EN","dur":"1:53","news":true,"why":"Qué significa que una empresa de IA entre en el índice que replican muchos fondos y por qué el primer día fue a la baja."},
-{"id":"3U-6LjY3x58","t":"El Gobierno prorroga en enero los descuentos a los carburantes y el bono social","ch":"Europa Press","cat":"Actualidad","lang":"ES","dur":"1:23","news":true,"why":"Lo que cambia en tu bolsillo a partir del 1 de enero con la gasolina y la luz, en poco más de un minuto."},
-{"id":"uQKLJoHEm5s","t":"El próximo Gobierno hereda un «agujero» de 20.000 millones","ch":"Noticias Explicadas","cat":"Finanzas","lang":"ES","dur":"1:06","news":true,"why":"Dato nuevo sobre las cuentas públicas: qué es la regla de gasto y por qué Bruselas podría abrir un expediente a España en 2027."},
-{"id":"KkuQMdVB0U4","t":"Bruselas da oxígeno a las fábricas españolas de coches","ch":"elEconomista","cat":"Actualidad","lang":"ES","dur":"1:47","news":true,"why":"Cómo afecta el cambio de normas europeas a una industria clave para el empleo en España."},
-{"id":"k4ZHTUmgn7c","t":"Aviso sobre algunos juguetes con inteligencia artificial","ch":"ABC News","cat":"IA","lang":"EN","dur":"0:48","news":true,"why":"Justo antes de Reyes: qué riesgos de privacidad y contenido tienen los juguetes que conversan con los niños."},
-{"id":"ZHuuAHR__WY","t":"La bolsa sube, pero los bonos encienden una alarma en el 5 %","ch":"Inspired Money","cat":"Finanzas","lang":"EN","dur":"1:20","news":false,"why":"Explica por qué conviene mirar el rendimiento de los bonos y no solo los índices bursátiles."},
-{"id":"5mGE7tPCDN4","t":"Por qué tan pocos españoles invierten en bolsa","ch":"Carlos Galán","cat":"Finanzas","lang":"ES","dur":"1:05","news":false,"why":"Una reflexión breve sobre la cultura financiera española, útil para tus propias decisiones y para el aula."},
-{"id":"4xjTPm5Y7Bc","t":"Cinco cadenas españolas, entre las diez más productivas del comercio mundial","ch":"elEconomista","cat":"Finanzas","lang":"ES","dur":"1:23","news":false,"why":"Un dato positivo de la economía española poco comentado: qué hacen bien estas empresas."},
-{"id":"OcrPi8JyXN0","t":"El invento de 1900 que explica la crisis actual de la IA","ch":"Marc Vidal","cat":"IA","lang":"ES","dur":"1:40","news":false,"why":"El último short de Marc Vidal: un precedente histórico distinto para entender la fase en la que está la IA."},
-{"id":"ZFrJgifLUlU","t":"El arte de sacar a relucir las fortalezas de los alumnos","ch":"Edutopia","cat":"Educación","lang":"EN","dur":"2:36","news":false,"why":"Estrategias concretas de aula para partir de lo que cada alumno hace bien, aplicables en ESO."},
-{"id":"a5mq96D8b3c","t":"Seminario socrático: cómo hacer visible la discusión en clase","ch":"Authentic Educators","cat":"Educación","lang":"EN","dur":"0:57","news":false,"why":"Una técnica sencilla para registrar quién habla y cómo en un debate, muy útil en Geografía e Historia."},
-{"id":"dnf_9G6NQlw","t":"¿Por qué es importante la educación financiera en España?","ch":"Dime Con Quién Hablas","cat":"Educación","lang":"ES","dur":"0:59","news":false,"why":"Argumentos para llevar la educación financiera al aula, un tema que conecta con Economía y Ciudadanía."},
-{"id":"C7Z-4lSgOYI","t":"¿Por qué Hitler nunca invadió Turquía si la tenía al lado?","ch":"Pasó En La Historia","cat":"Historia","lang":"ES","dur":"2:11","news":false,"why":"La neutralidad turca y el comercio del cromo en la Segunda Guerra Mundial, con fechas y fuentes citadas."},
-{"id":"nJXe5_5SSs0","t":"Así era el mapa de América en 1835","ch":"Zona Global","cat":"Historia","lang":"ES","dur":"1:24","news":false,"why":"Alaska rusa, un México con Texas y California y una Bolivia con mar: un mapa perfecto para clase de Geografía."},
-{"id":"eY2W2jdHSmE","t":"¿Por qué Churchill y Roosevelt dejaron que Stalin se quedara con Polonia?","ch":"History, But Why?","cat":"Historia","lang":"EN","dur":"2:14","news":false,"why":"Explica la lógica de Yalta y el reparto de Europa de posguerra en dos minutos."},
-{"id":"pQMYYDgv3U8","t":"Cómo una cuerda se convirtió en el aterrizaje en un portaaviones","ch":"Itera Explains","cat":"Historia","lang":"EN","dur":"2:20","news":false,"why":"Historia de la tecnología paso a paso, de 1911 a hoy, con fuentes del Smithsonian: cada mejora nace de un fallo."}
-],
-"deep":{"id":"He53pGKU_zQ","t":"Por qué dimite el experto en IA de Google: el peligro del que casi nadie habla","ch":"Marc Vidal","lang":"ES","dur":"18:00","why":"La noticia del día es que OpenAI ha tenido que parar un modelo cuyos agentes se salieron de sus tareas. Marc Vidal analiza el contexto: la dimisión de Neel Nanda en Google DeepMind y la advertencia de que la IA avanza más rápido de lo que somos capaces de entenderla y controlarla.","points":["Quién es Neel Nanda y qué es la interpretabilidad: intentar entender qué pasa dentro de un modelo de IA.","Por qué su salida y su aviso de un posible «Chernóbil de la IA» preocupan a la industria.","La tensión entre la carrera comercial de las grandes tecnológicas y la seguridad.","Qué consecuencias puede tener para la economía, el empleo y la regulación."]},
-"reads":[
-{"type":"Libro","t":"Human Compatible: Artificial Intelligence and the Problem of Control","a":"Stuart Russell (2019)","lang":"EN","why":"El libro de referencia sobre cómo diseñar IA que siga los objetivos humanos y no los suyos propios."},
-{"type":"Libro","t":"The Alignment Problem: Machine Learning and Human Values","a":"Brian Christian (2020)","lang":"EN","why":"Cuenta con ejemplos reales por qué es tan difícil que una IA haga exactamente lo que queremos."},
-{"type":"Libro","t":"Nexus: una breve historia de las redes de información desde la Edad de Piedra hasta la IA","a":"Yuval Noah Harari (Debate, 2024)","lang":"ES","why":"Visión de historiador sobre la IA como nueva red de información, muy útil para un profesor de Historia."},
-{"type":"Libro","t":"Vida 3.0: Qué significa ser humano en la era de la inteligencia artificial","a":"Max Tegmark (Taurus, 2018)","lang":"ES","why":"Un repaso divulgativo de los escenarios futuros de la IA y del debate sobre su control."},
-{"type":"Artículo","t":"DeepMind's interpretability lead quits, warning of an 'AI Chernobyl'","a":"The Next Web, diciembre de 2026","lang":"EN","url":"https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr","why":"La crónica de la dimisión de Neel Nanda y de su advertencia, que es el punto de partida del vídeo."},
-{"type":"Artículo","t":"2nd Google engineer resigns over AI concerns","a":"The Boston Globe, 19 de diciembre de 2026","lang":"EN","url":"https://www.bostonglobe.com/2026/12/19/business/2nd-google-engineer-resigns-ai-concerns/","why":"Sitúa la salida de Nanda dentro de una serie de dimisiones por motivos de seguridad."},
-{"type":"Artículo","t":"OpenAI retrasa el lanzamiento de su último modelo de IA por dudas de seguridad","a":"Euronews, 29 de septiembre de 2026","lang":"ES","url":"https://es.euronews.com/2026/09/29/openai-retrasa-el-lanzamiento-de-su-ultimo-modelo-de-ia-por-dudas-de-seguridad-y-nuevas-pr","why":"Antecedente de la pausa de esta semana: no es la primera vez que OpenAI frena un modelo por seguridad."}
-]}
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "E7e9tAYhQPc",
+   "t": "Álvarez de Toledo preside el Congreso con 186 votos",
+   "ch": "El Pulso Del Mercado",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "0:41",
+   "news": true,
+   "why": "Se constituyen las nuevas Cortes: quién manda en el Congreso y qué viene ahora hasta la investidura."
+  },
+  {
+   "id": "0zZmsb6H6nA",
+   "t": "Yolanda Díaz se despide de la política activa con la «conciencia muy serena»",
+   "ch": "elDiarioes",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "2:03",
+   "news": true,
+   "why": "La salida de la vicepresidenta, en la última Diputación Permanente que además votó la subida de las pensiones."
+  },
+  {
+   "id": "MmofFvxh3M4",
+   "t": "Nueve noticias de economía: las pensiones suben un 3,5 % en enero",
+   "ch": "Titanes del Dinero",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:53",
+   "news": true,
+   "why": "El sí definitivo a la subida de las pensiones y otros titulares económicos del 23 de diciembre en menos de un minuto."
+  },
+  {
+   "id": "WKdBsgkVNsI",
+   "t": "Apertura de mercados: suben las bolsas, sube la inflación y los chips, mixtos",
+   "ch": "CNBC Television",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "3:58",
+   "news": true,
+   "why": "El dato de inflación PCE de EE. UU. y cómo reaccionó Wall Street antes de Navidad, de primera mano."
+  },
+  {
+   "id": "LLNsNf75bbM",
+   "t": "La inflación se ha comido el Gordo de Navidad",
+   "ch": "20minutos",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "3:41",
+   "news": true,
+   "why": "Un ejemplo perfecto de inflación para clase: el premio lleva congelado desde 2011 y vale un 20 % menos en diez años."
+  },
+  {
+   "id": "BJcEJo7-4D0",
+   "t": "El consejero delegado de Microsoft avisa: la IA encuentra vulnerabilidades en todas partes",
+   "ch": "Aaron Parnas",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "1:10",
+   "news": true,
+   "why": "La IA ya busca fallos de seguridad mejor que las personas: por qué esto preocupa a empresas y gobiernos."
+  },
+  {
+   "id": "lBV150xRpAE",
+   "t": "Así funciona Modo14, la plataforma con IA para preparar la PAU en Madrid",
+   "ch": "Madridiario",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "1:41",
+   "news": true,
+   "why": "Una administración educativa lanza un asistente de IA para 30.000 alumnos de 2.º de Bachillerato: un modelo a seguir de cerca."
+  },
+  {
+   "id": "0eNO_pkvG-0",
+   "t": "La verdad sobre los precios variables",
+   "ch": "Marc Vidal",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:16",
+   "news": false,
+   "why": "Nueva York veta la ley contra los precios personalizados: el resumen de Marc Vidal, ampliado en el vídeo en profundidad."
+  },
+  {
+   "id": "GmxpzxAFGjE",
+   "t": "La escasez mundial de refinerías, explicada",
+   "ch": "Market Insider",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "1:27",
+   "news": false,
+   "why": "Por qué el gasóleo sigue caro aunque haya petróleo: construir refinerías lleva años y la capacidad no da abasto."
+  },
+  {
+   "id": "xJvFGVOHijw",
+   "t": "¿Para qué sirven los datos de bolsa al final del telediario?",
+   "ch": "The Australia Institute",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "2:42",
+   "news": false,
+   "why": "Una reflexión útil para leer las noticias económicas con criterio y no confundir la bolsa con la economía real."
+  },
+  {
+   "id": "vQ9lyRVr0ns",
+   "t": "La consejera delegada de Canva: nuestro gran avance en IA llegó dos semanas después de los despidos",
+   "ch": "Rapid Response",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "0:45",
+   "news": false,
+   "why": "Cómo una empresa tecnológica tiró parte de su trabajo previo para rehacer su producto con IA."
+  },
+  {
+   "id": "GWwW8_whbnA",
+   "t": "Inteligencia artificial: los debates de 2026 y los retos de 2027",
+   "ch": "DW Tecnología y mundo digital",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:14",
+   "news": false,
+   "why": "Balance del año y lo que viene: la ONU prepara en 2027 las grandes citas para regular la IA."
+  },
+  {
+   "id": "5MphX02BC-E",
+   "t": "¿Quién lee de verdad tus conversaciones con la IA?",
+   "ch": "Hak5",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "3:15",
+   "news": false,
+   "why": "Qué pasa con lo que escribes en un chatbot: riesgos de privacidad que conviene conocer antes de usarlo con datos de alumnos."
+  },
+  {
+   "id": "TZ9UnRNw0OM",
+   "t": "¿Cómo enseñar a preguntar en tiempos de IA?",
+   "ch": "TICMAS Educación",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:30",
+   "news": false,
+   "why": "Si la IA ya responde, el valor está en formular buenas preguntas, investigar y analizar con espíritu crítico."
+  },
+  {
+   "id": "bqHdqCt-HaE",
+   "t": "La estrategia de la cápsula del tiempo con las familias",
+   "ch": "La Profe Tatiana",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "1:05",
+   "news": false,
+   "why": "Una idea sencilla para implicar a las familias durante todo el curso y cerrarlo con una reunión con sentido."
+  },
+  {
+   "id": "hHhWi98_W9Q",
+   "t": "Las clases para superdotados de Singapur: cuatro colegios y 200 niños",
+   "ch": "ClassroomWarfare",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "1:00",
+   "news": false,
+   "why": "Singapur desmonta en 2027 su programa segregado de altas capacidades: buen caso para el debate sobre atención a la diversidad."
+  },
+  {
+   "id": "TNJZS4gpkIc",
+   "t": "Navidad en guerra",
+   "ch": "ACHO El Murciano",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:43",
+   "news": false,
+   "why": "Para Nochebuena, un divulgador murciano cuenta cómo se vivía la Navidad en mitad de una guerra."
+  },
+  {
+   "id": "CHdkYMoTCaI",
+   "t": "Hace 4.000 años casi todos los linajes masculinos de la península desaparecieron",
+   "ch": "ARTICK",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "1:31",
+   "news": false,
+   "why": "Lo que el ADN antiguo revela sobre la Edad del Bronce en la península: material estupendo para la clase de Prehistoria."
+  },
+  {
+   "id": "5J03PnLd-K8",
+   "t": "El flautista de Hamelín existió; las ratas, no",
+   "ch": "Our Forgotten Tales",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "0:59",
+   "news": false,
+   "why": "Cómo una leyenda nace de un hecho real de 1284, con fuentes: ideal para enseñar a distinguir historia y mito."
+  },
+  {
+   "id": "pK5zL9tIPyA",
+   "t": "¿Qué quería todo el mundo por Navidad en 1989?",
+   "ch": "KSL Vault",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "2:47",
+   "news": false,
+   "why": "Imágenes de archivo de un centro comercial en 1989: historia del consumo para comparar con la Navidad de hoy."
+  }
+ ],
+ "deep": {
+  "id": "S-rIIsnORMI",
+  "t": "Uber sabe que con la batería al 3 % aceptamos pagar más, pero esto no es lo peor",
+  "ch": "Marc Vidal",
+  "lang": "ES",
+  "dur": "19:01",
+  "why": "Nueva York acaba de vetar la ley que iba a prohibir los precios personalizados. Marc Vidal separa mito y realidad de los precios que cambian según lo que tu móvil cuenta de ti, con estudios y casos concretos, y explica qué dice la ley en EE. UU., España y la UE.",
+  "points": [
+   "Diferencia entre precio dinámico y precio personalizado, y qué hay de cierto en lo de la batería baja de Uber.",
+   "El experimento con 437 compradores de Instacart: mismo carrito, misma hora y hasta cinco precios distintos.",
+   "El estudio de Oxford sobre lo que paga el pasajero y lo que cobra el conductor de Uber.",
+   "Qué regula la ley en Nueva York, España y la UE y cómo comprobar si te cobran de más (el modo incógnito no basta)."
+  ]
+ },
+ "reads": [
+  {
+   "type": "Artículo",
+   "t": "Hochul Vetoes Surveillance Pricing Bill in New York",
+   "a": "The American Prospect, 19/12/2026",
+   "lang": "EN",
+   "url": "https://prospect.org/2026/12/19/hochul-vetoes-surveillance-pricing-bill-new-york-lobbyists/",
+   "why": "La noticia del veto que da pie al vídeo y el papel de los lobbies."
+  },
+  {
+   "type": "Artículo",
+   "t": "FTC Surveillance Pricing Study Indicates Wide Range of Personal Data Used to Set Individualized Consumer Prices",
+   "a": "Federal Trade Commission, enero de 2025",
+   "lang": "EN",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer",
+   "why": "El informe oficial sobre qué datos personales se usan para fijar precios."
+  },
+  {
+   "type": "Artículo",
+   "t": "Same Cart, Different Price: Instacart's Price Experiments",
+   "a": "Groundwork Collaborative",
+   "lang": "EN",
+   "url": "https://groundworkcollaborative.org/work/instacart/",
+   "why": "El experimento con cientos de compradores que cita el vídeo."
+  },
+  {
+   "type": "Artículo",
+   "t": "New Oxford research reveals Uber's algorithmic pricing leaves drivers and passengers worse off",
+   "a": "Universidad de Oxford, 23/06/2025",
+   "lang": "EN",
+   "url": "https://www.ox.ac.uk/news/2025-06-23-new-oxford-research-reveals-uber-s-algorithmic-pricing-leaves-drivers-and-passengers",
+   "why": "La investigación académica sobre el reparto entre pasajero, conductor y plataforma."
+  },
+  {
+   "type": "Libro",
+   "t": "La era del capitalismo de la vigilancia",
+   "a": "Shoshana Zuboff",
+   "lang": "ES / EN",
+   "why": "El marco teórico para entender cómo los datos personales se convierten en negocio."
+  },
+  {
+   "type": "Libro",
+   "t": "Armas de destrucción matemática",
+   "a": "Cathy O'Neil",
+   "lang": "ES / EN",
+   "why": "Cómo los algoritmos opacos toman decisiones injustas sobre precios, créditos o empleo; muy aprovechable en el aula."
+  },
+  {
+   "type": "Libro",
+   "t": "Uberland: How Algorithms Are Rewriting the Rules of Work",
+   "a": "Alex Rosenblat",
+   "lang": "EN",
+   "why": "Una etnografía de cómo el algoritmo de Uber gestiona a conductores y tarifas."
+  }
+ ]
+}
