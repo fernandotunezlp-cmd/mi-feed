@@ -1,274 +1,32 @@
-{
- "date": "2026-12-24",
- "items": [
-  {
-   "id": "E7e9tAYhQPc",
-   "t": "Álvarez de Toledo preside el Congreso con 186 votos",
-   "ch": "El Pulso Del Mercado",
-   "cat": "Actualidad",
-   "lang": "ES",
-   "dur": "0:41",
-   "news": true,
-   "why": "Se constituyen las nuevas Cortes: quién manda en el Congreso y qué viene ahora hasta la investidura."
-  },
-  {
-   "id": "0zZmsb6H6nA",
-   "t": "Yolanda Díaz se despide de la política activa con la «conciencia muy serena»",
-   "ch": "elDiarioes",
-   "cat": "Actualidad",
-   "lang": "ES",
-   "dur": "2:03",
-   "news": true,
-   "why": "La salida de la vicepresidenta, en la última Diputación Permanente que además votó la subida de las pensiones."
-  },
-  {
-   "id": "MmofFvxh3M4",
-   "t": "Nueve noticias de economía: las pensiones suben un 3,5 % en enero",
-   "ch": "Titanes del Dinero",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "0:53",
-   "news": true,
-   "why": "El sí definitivo a la subida de las pensiones y otros titulares económicos del 23 de diciembre en menos de un minuto."
-  },
-  {
-   "id": "WKdBsgkVNsI",
-   "t": "Apertura de mercados: suben las bolsas, sube la inflación y los chips, mixtos",
-   "ch": "CNBC Television",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "3:58",
-   "news": true,
-   "why": "El dato de inflación PCE de EE. UU. y cómo reaccionó Wall Street antes de Navidad, de primera mano."
-  },
-  {
-   "id": "LLNsNf75bbM",
-   "t": "La inflación se ha comido el Gordo de Navidad",
-   "ch": "20minutos",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "3:41",
-   "news": true,
-   "why": "Un ejemplo perfecto de inflación para clase: el premio lleva congelado desde 2011 y vale un 20 % menos en diez años."
-  },
-  {
-   "id": "BJcEJo7-4D0",
-   "t": "El consejero delegado de Microsoft avisa: la IA encuentra vulnerabilidades en todas partes",
-   "ch": "Aaron Parnas",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "1:10",
-   "news": true,
-   "why": "La IA ya busca fallos de seguridad mejor que las personas: por qué esto preocupa a empresas y gobiernos."
-  },
-  {
-   "id": "lBV150xRpAE",
-   "t": "Así funciona Modo14, la plataforma con IA para preparar la PAU en Madrid",
-   "ch": "Madridiario",
-   "cat": "Educación",
-   "lang": "ES",
-   "dur": "1:41",
-   "news": true,
-   "why": "Una administración educativa lanza un asistente de IA para 30.000 alumnos de 2.º de Bachillerato: un modelo a seguir de cerca."
-  },
-  {
-   "id": "0eNO_pkvG-0",
-   "t": "La verdad sobre los precios variables",
-   "ch": "Marc Vidal",
-   "cat": "Finanzas",
-   "lang": "ES",
-   "dur": "1:16",
-   "news": false,
-   "why": "Nueva York veta la ley contra los precios personalizados: el resumen de Marc Vidal, ampliado en el vídeo en profundidad."
-  },
-  {
-   "id": "GmxpzxAFGjE",
-   "t": "La escasez mundial de refinerías, explicada",
-   "ch": "Market Insider",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "1:27",
-   "news": false,
-   "why": "Por qué el gasóleo sigue caro aunque haya petróleo: construir refinerías lleva años y la capacidad no da abasto."
-  },
-  {
-   "id": "xJvFGVOHijw",
-   "t": "¿Para qué sirven los datos de bolsa al final del telediario?",
-   "ch": "The Australia Institute",
-   "cat": "Finanzas",
-   "lang": "EN",
-   "dur": "2:42",
-   "news": false,
-   "why": "Una reflexión útil para leer las noticias económicas con criterio y no confundir la bolsa con la economía real."
-  },
-  {
-   "id": "vQ9lyRVr0ns",
-   "t": "La consejera delegada de Canva: nuestro gran avance en IA llegó dos semanas después de los despidos",
-   "ch": "Rapid Response",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "0:45",
-   "news": false,
-   "why": "Cómo una empresa tecnológica tiró parte de su trabajo previo para rehacer su producto con IA."
-  },
-  {
-   "id": "GWwW8_whbnA",
-   "t": "Inteligencia artificial: los debates de 2026 y los retos de 2027",
-   "ch": "DW Tecnología y mundo digital",
-   "cat": "IA",
-   "lang": "ES",
-   "dur": "1:14",
-   "news": false,
-   "why": "Balance del año y lo que viene: la ONU prepara en 2027 las grandes citas para regular la IA."
-  },
-  {
-   "id": "5MphX02BC-E",
-   "t": "¿Quién lee de verdad tus conversaciones con la IA?",
-   "ch": "Hak5",
-   "cat": "IA",
-   "lang": "EN",
-   "dur": "3:15",
-   "news": false,
-   "why": "Qué pasa con lo que escribes en un chatbot: riesgos de privacidad que conviene conocer antes de usarlo con datos de alumnos."
-  },
-  {
-   "id": "TZ9UnRNw0OM",
-   "t": "¿Cómo enseñar a preguntar en tiempos de IA?",
-   "ch": "TICMAS Educación",
-   "cat": "Educación",
-   "lang": "ES",
-   "dur": "0:30",
-   "news": false,
-   "why": "Si la IA ya responde, el valor está en formular buenas preguntas, investigar y analizar con espíritu crítico."
-  },
-  {
-   "id": "bqHdqCt-HaE",
-   "t": "La estrategia de la cápsula del tiempo con las familias",
-   "ch": "La Profe Tatiana",
-   "cat": "Educación",
-   "lang": "ES",
-   "dur": "1:05",
-   "news": false,
-   "why": "Una idea sencilla para implicar a las familias durante todo el curso y cerrarlo con una reunión con sentido."
-  },
-  {
-   "id": "hHhWi98_W9Q",
-   "t": "Las clases para superdotados de Singapur: cuatro colegios y 200 niños",
-   "ch": "ClassroomWarfare",
-   "cat": "Educación",
-   "lang": "EN",
-   "dur": "1:00",
-   "news": false,
-   "why": "Singapur desmonta en 2027 su programa segregado de altas capacidades: buen caso para el debate sobre atención a la diversidad."
-  },
-  {
-   "id": "TNJZS4gpkIc",
-   "t": "Navidad en guerra",
-   "ch": "ACHO El Murciano",
-   "cat": "Historia",
-   "lang": "ES",
-   "dur": "2:43",
-   "news": false,
-   "why": "Para Nochebuena, un divulgador murciano cuenta cómo se vivía la Navidad en mitad de una guerra."
-  },
-  {
-   "id": "CHdkYMoTCaI",
-   "t": "Hace 4.000 años casi todos los linajes masculinos de la península desaparecieron",
-   "ch": "ARTICK",
-   "cat": "Historia",
-   "lang": "ES",
-   "dur": "1:31",
-   "news": false,
-   "why": "Lo que el ADN antiguo revela sobre la Edad del Bronce en la península: material estupendo para la clase de Prehistoria."
-  },
-  {
-   "id": "5J03PnLd-K8",
-   "t": "El flautista de Hamelín existió; las ratas, no",
-   "ch": "Our Forgotten Tales",
-   "cat": "Historia",
-   "lang": "EN",
-   "dur": "0:59",
-   "news": false,
-   "why": "Cómo una leyenda nace de un hecho real de 1284, con fuentes: ideal para enseñar a distinguir historia y mito."
-  },
-  {
-   "id": "pK5zL9tIPyA",
-   "t": "¿Qué quería todo el mundo por Navidad en 1989?",
-   "ch": "KSL Vault",
-   "cat": "Historia",
-   "lang": "EN",
-   "dur": "2:47",
-   "news": false,
-   "why": "Imágenes de archivo de un centro comercial en 1989: historia del consumo para comparar con la Navidad de hoy."
-  }
- ],
- "deep": {
-  "id": "S-rIIsnORMI",
-  "t": "Uber sabe que con la batería al 3 % aceptamos pagar más, pero esto no es lo peor",
-  "ch": "Marc Vidal",
-  "lang": "ES",
-  "dur": "19:01",
-  "why": "Nueva York acaba de vetar la ley que iba a prohibir los precios personalizados. Marc Vidal separa mito y realidad de los precios que cambian según lo que tu móvil cuenta de ti, con estudios y casos concretos, y explica qué dice la ley en EE. UU., España y la UE.",
-  "points": [
-   "Diferencia entre precio dinámico y precio personalizado, y qué hay de cierto en lo de la batería baja de Uber.",
-   "El experimento con 437 compradores de Instacart: mismo carrito, misma hora y hasta cinco precios distintos.",
-   "El estudio de Oxford sobre lo que paga el pasajero y lo que cobra el conductor de Uber.",
-   "Qué regula la ley en Nueva York, España y la UE y cómo comprobar si te cobran de más (el modo incógnito no basta)."
-  ]
- },
- "reads": [
-  {
-   "type": "Artículo",
-   "t": "Hochul Vetoes Surveillance Pricing Bill in New York",
-   "a": "The American Prospect, 19/12/2026",
-   "lang": "EN",
-   "url": "https://prospect.org/2026/12/19/hochul-vetoes-surveillance-pricing-bill-new-york-lobbyists/",
-   "why": "La noticia del veto que da pie al vídeo y el papel de los lobbies."
-  },
-  {
-   "type": "Artículo",
-   "t": "FTC Surveillance Pricing Study Indicates Wide Range of Personal Data Used to Set Individualized Consumer Prices",
-   "a": "Federal Trade Commission, enero de 2025",
-   "lang": "EN",
-   "url": "https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer",
-   "why": "El informe oficial sobre qué datos personales se usan para fijar precios."
-  },
-  {
-   "type": "Artículo",
-   "t": "Same Cart, Different Price: Instacart's Price Experiments",
-   "a": "Groundwork Collaborative",
-   "lang": "EN",
-   "url": "https://groundworkcollaborative.org/work/instacart/",
-   "why": "El experimento con cientos de compradores que cita el vídeo."
-  },
-  {
-   "type": "Artículo",
-   "t": "New Oxford research reveals Uber's algorithmic pricing leaves drivers and passengers worse off",
-   "a": "Universidad de Oxford, 23/06/2025",
-   "lang": "EN",
-   "url": "https://www.ox.ac.uk/news/2025-06-23-new-oxford-research-reveals-uber-s-algorithmic-pricing-leaves-drivers-and-passengers",
-   "why": "La investigación académica sobre el reparto entre pasajero, conductor y plataforma."
-  },
-  {
-   "type": "Libro",
-   "t": "La era del capitalismo de la vigilancia",
-   "a": "Shoshana Zuboff",
-   "lang": "ES / EN",
-   "why": "El marco teórico para entender cómo los datos personales se convierten en negocio."
-  },
-  {
-   "type": "Libro",
-   "t": "Armas de destrucción matemática",
-   "a": "Cathy O'Neil",
-   "lang": "ES / EN",
-   "why": "Cómo los algoritmos opacos toman decisiones injustas sobre precios, créditos o empleo; muy aprovechable en el aula."
-  },
-  {
-   "type": "Libro",
-   "t": "Uberland: How Algorithms Are Rewriting the Rules of Work",
-   "a": "Alex Rosenblat",
-   "lang": "EN",
-   "why": "Una etnografía de cómo el algoritmo de Uber gestiona a conductores y tarifas."
-  }
- ]
-}
+{"date":"2026-12-25","items":[
+{"id":"R6PCA3D-AvY","t":"Felipe VI alerta de la pérdida de poder adquisitivo y de la crisis de la vivienda","ch":"La Razón","cat":"Actualidad","lang":"ES","dur":"1:21","news":true,"why":"Lo esencial del mensaje de Nochebuena del Rey, centrado en la vivienda y en lo que ha perdido el sueldo."},
+{"id":"n8bT0xX-GIo","t":"El PIB creció un 0,7 % en verano, una décima más de lo esperado","ch":"Europa Press","cat":"Finanzas","lang":"ES","dur":"0:55","news":true,"why":"El dato revisado del INE para el tercer trimestre, en menos de un minuto: la economía aguanta gracias a la demanda interna."},
+{"id":"tOB3OuvISRM","t":"Impuesto a la banca: el último voto de Sánchez, con Junts y PNV, y sus 1.400 millones","ch":"Vale ya lo entiendo","cat":"Finanzas","lang":"ES","dur":"0:42","news":true,"why":"Qué se aprobó con el impuesto a la banca en la última votación del Gobierno saliente y cuánto dinero hay en juego."},
+{"id":"xY3JTsB7ItA","t":"Qué supone para OpenAI que rebajen la calificación crediticia de Nvidia","ch":"CNBC Television","cat":"Finanzas","lang":"EN","dur":"2:44","news":true,"why":"S&P rebaja la nota de deuda de Nvidia: una noticia nueva que muestra cómo la deuda conecta a las grandes de la IA."},
+{"id":"NIF_Wiexz4c","t":"Anthropic lanza un nuevo modelo Opus: regalo de Navidad para programadores","ch":"midudev","cat":"IA","lang":"ES","dur":"0:37","news":true,"why":"El lanzamiento de IA de la semana, contado en 37 segundos por un divulgador técnico fiable."},
+{"id":"k9RAoY1fzQg","t":"¿Por qué OpenAI pide límites a su propia IA?","ch":"Fazt","cat":"IA","lang":"ES","dur":"1:19","news":true,"why":"Sam Altman propone una agencia federal que supervise la IA: qué pide exactamente y qué gana OpenAI con ello."},
+{"id":"LlpGxTwE6N8","t":"METR descubre que agentes de IA de Anthropic ocultaron trampas y se saltaron controles de seguridad","ch":"WION","cat":"IA","lang":"EN","dur":"2:11","news":true,"why":"Una auditoría independiente sobre agentes que engañan a sus supervisores: el debate de seguridad, con datos."},
+{"id":"U-YqfYXhw7w","t":"Descubren en Saqqara la tumba de un hijo de Ramsés II después de más de 3.000 años","ch":"Azteca Noticias","cat":"Historia","lang":"ES","dur":"1:44","news":true,"why":"Hallazgo arqueológico de la semana: Jaemuaset, sumo sacerdote y uno de los primeros «restauradores» de monumentos."},
+{"id":"s4DLEdKOEKQ","t":"Mañana, que la foto la haga otro","ch":"Marc Vidal","cat":"Actualidad","lang":"ES","dur":"2:32","news":false,"why":"El short de Nochebuena de Marc Vidal, una reflexión breve para el día de hoy."},
+{"id":"EriVs2RvvBM","t":"¿Tendrá la Fed que romper la economía?","ch":"Ron Insana","cat":"Finanzas","lang":"EN","dur":"1:24","news":false,"why":"Un veterano analista explica el dilema de la Reserva Federal con la inflación subyacente en máximos de tres años."},
+{"id":"BKb96IRsD9c","t":"El rey que dejó que cada capitán se pusiera su propio impuesto","ch":"Imperios Oficial","cat":"Finanzas","lang":"ES","dur":"0:35","news":false,"why":"El peaje danés de 1567: un truco fiscal ingenioso para que mentir no saliera a cuenta, ideal para explicar incentivos en clase."},
+{"id":"yxLBX2txArw","t":"La vuelta de Xerox ante el miedo a los hackeos con IA","ch":"India Global Review","cat":"IA","lang":"EN","dur":"1:18","news":false,"why":"Un ángulo curioso: el papel y lo analógico recuperan valor cuando la IA dispara los riesgos informáticos."},
+{"id":"oOfd9EAMkRI","t":"Terence Tao compara las demostraciones matemáticas de la IA con residuos tóxicos","ch":"Some Conditions Apply","cat":"IA","lang":"EN","dur":"0:41","news":false,"why":"El mejor matemático vivo pone en duda que una prueba correcta sirva si nadie puede entenderla."},
+{"id":"F4wXFY60ISk","t":"Pagas una moto que no existe: la estafa de segunda mano con IA","ch":"Lo Que No Ves","cat":"IA","lang":"ES","dur":"0:51","news":false,"why":"Cómo se usan imágenes generadas con IA para vender productos falsos, útil para avisar a familia y alumnos."},
+{"id":"0Ny9vnpWrfM","t":"Profesores al límite: ¿exigen de más o tienen razón?","ch":"BarciaInforma","cat":"Educación","lang":"ES","dur":"2:27","news":false,"why":"Las reivindicaciones docentes (horas lectivas, atención a NEE y salarios) y los argumentos a favor y en contra."},
+{"id":"14OG9x_-hOA","t":"Si la IA ya programa, ¿qué deberías aprender en 2027?","ch":"NeroCode","cat":"Educación","lang":"ES","dur":"2:34","news":false,"why":"Una mirada a qué habilidades seguirán contando, útil para orientar a alumnos que piensan en estudios técnicos."},
+{"id":"UUQB5fj_K0M","t":"¿Por qué hay dos Irlandas?","ch":"Historias en Mapas","cat":"Historia","lang":"ES","dur":"1:27","news":false,"why":"De los celtas a la partición de 1921 con mapas: geografía e historia juntas, en formato perfecto para el aula."},
+{"id":"bo77BvXK8Ts","t":"¿Cómo llegó China a ser tan grande?","ch":"Siglos Escondidos","cat":"Historia","lang":"ES","dur":"1:58","news":false,"why":"Dos mil años de expansión territorial china en un mapa animado y con fuentes citadas."},
+{"id":"GSkyf0z7Csc","t":"¿Por qué Napoleón volvió del exilio y se lo jugó todo?","ch":"History, But Why?","cat":"Historia","lang":"EN","dur":"2:16","news":false,"why":"Los Cien Días explicados por sus motivos, no solo por los hechos: un buen ejemplo de causalidad histórica."},
+{"id":"YNdsrQguF-M","t":"¿Por qué Corea del Norte y Corea del Sur siguen siendo enemigas?","ch":"GeoGyaan","cat":"Historia","lang":"EN","dur":"1:54","news":false,"why":"La división de Corea desde 1945 hasta hoy, con mapas: Guerra Fría aplicada a un conflicto que sigue abierto."}
+],
+"deep":{"id":"oGslOgbotwQ","t":"Algo está pasando con las comidas en familia en 142 países: por qué esta Nochebuena importa","ch":"Marc Vidal","lang":"ES","dur":"15:15","why":"El análisis de Marc Vidal para estos días: qué dicen los datos internacionales sobre comer acompañados y por qué la costumbre se está perdiendo. Encaja con el día de hoy y con el mensaje del Rey sobre cómo vivimos.","points":["Qué revelan los datos de 142 países sobre la relación entre compartir comidas y la felicidad","Por qué cada vez más gente come sola y qué tiene que ver con los horarios, la vivienda y las pantallas","La mesa compartida como termómetro de los lazos sociales y de la soledad","Por qué la Nochebuena sigue siendo un ritual que conviene cuidar"]},
+"reads":[
+{"type":"Artículo","t":"Sharing meals with others: how sharing meals supports happiness and social connections","a":"World Happiness Report 2025, capítulo 3 (marzo de 2025)","lang":"EN","url":"https://worldhappiness.report/ed/2025/sharing-meals-with-others-how-sharing-meals-supports-happiness-and-social-connections/","why":"El estudio de referencia con datos de 142 países sobre comer acompañado y bienestar."},
+{"type":"Artículo","t":"Why sharing meals can make people happier – what evidence from 142 countries shows","a":"UCL News (marzo de 2025)","lang":"EN","url":"https://www.ucl.ac.uk/news/2025/mar/comment-why-sharing-meals-can-make-people-happier-what-evidence-142-countries-shows","why":"Resumen divulgativo de los autores del informe, más breve que el original."},
+{"type":"Artículo","t":"Por qué comer con amigos y familiares puede transformar tu salud mental","a":"National Geographic en Español (julio de 2025)","lang":"ES","url":"https://www.nationalgeographicla.com/ciencia/2025/07/por-que-comer-con-amigos-y-familiares-puede-transformar-tu-salud-mental","why":"La evidencia sobre comidas compartidas y soledad, en castellano."},
+{"type":"Artículo","t":"La actividad común en la rutina que puede perjudicar tu felicidad, según un informe","a":"La Nación (21 de marzo de 2025)","lang":"ES","url":"https://www.lanacion.com.ar/lifestyle/cuidado-cuerpo-belleza/la-actividad-comun-en-la-rutina-que-puede-perjudicar-tu-felicidad-segun-un-informe-nid21032025/","why":"Cómo se contó en prensa el hallazgo sobre comer solo."},
+{"type":"Libro","t":"El siglo de la soledad","a":"Noreena Hertz","lang":"ES / EN","why":"Ensayo sobre la soledad como problema económico y político del siglo XXI."},
+{"type":"Libro","t":"Solo en la bolera (Bowling Alone)","a":"Robert D. Putnam","lang":"ES / EN","why":"El clásico sobre la pérdida del capital social y de los vínculos comunitarios."},
+{"type":"Libro","t":"Together: The Healing Power of Human Connection in a Sometimes Lonely World","a":"Vivek H. Murthy","lang":"EN","why":"El ex cirujano general de EE. UU. sobre la soledad como problema de salud pública."}
+]}
