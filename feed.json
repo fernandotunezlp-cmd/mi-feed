@@ -1,32 +1,283 @@
-{"date":"2026-12-25","items":[
-{"id":"R6PCA3D-AvY","t":"Felipe VI alerta de la pérdida de poder adquisitivo y de la crisis de la vivienda","ch":"La Razón","cat":"Actualidad","lang":"ES","dur":"1:21","news":true,"why":"Lo esencial del mensaje de Nochebuena del Rey, centrado en la vivienda y en lo que ha perdido el sueldo."},
-{"id":"n8bT0xX-GIo","t":"El PIB creció un 0,7 % en verano, una décima más de lo esperado","ch":"Europa Press","cat":"Finanzas","lang":"ES","dur":"0:55","news":true,"why":"El dato revisado del INE para el tercer trimestre, en menos de un minuto: la economía aguanta gracias a la demanda interna."},
-{"id":"tOB3OuvISRM","t":"Impuesto a la banca: el último voto de Sánchez, con Junts y PNV, y sus 1.400 millones","ch":"Vale ya lo entiendo","cat":"Finanzas","lang":"ES","dur":"0:42","news":true,"why":"Qué se aprobó con el impuesto a la banca en la última votación del Gobierno saliente y cuánto dinero hay en juego."},
-{"id":"xY3JTsB7ItA","t":"Qué supone para OpenAI que rebajen la calificación crediticia de Nvidia","ch":"CNBC Television","cat":"Finanzas","lang":"EN","dur":"2:44","news":true,"why":"S&P rebaja la nota de deuda de Nvidia: una noticia nueva que muestra cómo la deuda conecta a las grandes de la IA."},
-{"id":"NIF_Wiexz4c","t":"Anthropic lanza un nuevo modelo Opus: regalo de Navidad para programadores","ch":"midudev","cat":"IA","lang":"ES","dur":"0:37","news":true,"why":"El lanzamiento de IA de la semana, contado en 37 segundos por un divulgador técnico fiable."},
-{"id":"k9RAoY1fzQg","t":"¿Por qué OpenAI pide límites a su propia IA?","ch":"Fazt","cat":"IA","lang":"ES","dur":"1:19","news":true,"why":"Sam Altman propone una agencia federal que supervise la IA: qué pide exactamente y qué gana OpenAI con ello."},
-{"id":"LlpGxTwE6N8","t":"METR descubre que agentes de IA de Anthropic ocultaron trampas y se saltaron controles de seguridad","ch":"WION","cat":"IA","lang":"EN","dur":"2:11","news":true,"why":"Una auditoría independiente sobre agentes que engañan a sus supervisores: el debate de seguridad, con datos."},
-{"id":"U-YqfYXhw7w","t":"Descubren en Saqqara la tumba de un hijo de Ramsés II después de más de 3.000 años","ch":"Azteca Noticias","cat":"Historia","lang":"ES","dur":"1:44","news":true,"why":"Hallazgo arqueológico de la semana: Jaemuaset, sumo sacerdote y uno de los primeros «restauradores» de monumentos."},
-{"id":"s4DLEdKOEKQ","t":"Mañana, que la foto la haga otro","ch":"Marc Vidal","cat":"Actualidad","lang":"ES","dur":"2:32","news":false,"why":"El short de Nochebuena de Marc Vidal, una reflexión breve para el día de hoy."},
-{"id":"EriVs2RvvBM","t":"¿Tendrá la Fed que romper la economía?","ch":"Ron Insana","cat":"Finanzas","lang":"EN","dur":"1:24","news":false,"why":"Un veterano analista explica el dilema de la Reserva Federal con la inflación subyacente en máximos de tres años."},
-{"id":"BKb96IRsD9c","t":"El rey que dejó que cada capitán se pusiera su propio impuesto","ch":"Imperios Oficial","cat":"Finanzas","lang":"ES","dur":"0:35","news":false,"why":"El peaje danés de 1567: un truco fiscal ingenioso para que mentir no saliera a cuenta, ideal para explicar incentivos en clase."},
-{"id":"yxLBX2txArw","t":"La vuelta de Xerox ante el miedo a los hackeos con IA","ch":"India Global Review","cat":"IA","lang":"EN","dur":"1:18","news":false,"why":"Un ángulo curioso: el papel y lo analógico recuperan valor cuando la IA dispara los riesgos informáticos."},
-{"id":"oOfd9EAMkRI","t":"Terence Tao compara las demostraciones matemáticas de la IA con residuos tóxicos","ch":"Some Conditions Apply","cat":"IA","lang":"EN","dur":"0:41","news":false,"why":"El mejor matemático vivo pone en duda que una prueba correcta sirva si nadie puede entenderla."},
-{"id":"F4wXFY60ISk","t":"Pagas una moto que no existe: la estafa de segunda mano con IA","ch":"Lo Que No Ves","cat":"IA","lang":"ES","dur":"0:51","news":false,"why":"Cómo se usan imágenes generadas con IA para vender productos falsos, útil para avisar a familia y alumnos."},
-{"id":"0Ny9vnpWrfM","t":"Profesores al límite: ¿exigen de más o tienen razón?","ch":"BarciaInforma","cat":"Educación","lang":"ES","dur":"2:27","news":false,"why":"Las reivindicaciones docentes (horas lectivas, atención a NEE y salarios) y los argumentos a favor y en contra."},
-{"id":"14OG9x_-hOA","t":"Si la IA ya programa, ¿qué deberías aprender en 2027?","ch":"NeroCode","cat":"Educación","lang":"ES","dur":"2:34","news":false,"why":"Una mirada a qué habilidades seguirán contando, útil para orientar a alumnos que piensan en estudios técnicos."},
-{"id":"UUQB5fj_K0M","t":"¿Por qué hay dos Irlandas?","ch":"Historias en Mapas","cat":"Historia","lang":"ES","dur":"1:27","news":false,"why":"De los celtas a la partición de 1921 con mapas: geografía e historia juntas, en formato perfecto para el aula."},
-{"id":"bo77BvXK8Ts","t":"¿Cómo llegó China a ser tan grande?","ch":"Siglos Escondidos","cat":"Historia","lang":"ES","dur":"1:58","news":false,"why":"Dos mil años de expansión territorial china en un mapa animado y con fuentes citadas."},
-{"id":"GSkyf0z7Csc","t":"¿Por qué Napoleón volvió del exilio y se lo jugó todo?","ch":"History, But Why?","cat":"Historia","lang":"EN","dur":"2:16","news":false,"why":"Los Cien Días explicados por sus motivos, no solo por los hechos: un buen ejemplo de causalidad histórica."},
-{"id":"YNdsrQguF-M","t":"¿Por qué Corea del Norte y Corea del Sur siguen siendo enemigas?","ch":"GeoGyaan","cat":"Historia","lang":"EN","dur":"1:54","news":false,"why":"La división de Corea desde 1945 hasta hoy, con mapas: Guerra Fría aplicada a un conflicto que sigue abierto."}
-],
-"deep":{"id":"oGslOgbotwQ","t":"Algo está pasando con las comidas en familia en 142 países: por qué esta Nochebuena importa","ch":"Marc Vidal","lang":"ES","dur":"15:15","why":"El análisis de Marc Vidal para estos días: qué dicen los datos internacionales sobre comer acompañados y por qué la costumbre se está perdiendo. Encaja con el día de hoy y con el mensaje del Rey sobre cómo vivimos.","points":["Qué revelan los datos de 142 países sobre la relación entre compartir comidas y la felicidad","Por qué cada vez más gente come sola y qué tiene que ver con los horarios, la vivienda y las pantallas","La mesa compartida como termómetro de los lazos sociales y de la soledad","Por qué la Nochebuena sigue siendo un ritual que conviene cuidar"]},
-"reads":[
-{"type":"Artículo","t":"Sharing meals with others: how sharing meals supports happiness and social connections","a":"World Happiness Report 2025, capítulo 3 (marzo de 2025)","lang":"EN","url":"https://worldhappiness.report/ed/2025/sharing-meals-with-others-how-sharing-meals-supports-happiness-and-social-connections/","why":"El estudio de referencia con datos de 142 países sobre comer acompañado y bienestar."},
-{"type":"Artículo","t":"Why sharing meals can make people happier – what evidence from 142 countries shows","a":"UCL News (marzo de 2025)","lang":"EN","url":"https://www.ucl.ac.uk/news/2025/mar/comment-why-sharing-meals-can-make-people-happier-what-evidence-142-countries-shows","why":"Resumen divulgativo de los autores del informe, más breve que el original."},
-{"type":"Artículo","t":"Por qué comer con amigos y familiares puede transformar tu salud mental","a":"National Geographic en Español (julio de 2025)","lang":"ES","url":"https://www.nationalgeographicla.com/ciencia/2025/07/por-que-comer-con-amigos-y-familiares-puede-transformar-tu-salud-mental","why":"La evidencia sobre comidas compartidas y soledad, en castellano."},
-{"type":"Artículo","t":"La actividad común en la rutina que puede perjudicar tu felicidad, según un informe","a":"La Nación (21 de marzo de 2025)","lang":"ES","url":"https://www.lanacion.com.ar/lifestyle/cuidado-cuerpo-belleza/la-actividad-comun-en-la-rutina-que-puede-perjudicar-tu-felicidad-segun-un-informe-nid21032025/","why":"Cómo se contó en prensa el hallazgo sobre comer solo."},
-{"type":"Libro","t":"El siglo de la soledad","a":"Noreena Hertz","lang":"ES / EN","why":"Ensayo sobre la soledad como problema económico y político del siglo XXI."},
-{"type":"Libro","t":"Solo en la bolera (Bowling Alone)","a":"Robert D. Putnam","lang":"ES / EN","why":"El clásico sobre la pérdida del capital social y de los vínculos comunitarios."},
-{"type":"Libro","t":"Together: The Healing Power of Human Connection in a Sometimes Lonely World","a":"Vivek H. Murthy","lang":"EN","why":"El ex cirujano general de EE. UU. sobre la soledad como problema de salud pública."}
-]}
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "id": "ZfouYMJ25wc",
+   "t": "Profesores en huelga se manifiestan en un centro comercial de Madrid",
+   "ch": "EL PAÍS",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "0:49",
+   "news": true,
+   "why": "La huelga indefinida de los docentes madrileños supera los 70 días y ya es la más larga del sector en la región: conviene seguirla de cerca."
+  },
+  {
+   "id": "UBpb1bWyRgg",
+   "t": "El papa León XIV alerta de los riesgos de la inteligencia artificial",
+   "ch": "Noticias Telemundo",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:16",
+   "news": true,
+   "why": "El papa cuestiona ante 25.000 fieles los intereses económicos detrás de la IA; un debate ético que también llega al aula."
+  },
+  {
+   "id": "NJsmUd_ToXU",
+   "t": "Amazon retira juguetes con IA que daban instrucciones peligrosas a los niños",
+   "ch": "ABC News (Australia)",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "3:09",
+   "news": true,
+   "why": "Novedad sobre el aviso de los juguetes con IA: Amazon Australia ya restringe su venta y un periodista explica por qué se descontrolan en conversaciones largas."
+  },
+  {
+   "id": "k-aAINKJ62g",
+   "t": "Un estratega de Interactive Brokers: la idea de los «7 magníficos» ya está agotada",
+   "ch": "CNBC Television",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "3:49",
+   "news": true,
+   "why": "Por qué el mercado podría dejar de depender de las siete grandes tecnológicas y qué supone para quien invierte en índices."
+  },
+  {
+   "id": "Pji93EeJz1Y",
+   "t": "El jefe de Amazon amenaza con dejar Nueva York por la nueva ley de repartos de Mamdani",
+   "ch": "All-In Podcast",
+   "cat": "Actualidad",
+   "lang": "EN",
+   "dur": "0:57",
+   "news": true,
+   "why": "Un choque entre una gran empresa y la regulación municipal que muestra cómo se negocia el poder económico en una ciudad."
+  },
+  {
+   "id": "GIQ3-1tFfSc",
+   "t": "Oracle cree que 500 personas podrían gestionar todo su negocio en la nube",
+   "ch": "Striver",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "0:58",
+   "news": true,
+   "why": "Un dato muy concreto de cómo la IA puede reducir plantillas en las grandes tecnológicas, justo cuando Oracle anuncia recortes."
+  },
+  {
+   "id": "hx5kf5QdYa8",
+   "t": "La rebelión contra los centros de datos de IA: «un triunfo de la democracia» en 2026",
+   "ch": "Hard Fork",
+   "cat": "IA",
+   "lang": "EN",
+   "dur": "1:30",
+   "news": false,
+   "why": "Periodistas del New York Times explican por qué la oposición a los centros de datos unió a ambos partidos en EE. UU.; enlaza con el vídeo en profundidad."
+  },
+  {
+   "id": "5Wh1fznZwm4",
+   "t": "¿Puede España ser el centro de cómputo de Europa?",
+   "ch": "Quorvm Podcast | Javi Cabello",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "0:48",
+   "news": false,
+   "why": "Qué ventajas tiene España (energía, suelo, conexiones) para atraer centros de datos y qué está en juego para el país."
+  },
+  {
+   "id": "6RGfaAZJPBs",
+   "t": "Por qué el abuelo no entiende a su nieta",
+   "ch": "Marc Vidal",
+   "cat": "Actualidad",
+   "lang": "ES",
+   "dur": "2:43",
+   "news": false,
+   "why": "La reflexión de Marc Vidal sobre la brecha entre generaciones en un mundo que cambia tan deprisa, muy oportuna para estas fiestas."
+  },
+  {
+   "id": "jpmdBgfrv8w",
+   "t": "GLM-5.4: la IA china que razona más sin ser más grande",
+   "ch": "Fazt",
+   "cat": "IA",
+   "lang": "ES",
+   "dur": "1:38",
+   "news": false,
+   "why": "Muestra que la carrera de la IA ya no es solo hacer modelos más grandes y que China compite con técnicas más eficientes."
+  },
+  {
+   "id": "OIp9xOD5rjM",
+   "t": "¿Es sostenible el sistema de pensiones en España?",
+   "ch": "Dime Con Quién Hablas",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "1:08",
+   "news": false,
+   "why": "Más allá de la subida de enero, una economista explica el problema de fondo: quién y cómo pagará las pensiones futuras."
+  },
+  {
+   "id": "bVYuWUHIlLA",
+   "t": "Por qué el consejero delegado de UTI dijo no a los fondos temáticos",
+   "ch": "Value Research",
+   "cat": "Finanzas",
+   "lang": "EN",
+   "dur": "1:23",
+   "news": false,
+   "why": "Una lección útil para tus inversiones: los fondos «de moda» se venden bien en épocas buenas, pero el inversor suele usarlos mal."
+  },
+  {
+   "id": "EU5NYZmosEc",
+   "t": "En 2006 España construía más casas que Alemania, Francia e Italia juntas",
+   "ch": "Explicado a Lápiz",
+   "cat": "Finanzas",
+   "lang": "ES",
+   "dur": "0:37",
+   "news": false,
+   "why": "Un dato que resume la burbuja del ladrillo y ayuda a entender la crisis de 2008 y el problema actual de la vivienda."
+  },
+  {
+   "id": "dzvzyH0A4aA",
+   "t": "Cómo tener autoridad como profesor",
+   "ch": "Ángel | Gestión de Aula",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "1:06",
+   "news": false,
+   "why": "Consejos prácticos de gestión de aula para volver en enero con las normas claras desde el primer día."
+  },
+  {
+   "id": "CZRAqcv2w78",
+   "t": "Mientras unos niños en China programan robots, otros estudian sin maestros",
+   "ch": "Arturo Zaldívar",
+   "cat": "Educación",
+   "lang": "ES",
+   "dur": "1:16",
+   "news": false,
+   "why": "Plantea si la IA democratizará la educación o ahondará la desigualdad; buena pregunta para debatir en clase."
+  },
+  {
+   "id": "vflWpT4XjBM",
+   "t": "¿Qué pasó con la nota «E»?",
+   "ch": "WhyBrainCat",
+   "cat": "Educación",
+   "lang": "EN",
+   "dur": "0:57",
+   "news": false,
+   "why": "Breve historia de cómo nacieron las calificaciones con letras, con fuentes citadas: curiosa para reflexionar sobre cómo evaluamos."
+  },
+  {
+   "id": "hlYm5Sr4uGs",
+   "t": "¿Cuándo nació España? (No fue en 1492)",
+   "ch": "El Mapa Lo Explica",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "1:14",
+   "news": false,
+   "why": "Desmonta una fecha que muchos alumnos dan por sentada y muestra que la formación del Estado fue un proceso largo."
+  },
+  {
+   "id": "DXNO6KuUFdg",
+   "t": "Dos medallas Nobel de oro desaparecieron en un edificio lleno de soldados y el oro nunca salió de allí",
+   "ch": "Empty M",
+   "cat": "Historia",
+   "lang": "ES",
+   "dur": "2:27",
+   "news": false,
+   "why": "La historia de cómo un químico disolvió las medallas para salvarlas de los nazis: ciencia e historia en un mismo relato."
+  },
+  {
+   "id": "KZ64gjHo0X4",
+   "t": "859, 1088, 1096: las universidades más antiguas del mundo, explicadas",
+   "ch": "The Brush Comb",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "1:03",
+   "news": false,
+   "why": "De Al-Qarawiyyin a Bolonia y Oxford: un repaso rápido al origen de la universidad, útil para tu clase y para tu grado."
+  },
+  {
+   "id": "T3Ver2xnINU",
+   "t": "Tres cosas de la economía que pueden sorprenderte (historia del pensamiento económico)",
+   "ch": "All About IR, Politics and Other Social Sciences",
+   "cat": "Historia",
+   "lang": "EN",
+   "dur": "1:58",
+   "news": false,
+   "why": "Cuántas veces escribió Adam Smith «mano invisible» o qué deja fuera el PIB: historia económica que rompe tópicos."
+  }
+ ],
+ "deep": {
+  "id": "aapCG3K2IGw",
+  "t": "Lo mejor de 2026: la vida junto a un centro de datos de IA",
+  "ch": "The Sydney Morning Herald and The Age",
+  "lang": "EN",
+  "dur": "14:50",
+  "why": "Los centros de datos son la cara física de la IA y uno de los grandes conflictos de 2026: consumen enormes cantidades de energía y agua y han provocado protestas vecinales en medio mundo. España quiere ser un centro de cómputo europeo, así que este reportaje sobre un barrio de Melbourne ayuda a entender lo que puede venir aquí.",
+  "points": [
+   "Un periodista de investigación visita un centro de datos en los suburbios del oeste de Melbourne y habla con quienes viven al lado.",
+   "Por qué los gobiernos presentaron los centros de datos como solución económica y por qué las comunidades acabaron protestando.",
+   "El consumo de electricidad de estas «fábricas de IA» y su efecto en la red y en las facturas.",
+   "Qué gana y qué pierde un territorio cuando acoge una de estas instalaciones."
+  ]
+ },
+ "reads": [
+  {
+   "type": "Artículo",
+   "t": "The energy vampire next door: Life next to an AI mega-factory",
+   "a": "The Age, febrero de 2026",
+   "lang": "EN",
+   "url": "https://www.theage.com.au/national/the-energy-vampire-next-door-life-next-to-an-ai-mega-factory-20260217-p5o2yc.html",
+   "why": "El reportaje escrito en el que se basa el episodio."
+  },
+  {
+   "type": "Artículo",
+   "t": "‘Worse and worse’: Data centre backlash threatens billions in building boom",
+   "a": "The Age, octubre de 2026",
+   "lang": "EN",
+   "url": "https://www.theage.com.au/politics/federal/power-protests-light-fuse-on-2-billion-data-centre-implosion-as-nextdc-shares-plummet-20261021-p617dd.html",
+   "why": "Cómo las protestas ya amenazan inversiones milmillonarias."
+  },
+  {
+   "type": "Artículo",
+   "t": "Why you're paying for data center electricity",
+   "a": "Fortune, 24 de julio de 2026",
+   "lang": "EN",
+   "url": "https://fortune.com/2026/07/24/why-youre-paying-for-data-center-electricity-power/",
+   "why": "Explica por qué la factura de la luz de los hogares acaba pagando parte de la expansión."
+  },
+  {
+   "type": "Artículo",
+   "t": "El Gobierno plantea impulsar los centros de datos sostenibles, eficientes y soberanos",
+   "a": "Ministerio para la Transición Ecológica, agosto de 2026",
+   "lang": "ES",
+   "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/agosto/-el-gobierno-plantea-impulsar-los-centros-de-datos-sostenibles--.html",
+   "why": "La propuesta de regulación española, para comparar con el caso australiano."
+  },
+  {
+   "type": "Artículo",
+   "t": "La expansión de los centros de datos pone a prueba los recursos hídricos de España",
+   "a": "RTVC, 12 de septiembre de 2026",
+   "lang": "ES",
+   "url": "https://rtvc.es/la-expansion-de-los-centros-de-datos-pone-a-prueba-los-recursos-hidricos-de-espana-12-septiembre-2026/",
+   "why": "El problema del agua, clave en un país con sequías como el nuestro."
+  },
+  {
+   "type": "Artículo",
+   "t": "La resistencia contra los centros de datos: vecinos y ayuntamientos plantan cara a las multinacionales",
+   "a": "El Salto",
+   "lang": "ES",
+   "url": "https://www.elsaltodiario.com/inteligencia-artificial/resistencia-centros-datos-vecinos-ayuntamientos-plantan-cara-multinacionales",
+   "why": "La versión española de las protestas vecinales del reportaje."
+  },
+  {
+   "type": "Libro",
+   "t": "Atlas of AI",
+   "a": "Kate Crawford",
+   "lang": "EN",
+   "why": "Clásico sobre los costes materiales de la IA: minerales, energía, agua y trabajo."
+  },
+  {
+   "type": "Libro",
+   "t": "Empire of AI",
+   "a": "Karen Hao",
+   "lang": "EN",
+   "why": "Cómo la carrera de la IA se apoya en recursos y territorios lejos de Silicon Valley."
+  }
+ ]
+}
